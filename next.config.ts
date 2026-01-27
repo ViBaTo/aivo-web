@@ -1,7 +1,28 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
+import createNextIntlPlugin from 'next-intl/plugin'
+
+const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts')
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  // Enable React strict mode for better development experience
+  reactStrictMode: true,
 
-export default nextConfig;
+  // Image optimization configuration
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: '**.unsplash.com'
+      }
+    ]
+  },
+
+  // Experimental features
+  experimental: {
+    // Enable optimized package imports
+    optimizePackageImports: ['lucide-react', 'motion']
+  }
+}
+
+export default withNextIntl(nextConfig)

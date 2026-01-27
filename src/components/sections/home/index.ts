@@ -1,0 +1,8 @@
+export { Hero } from './Hero'
+export { TrustBar } from './TrustBar'
+export { ProblemSection } from './ProblemSection'
+export { SolutionSection } from './SolutionSection'
+export { IndustriesSelector } from './IndustriesSelector'
+export { CasesPreview } from './CasesPreview'
+export { ProcessPreview } from './ProcessPreview'
+export { FinalCTA } from './FinalCTA'

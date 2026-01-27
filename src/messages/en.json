@@ -1,0 +1,472 @@
+{
+  "metadata": {
+    "title": "AIVO by VIBATO | Custom Artificial Intelligence",
+    "description": "Bespoke AI projects for companies that want to lead their industry. Intelligent automation, AI assistants and predictive analytics."
+  },
+  "nav": {
+    "solutions": "Solutions",
+    "cases": "Cases",
+    "process": "Process",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Let's talk"
+  },
+  "hero": {
+    "title": "Artificial Intelligence.",
+    "titleAccent": "Designed for you.",
+    "subtitle": "We build custom AI solutions that transform your business. No templates. No limitations.",
+    "cta": "Discover what we can do for you",
+    "scroll": "Scroll to explore"
+  },
+  "trustBar": {
+    "title": "Companies that have already transformed their business"
+  },
+  "problem": {
+    "title": "Sound familiar?",
+    "items": {
+      "repetitive": {
+        "title": "Your team drowns in repetitive tasks",
+        "description": "Hours lost on processes a machine could do better"
+      },
+      "data": {
+        "title": "Data is there, but you're not using it",
+        "description": "Valuable information no one has time to analyze"
+      },
+      "competition": {
+        "title": "Competition already uses AI. You're still thinking about it.",
+        "description": "Every day that passes, the technology gap grows"
+      },
+      "gap": {
+        "title": "You know you need to change, but don't know how",
+        "description": "Too many options, too much noise, zero clarity"
+      }
+    },
+    "transition": "It doesn't have to be this way."
+  },
+  "solution": {
+    "title": "We build the AI your business needs",
+    "subtitle": "Solutions designed from scratch to solve YOUR specific problems",
+    "pillars": {
+      "custom": {
+        "title": "Custom-built",
+        "description": "No generic solutions. Every project starts by deeply understanding your business."
+      },
+      "integrated": {
+        "title": "Integrated",
+        "description": "Adapts to your current systems. No friction, no unnecessary revolutions."
+      },
+      "scalable": {
+        "title": "Scalable",
+        "description": "Start small, grow big. Your AI evolves with your business."
+      }
+    }
+  },
+  "industries": {
+    "title": "Your industry. Our expertise.",
+    "subtitle": "We know the specific challenges of each sector",
+    "cta": "See how we did it",
+    "healthcare": {
+      "name": "Healthcare",
+      "description": "Optimize clinical management and improve patient experience",
+      "painPoints": [
+        "Chaotic appointment management and lost patients",
+        "Endless administration stealing clinical time",
+        "Difficulty tracking patient follow-ups",
+        "Unprocessed patient feedback"
+      ],
+      "useCases": [
+        {
+          "title": "Intelligent triage chatbot",
+          "description": "Qualify patients 24/7 and automatically assign urgencies"
+        },
+        {
+          "title": "Reminder automation",
+          "description": "Reduce no-shows by up to 60% with personalized communication"
+        },
+        {
+          "title": "Feedback analysis",
+          "description": "Turn opinions into concrete improvement actions"
+        }
+      ]
+    },
+    "industrial": {
+      "name": "Industrial & Manufacturing",
+      "description": "Increase efficiency and reduce costly errors",
+      "painPoints": [
+        "Slow manual processes prone to errors",
+        "Reactive maintenance causing unexpected stops",
+        "Lack of real-time production visibility",
+        "Inconsistent quality control"
+      ],
+      "useCases": [
+        {
+          "title": "Predictive maintenance",
+          "description": "Anticipate failures before they happen and reduce downtime by 40%"
+        },
+        {
+          "title": "AI vision quality control",
+          "description": "Detect defects invisible to the human eye in real-time"
+        },
+        {
+          "title": "Document automation",
+          "description": "Digitize and process technical documentation automatically"
+        }
+      ]
+    },
+    "retail": {
+      "name": "Retail & E-commerce",
+      "description": "Personalize shopping experience and optimize operations",
+      "painPoints": [
+        "Overwhelmed customer service and high wait times",
+        "Non-existent or very basic personalization",
+        "Misaligned inventory: excess or stockouts",
+        "Low conversions in digital channels"
+      ],
+      "useCases": [
+        {
+          "title": "Intelligent sales chatbots",
+          "description": "Assistants that recommend products and close sales 24/7"
+        },
+        {
+          "title": "Personalized recommendations",
+          "description": "Increase average ticket with behavior-based suggestions"
+        },
+        {
+          "title": "Demand forecasting",
+          "description": "Optimize inventory by predicting what will sell and when"
+        }
+      ]
+    },
+    "services": {
+      "name": "Professional Services",
+      "description": "Automate the repetitive and enhance the strategic",
+      "painPoints": [
+        "Endless documentation consuming hours",
+        "Slow and expensive manual research",
+        "Long client onboarding processes",
+        "Admin tasks taking billable time"
+      ],
+      "useCases": [
+        {
+          "title": "Document automation",
+          "description": "Generate contracts, reports and proposals in minutes"
+        },
+        {
+          "title": "Research assistants",
+          "description": "AI that searches, summarizes and analyzes information for you"
+        },
+        {
+          "title": "Intake automation",
+          "description": "Qualify and onboard clients automatically"
+        }
+      ]
+    },
+    "realestate": {
+      "name": "Real Estate",
+      "description": "Qualify leads and accelerate the sales cycle",
+      "painPoints": [
+        "Unqualified leads wasting time",
+        "Manual follow-up of hundreds of contacts",
+        "Slow and imprecise valuations",
+        "Lost opportunities due to slow response"
+      ],
+      "useCases": [
+        {
+          "title": "Automatic lead qualification",
+          "description": "Bot that filters and scores prospects before they reach you"
+        },
+        {
+          "title": "Automated follow-up",
+          "description": "Personalized nurturing that maintains interest until appointment"
+        },
+        {
+          "title": "AI market analysis",
+          "description": "Precise valuations based on real-time data"
+        }
+      ]
+    },
+    "hospitality": {
+      "name": "Hospitality & Tourism",
+      "description": "Improve guest experience and optimize operations",
+      "painPoints": [
+        "Lost bookings due to lack of immediate response",
+        "Multilingual support difficult to manage",
+        "Negative reviews damaging reputation",
+        "Manual management of multiple channels"
+      ],
+      "useCases": [
+        {
+          "title": "24/7 booking assistant",
+          "description": "Multilingual chatbot that converts inquiries into bookings"
+        },
+        {
+          "title": "Multilingual support",
+          "description": "Support in any language without increasing staff"
+        },
+        {
+          "title": "Reputation management",
+          "description": "Monitor and respond to reviews automatically"
+        }
+      ]
+    }
+  },
+  "cases": {
+    "title": "Results that speak",
+    "subtitle": "Real projects. Real metrics. Real transformations.",
+    "viewCase": "View full case",
+    "filters": {
+      "all": "All",
+      "industry": "Industry",
+      "solution": "Solution"
+    },
+    "detail": {
+      "challenge": "The Challenge",
+      "solution": "The Solution",
+      "results": "The Results",
+      "technologies": "Technologies",
+      "duration": "Duration",
+      "similarChallenge": "Have a similar challenge?",
+      "talkToUs": "Tell us your case"
+    }
+  },
+  "process": {
+    "title": "From idea to reality. Without complications.",
+    "subtitle": "A clear, transparent process with no surprises",
+    "cta": "Getting started is easier than you think",
+    "steps": {
+      "discovery": {
+        "title": "We talk",
+        "week": "Week 1",
+        "description": "We understand your business in depth",
+        "details": [
+          "Deep interview about your operations",
+          "Process and opportunity analysis",
+          "Quick win identification"
+        ],
+        "deliverables": "Diagnostic report + solution proposal",
+        "yourRole": "2-3 meetings, access to relevant information"
+      },
+      "design": {
+        "title": "We design",
+        "week": "Weeks 2-3",
+        "description": "We create the perfect solution for you",
+        "details": [
+          "Detailed technical architecture",
+          "Flow and experience design",
+          "Functional prototypes"
+        ],
+        "deliverables": "Technical specification + prototypes + development plan",
+        "yourRole": "Feedback and proposal validation"
+      },
+      "development": {
+        "title": "We build",
+        "week": "Weeks 4-8",
+        "description": "Agile and transparent development",
+        "details": [
+          "Weekly sprints with demos",
+          "Continuous testing and adjustments",
+          "Integrations with your systems"
+        ],
+        "deliverables": "Weekly demos + documentation + working system",
+        "yourRole": "Weekly reviews, user testing"
+      },
+      "launch": {
+        "title": "We launch",
+        "week": "Week 9",
+        "description": "Deployment and adoption",
+        "details": [
+          "Production deployment",
+          "Team training",
+          "Initial monitoring"
+        ],
+        "deliverables": "System in production + user guides + support",
+        "yourRole": "Adoption and initial feedback"
+      },
+      "evolution": {
+        "title": "We evolve",
+        "week": "Ongoing",
+        "description": "Continuous partnership",
+        "details": [
+          "Data-based optimization",
+          "New features as needed",
+          "Continuous technical support"
+        ],
+        "deliverables": "Continuous improvements + performance reports",
+        "yourRole": "Continuous feedback, long-term partnership"
+      }
+    }
+  },
+  "about": {
+    "title": "Obsessed with making AI that works",
+    "subtitle": "We don't sell smoke. We build solutions that transform real businesses.",
+    "story": {
+      "title": "Our story",
+      "content": "We were born from a frustration: seeing how AI promised to revolutionize everything but most projects failed. Too generic, too complicated, disconnected from business reality. AIVO is our answer: AI that works because it's designed for YOU, not for everyone."
+    },
+    "values": {
+      "title": "What defines us",
+      "problem": {
+        "title": "Problem first, then technology",
+        "description": "We don't use AI because it's cool. We use it when it's the best solution."
+      },
+      "value": {
+        "title": "If it doesn't add value, we don't do it",
+        "description": "Every feature, every line of code must have a clear purpose."
+      },
+      "success": {
+        "title": "Your success is our success",
+        "description": "We're not vendors, we're partners. We do well when you do well."
+      },
+      "transparency": {
+        "title": "Radical transparency",
+        "description": "No fine print, no surprises. You know exactly what we do and why."
+      }
+    },
+    "vibato": {
+      "title": "Part of VIBATO",
+      "description": "AIVO is the artificial intelligence division of VIBATO, a company specialized in custom technology solutions."
+    }
+  },
+  "contact": {
+    "title": "Let's talk about your project",
+    "subtitle": "30 minutes that can transform your business",
+    "options": {
+      "call": {
+        "title": "Schedule a Discovery Call",
+        "description": "The fastest way to start. We choose the best time together."
+      },
+      "form": {
+        "title": "Tell us your challenge",
+        "description": "If you prefer to write first, we'll respond in less than 24h."
+      }
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Corporate email",
+      "phone": "Phone",
+      "company": "Company",
+      "role": "Role / Position",
+      "industry": "Industry",
+      "industryPlaceholder": "Select your industry",
+      "companySize": "Company size",
+      "companySizePlaceholder": "Select size",
+      "challenge": "What's your main challenge?",
+      "challengePlaceholder": "Briefly describe the problem you want to solve...",
+      "aiExperience": "Have you worked with AI before?",
+      "aiExperiencePlaceholder": "Select an option",
+      "budget": "Do you have allocated budget?",
+      "budgetPlaceholder": "Select an option",
+      "referral": "How did you find us?",
+      "referralPlaceholder": "Select an option",
+      "privacy": "I have read and accept the",
+      "privacyLink": "privacy policy",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "success": "Message sent! We'll contact you in less than 24h.",
+      "error": "There was an error. Please try again."
+    },
+    "info": {
+      "email": "Email",
+      "location": "Location",
+      "response": "Response time",
+      "responseTime": "Less than 24h"
+    },
+    "trust": {
+      "noSpam": "No spam, no aggressive sales",
+      "personalized": "100% personalized to your case",
+      "fast": "Response in less than 24h"
+    }
+  },
+  "blog": {
+    "title": "Ideas & Insights",
+    "subtitle": "Exploring the future of applied AI",
+    "readMore": "Read more",
+    "readTime": "min read",
+    "categories": {
+      "all": "All",
+      "cases": "Use cases",
+      "trends": "Trends",
+      "guides": "Practical guides",
+      "industries": "Industries"
+    },
+    "newsletter": {
+      "title": "Get applied AI insights",
+      "subtitle": "No smoke. Only content that adds value.",
+      "placeholder": "Your email",
+      "cta": "Subscribe",
+      "success": "Subscribed! Check your email to confirm.",
+      "privacy": "You can unsubscribe anytime."
+    }
+  },
+  "cta": {
+    "title": "Ready to transform your business?",
+    "subtitle": "A 30-minute conversation can change everything",
+    "button": "Schedule your Discovery Call",
+    "trust": {
+      "noCommitment": "No commitment",
+      "personalized": "100% personalized",
+      "fastResponse": "Response in 24h"
+    }
+  },
+  "footer": {
+    "tagline": "Artificial Intelligence. Designed for you.",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "legalNotice": "Legal notice",
+    "cookies": "Cookies",
+    "copyright": "© {year} AIVO by VIBATO. All rights reserved.",
+    "madeWith": "Made with"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "close": "Close",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "formOptions": {
+    "size_1_10": "1-10 employees",
+    "size_11_50": "11-50 employees",
+    "size_51_200": "51-200 employees",
+    "size_200_plus": "More than 200 employees",
+    "ai_exp_yes": "Yes, we already use AI",
+    "ai_exp_no": "No, it's new to us",
+    "ai_exp_starting": "We're starting to explore",
+    "budget_yes": "Yes, we have budget",
+    "budget_in_process": "Approval in process",
+    "budget_no": "Not yet",
+    "referral_google": "Google search",
+    "referral_linkedin": "LinkedIn",
+    "referral_referral": "Referral",
+    "referral_event": "Event / Conference",
+    "referral_other": "Other"
+  },
+  "validation": {
+    "name_min": "Name must be at least 2 characters",
+    "name_max": "Name cannot be more than 100 characters",
+    "email_invalid": "Enter a valid email",
+    "company_min": "Company name must be at least 2 characters",
+    "company_max": "Company name cannot be more than 100 characters",
+    "industry_invalid": "Select a valid industry",
+    "company_size_invalid": "Select a valid company size",
+    "challenge_min": "Describe your challenge with at least 20 characters",
+    "challenge_max": "Description cannot be more than 2000 characters",
+    "phone_max": "Phone cannot be more than 20 characters",
+    "role_max": "Role cannot be more than 100 characters",
+    "ai_experience_invalid": "Select a valid option",
+    "budget_invalid": "Select a valid option",
+    "referral_invalid": "Select a valid option",
+    "privacy_required": "You must accept the privacy policy"
+  },
+  "404": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "cta": "Back to home"
+  }
+}
