@@ -14,7 +14,7 @@ interface FadeInProps {
   once?: boolean
 }
 
-const directionOffset = {
+const directionOffset: Record<AnimationDirection, { x?: number; y?: number }> = {
   up: { y: 1 },
   down: { y: -1 },
   left: { x: 1 },
