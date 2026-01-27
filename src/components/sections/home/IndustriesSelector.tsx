@@ -97,10 +97,9 @@ export function IndustriesSelector() {
                     className='flex h-12 w-12 items-center justify-center rounded-xl'
                     style={{ backgroundColor: `${activeIndustryData.color}20` }}
                   >
-                    <Icon
-                      className='h-6 w-6'
-                      style={{ color: activeIndustryData.color }}
-                    />
+                    <span style={{ color: activeIndustryData.color }}>
+                      <Icon className='h-6 w-6' />
+                    </span>
                   </div>
                   <div>
                     <h3 className='font-display text-xl font-bold'>
