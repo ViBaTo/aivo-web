@@ -25,12 +25,12 @@ export default async function LegalPage({ params }: LegalPageProps) {
     <section className='section-padding bg-white pt-32'>
       <div className='container-custom'>
         <FadeIn className='mx-auto max-w-3xl'>
-          <h1 className='font-display text-4xl font-bold text-midnight'>
+          <h1 className='font-display text-4xl font-bold text-black'>
             {locale === 'es' ? 'Aviso Legal' : 'Legal Notice'}
           </h1>
 
           <div className='mt-8 space-y-6 text-gray-600'>
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               1. Datos identificativos
             </h2>
             <p>
@@ -49,7 +49,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               <strong>Email:</strong> {SITE_CONFIG.contact.email}
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               2. Objeto
             </h2>
             <p>
@@ -58,7 +58,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               entre los usuarios y la empresa.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               3. Propiedad intelectual e industrial
             </h2>
             <p>
@@ -71,7 +71,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               necesario para el correcto uso de la web.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               4. Condiciones de uso
             </h2>
             <p>
@@ -82,7 +82,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               establecido en este Aviso Legal.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               5. Exclusión de responsabilidad
             </h2>
             <p>
@@ -94,7 +94,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               usuarios.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               6. Modificaciones
             </h2>
             <p>
@@ -105,7 +105,7 @@ export default async function LegalPage({ params }: LegalPageProps) {
               que estos aparezcan presentados o localizados.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               7. Legislación aplicable y jurisdicción
             </h2>
             <p>

@@ -26,7 +26,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
     <section className='section-padding bg-white pt-32'>
       <div className='container-custom'>
         <FadeIn className='mx-auto max-w-3xl'>
-          <h1 className='font-display text-4xl font-bold text-midnight'>
+          <h1 className='font-display text-4xl font-bold text-black'>
             {locale === 'es' ? 'Política de Cookies' : 'Cookie Policy'}
           </h1>
 
@@ -35,7 +35,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
               <strong>Última actualización:</strong> Enero 2024
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               1. ¿Qué son las cookies?
             </h2>
             <p>
@@ -45,11 +45,11 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
               el uso del sitio.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               2. ¿Qué tipos de cookies utilizamos?
             </h2>
 
-            <h3 className='font-display text-xl font-semibold text-midnight mt-4'>
+            <h3 className='font-display text-xl font-semibold text-black mt-4'>
               Cookies técnicas (necesarias)
             </h3>
             <p>
@@ -57,7 +57,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
               navegación y el uso de funciones básicas.
             </p>
 
-            <h3 className='font-display text-xl font-semibold text-midnight mt-4'>
+            <h3 className='font-display text-xl font-semibold text-black mt-4'>
               Cookies de análisis
             </h3>
             <p>
@@ -69,7 +69,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
               para este propósito.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               3. ¿Cómo puedes gestionar las cookies?
             </h2>
             <p>
@@ -87,7 +87,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
                   href='https://support.google.com/chrome/answer/95647'
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='text-accent hover:underline'
+                  className='text-black underline hover:text-gray-600'
                 >
                   Google Chrome
                 </a>
@@ -97,7 +97,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
                   href='https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias'
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='text-accent hover:underline'
+                  className='text-black underline hover:text-gray-600'
                 >
                   Mozilla Firefox
                 </a>
@@ -107,7 +107,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
                   href='https://support.apple.com/es-es/guide/safari/sfri11471/mac'
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='text-accent hover:underline'
+                  className='text-black underline hover:text-gray-600'
                 >
                   Safari
                 </a>
@@ -117,14 +117,14 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
                   href='https://support.microsoft.com/es-es/microsoft-edge/eliminar-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09'
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='text-accent hover:underline'
+                  className='text-black underline hover:text-gray-600'
                 >
                   Microsoft Edge
                 </a>
               </li>
             </ul>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               4. Actualizaciones de esta política
             </h2>
             <p>
@@ -133,7 +133,7 @@ export default async function CookiesPage({ params }: CookiesPageProps) {
               cómo utilizamos las cookies.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               5. Contacto
             </h2>
             <p>

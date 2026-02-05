@@ -101,7 +101,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
       <section className='section-padding bg-white'>
         <div className='container-custom'>
           <FadeIn>
-            <h2 className='text-center font-display text-3xl font-bold text-midnight sm:text-4xl'>
+            <h2 className='text-center font-display text-3xl font-bold text-black sm:text-4xl'>
               Entendemos tus retos
             </h2>
           </FadeIn>
@@ -137,7 +137,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
       <section className='section-padding bg-gray-50'>
         <div className='container-custom'>
           <FadeIn>
-            <h2 className='text-center font-display text-3xl font-bold text-midnight sm:text-4xl'>
+            <h2 className='text-center font-display text-3xl font-bold text-black sm:text-4xl'>
               Soluciones para tu sector
             </h2>
             <p className='mx-auto mt-4 max-w-2xl text-center text-lg text-gray-600'>
@@ -155,7 +155,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
                     style={{ backgroundColor: industry.color }}
                   />
                   <CardContent className='p-6'>
-                    <h3 className='font-display text-xl font-bold text-midnight'>
+                    <h3 className='font-display text-xl font-bold text-black'>
                       {t(`${industry.id}.useCases.${index}.title`)}
                     </h3>
                     <p className='mt-3 text-gray-600'>

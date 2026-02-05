@@ -13,6 +13,7 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 
 export function Header() {
   const t = useTranslations('nav')
+  const tCommon = useTranslations('common')
   const pathname = usePathname()
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
@@ -59,16 +60,17 @@ export function Header() {
             {/* Logo */}
             <Link href='/' className='relative z-50 flex items-center gap-2'>
               <Image
-                src='/logo.svg'
+                src='/logoAIVo.svg'
                 alt={SITE_CONFIG.name}
-                width={100}
-                height={72}
+                width={278}
+                height={162}
                 className={cn(
                   'h-10 w-auto transition-all duration-300',
                   !isScrolled &&
                     'brightness-0 invert sepia saturate-[5] hue-rotate-15'
                 )}
                 priority
+                unoptimized
               />
             </Link>
 
@@ -79,15 +81,15 @@ export function Header() {
                   key={item.key}
                   href={item.href}
                   className={cn(
-                    'relative text-sm font-medium transition-colors hover:text-accent',
-                    pathname === item.href ? 'text-midnight' : 'text-gray-600'
+                    'relative text-sm font-medium transition-colors hover:text-gray-900',
+                    pathname === item.href ? 'text-black' : 'text-gray-600'
                   )}
                 >
                   {t(item.key)}
                   {pathname === item.href && (
                     <motion.div
                       layoutId='activeNav'
-                      className='absolute -bottom-1 left-0 right-0 h-0.5 bg-accent'
+                      className='absolute -bottom-1 left-0 right-0 h-0.5 bg-black'
                     />
                   )}
                 </Link>
@@ -106,12 +108,12 @@ export function Header() {
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className='relative z-50 flex h-10 w-10 items-center justify-center lg:hidden'
-              aria-label={isMobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+              aria-label={isMobileMenuOpen ? tCommon('closeMenu') : tCommon('openMenu')}
             >
               {isMobileMenuOpen ? (
-                <X className='h-6 w-6 text-midnight' />
+                <X className='h-6 w-6 text-black' />
               ) : (
-                <Menu className='h-6 w-6 text-midnight' />
+                <Menu className='h-6 w-6 text-black' />
               )}
             </button>
           </nav>
@@ -142,8 +144,8 @@ export function Header() {
                       className={cn(
                         'block py-3 text-2xl font-display font-semibold transition-colors',
                         pathname === item.href
-                          ? 'text-accent'
-                          : 'text-midnight hover:text-accent'
+                          ? 'text-black'
+                          : 'text-gray-600 hover:text-black'
                       )}
                     >
                       {t(item.key)}

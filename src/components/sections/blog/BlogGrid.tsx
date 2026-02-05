@@ -101,15 +101,15 @@ export function BlogGrid() {
                     {post.featured && (
                       <Badge
                         variant='outline'
-                        className='absolute right-4 top-4 border-accent/50 text-accent'
+                        className='absolute right-4 top-4 border-white/50 text-white'
                       >
-                        Destacado
+                        {t('featured')}
                       </Badge>
                     )}
                   </div>
 
                   <CardContent className='p-6'>
-                    <h3 className='font-display text-xl font-semibold text-midnight transition-colors group-hover:text-accent'>
+                    <h3 className='font-display text-xl font-semibold text-black transition-colors group-hover:text-gray-600'>
                       {post.title}
                     </h3>
 
@@ -120,7 +120,7 @@ export function BlogGrid() {
                         <Clock className='h-4 w-4' />
                         {post.readTime} {t('readTime')}
                       </div>
-                      <div className='flex items-center text-sm font-medium text-midnight transition-colors group-hover:text-accent'>
+                      <div className='flex items-center text-sm font-medium text-black transition-colors group-hover:text-gray-600'>
                         {t('readMore')}
                         <ArrowRight className='ml-1 h-4 w-4 transition-transform group-hover:translate-x-1' />
                       </div>

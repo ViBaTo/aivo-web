@@ -20,7 +20,7 @@ export function SolutionSection() {
       <div className='container-custom'>
         {/* Section header */}
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl md:text-5xl'>
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl md:text-5xl'>
             {t('title')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
@@ -37,16 +37,16 @@ export function SolutionSection() {
                 <div className='group relative text-center'>
                   {/* Connector line (hidden on last item) */}
                   {index < PILLAR_KEYS.length - 1 && (
-                    <div className='absolute right-0 top-10 hidden h-0.5 w-full translate-x-1/2 bg-gradient-to-r from-accent/50 to-transparent md:block' />
+                    <div className='absolute right-0 top-10 hidden h-0.5 w-full translate-x-1/2 bg-gradient-to-r from-black/20 to-transparent md:block' />
                   )}
 
                   {/* Icon */}
-                  <div className='relative mx-auto mb-6 inline-flex h-20 w-20 items-center justify-center rounded-2xl bg-midnight transition-all duration-300 group-hover:bg-accent group-hover:shadow-glow'>
-                    <Icon className='h-10 w-10 text-accent transition-colors group-hover:text-midnight-deeper' />
+                  <div className='relative mx-auto mb-6 inline-flex h-20 w-20 items-center justify-center rounded-2xl bg-black transition-all duration-300 group-hover:bg-white group-hover:shadow-medium group-hover:ring-1 group-hover:ring-black/10'>
+                    <Icon className='h-10 w-10 text-white transition-colors group-hover:text-black' />
                   </div>
 
                   {/* Content */}
-                  <h3 className='font-display text-xl font-bold text-midnight'>
+                  <h3 className='font-display text-xl font-bold text-black'>
                     {t(`pillars.${key}.title`)}
                   </h3>
                   <p className='mt-3 text-gray-600'>

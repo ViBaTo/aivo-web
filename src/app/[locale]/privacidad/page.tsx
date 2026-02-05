@@ -28,7 +28,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
     <section className='section-padding bg-white pt-32'>
       <div className='container-custom'>
         <FadeIn className='mx-auto max-w-3xl'>
-          <h1 className='font-display text-4xl font-bold text-midnight'>
+          <h1 className='font-display text-4xl font-bold text-black'>
             {locale === 'es' ? 'Política de Privacidad' : 'Privacy Policy'}
           </h1>
 
@@ -37,7 +37,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               <strong>Última actualización:</strong> Enero 2024
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               1. Responsable del tratamiento
             </h2>
             <p>
@@ -50,7 +50,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               <strong>Email:</strong> {SITE_CONFIG.contact.email}
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               2. Datos que recopilamos
             </h2>
             <p>
@@ -65,7 +65,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               <li>Información sobre tu proyecto o consulta</li>
             </ul>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               3. Finalidad del tratamiento
             </h2>
             <p>Utilizamos tus datos para:</p>
@@ -81,7 +81,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               </li>
             </ul>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               4. Base legal
             </h2>
             <p>El tratamiento de tus datos se basa en:</p>
@@ -91,7 +91,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               <li>La ejecución de un contrato o medidas precontractuales</li>
             </ul>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               5. Conservación de datos
             </h2>
             <p>
@@ -101,7 +101,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               interacción.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               6. Tus derechos
             </h2>
             <p>
@@ -131,7 +131,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               </li>
             </ul>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               7. Seguridad
             </h2>
             <p>
@@ -140,7 +140,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
               divulgación o destrucción.
             </p>
 
-            <h2 className='font-display text-2xl font-bold text-midnight'>
+            <h2 className='font-display text-2xl font-bold text-black'>
               8. Contacto
             </h2>
             <p>

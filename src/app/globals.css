@@ -6,16 +6,16 @@
    ============================================ */
 
 @theme {
-  /* ========== Core Brand Colors ========== */
-  --color-midnight: #0e2f52;
-  --color-midnight-light: #1a4a7a;
-  --color-midnight-dark: #091d33;
-  --color-midnight-deeper: #050f1a;
+  /* ========== Core Brand Colors - Minimalist Black ========== */
+  --color-midnight: #000000;
+  --color-midnight-light: #171717;
+  --color-midnight-dark: #000000;
+  --color-midnight-deeper: #000000;
 
-  /* ========== Accent - Dorado Premium ========== */
-  --color-accent: #c9a962;
-  --color-accent-light: #d4b978;
-  --color-accent-dark: #b8954d;
+  /* ========== Accent - White for Dark Backgrounds ========== */
+  --color-accent: #ffffff;
+  --color-accent-light: #f5f5f5;
+  --color-accent-dark: #e5e5e5;
 
   /* ========== Neutrals ========== */
   --color-white: #ffffff;
@@ -36,8 +36,8 @@
   --color-error: #ef4444;
 
   /* ========== Typography ========== */
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-display: var(--font-sora), system-ui, sans-serif;
+  --font-body: var(--font-sora), system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   /* ========== Font Sizes ========== */
@@ -74,11 +74,11 @@
   --radius-2xl: 1.5rem;
   --radius-full: 9999px;
 
-  /* ========== Shadows ========== */
-  --shadow-subtle: 0 4px 6px -1px rgba(14, 47, 82, 0.1);
-  --shadow-medium: 0 10px 15px -3px rgba(14, 47, 82, 0.2);
-  --shadow-dramatic: 0 25px 50px -12px rgba(14, 47, 82, 0.4);
-  --shadow-glow: 0 0 40px rgba(201, 169, 98, 0.3);
+  /* ========== Shadows - Subtle & Clean ========== */
+  --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-dramatic: 0 12px 40px rgba(0, 0, 0, 0.15);
+  --shadow-glow: none;
 
   /* ========== Transitions ========== */
   --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
@@ -95,26 +95,12 @@
   --z-tooltip: 700;
 }
 
-/* ========== CSS Variables for Gradients ========== */
+/* ========== CSS Variables for Gradients - Minimalist ========== */
 :root {
-  --gradient-hero: linear-gradient(
-    135deg,
-    #050f1a 0%,
-    #0e2f52 50%,
-    #1a4a7a 100%
-  );
-  --gradient-card: linear-gradient(
-    180deg,
-    rgba(14, 47, 82, 0.8) 0%,
-    rgba(9, 29, 51, 0.95) 100%
-  );
-  --gradient-accent: linear-gradient(
-    90deg,
-    #c9a962 0%,
-    #d4b978 50%,
-    #c9a962 100%
-  );
-  --gradient-text: linear-gradient(135deg, #c9a962 0%, #d4b978 100%);
+  --gradient-hero: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+  --gradient-card: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+  --gradient-accent: #000000;
+  --gradient-text: #000000;
 }
 
 /* ========== Base Styles ========== */
@@ -132,40 +118,37 @@ body {
 
 /* ========== Selection ========== */
 ::selection {
-  background-color: var(--color-accent);
-  color: var(--color-midnight-deeper);
+  background-color: #000000;
+  color: #ffffff;
 }
 
 /* ========== Focus Styles ========== */
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid #000000;
   outline-offset: 2px;
 }
 
-/* ========== Custom Scrollbar ========== */
+/* ========== Custom Scrollbar - Minimalist ========== */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-gray-100);
+  background: #fafafa;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-midnight-light);
-  border-radius: 5px;
+  background: #000000;
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-midnight);
+  background: #171717;
 }
 
 /* ========== Utility Classes ========== */
 .text-gradient {
-  background: var(--gradient-text);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #ffffff;
 }
 
 .bg-gradient-hero {
@@ -190,10 +173,10 @@ body {
 @keyframes pulse-glow {
   0%,
   100% {
-    box-shadow: 0 0 20px rgba(201, 169, 98, 0.3);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
   }
   50% {
-    box-shadow: 0 0 40px rgba(201, 169, 98, 0.5);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.15);
   }
 }
 
@@ -227,7 +210,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(201, 169, 98, 0.1) 50%,
+    rgba(23, 23, 23, 0.05) 50%,
     transparent 100%
   );
   background-size: 200% 100%;

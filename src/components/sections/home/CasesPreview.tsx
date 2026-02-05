@@ -49,7 +49,7 @@ export function CasesPreview() {
       <div className='container-custom'>
         {/* Section header */}
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl md:text-5xl'>
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl md:text-5xl'>
             {t('title')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
@@ -79,13 +79,13 @@ export function CasesPreview() {
                   </div>
 
                   <CardContent className='p-6'>
-                    <h3 className='font-display text-xl font-semibold text-midnight group-hover:text-accent transition-colors'>
+                    <h3 className='font-display text-xl font-semibold text-black group-hover:text-gray-600 transition-colors'>
                       {caseItem.title}
                     </h3>
 
                     {/* Metric highlight */}
                     <div className='mt-3 flex items-baseline gap-2'>
-                      <span className='font-display text-3xl font-bold text-accent'>
+                      <span className='font-display text-3xl font-bold text-black'>
                         {caseItem.metric}
                       </span>
                       <span className='text-sm text-gray-500'>
@@ -97,7 +97,7 @@ export function CasesPreview() {
                       {caseItem.excerpt}
                     </p>
 
-                    <div className='mt-4 flex items-center text-sm font-medium text-midnight group-hover:text-accent transition-colors'>
+                    <div className='mt-4 flex items-center text-sm font-medium text-black group-hover:text-gray-600 transition-colors'>
                       {t('viewCase')}
                       <ArrowRight className='ml-1 h-4 w-4 transition-transform group-hover:translate-x-1' />
                     </div>

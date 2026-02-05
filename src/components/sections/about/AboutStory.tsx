@@ -12,7 +12,7 @@ export function AboutStory() {
       <div className='container-custom'>
         <div className='mx-auto max-w-3xl'>
           <FadeIn>
-            <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl'>
+            <h2 className='font-display text-3xl font-bold text-black sm:text-4xl'>
               {t('story.title')}
             </h2>
           </FadeIn>

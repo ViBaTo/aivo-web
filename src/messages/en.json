@@ -65,6 +65,8 @@
     "title": "Your industry. Our expertise.",
     "subtitle": "We know the specific challenges of each sector",
     "cta": "See how we did it",
+    "painPoints": "Pain Points",
+    "solutions": "Solutions",
     "healthcare": {
       "name": "Healthcare",
       "description": "Optimize clinical management and improve patient experience",
@@ -210,10 +212,110 @@
       ]
     }
   },
+  "solutionsPage": {
+    "title": "AI Solutions that work",
+    "subtitle": "Every project is unique. Here are the pieces we use to build it.",
+    "buildingBlocks": "Building Blocks",
+    "buildingBlocksSubtitle": "We combine these capabilities to create your perfect solution",
+    "technologies": "Technologies",
+    "techStackTitle": "Technologies",
+    "techStackSubtitle": "We use the best in the market. Adapted to your needs.",
+    "categories": {
+      "automation": {
+        "title": "Intelligent Automation",
+        "description": "Eliminate repetitive tasks and free your team for what really matters.",
+        "features": {
+          "email": {
+            "title": "Email & Communication",
+            "description": "Automate responses, classification and communication follow-up."
+          },
+          "document": {
+            "title": "Document Processing",
+            "description": "Extract, process and generate documents automatically."
+          },
+          "workflow": {
+            "title": "Workflow Automation",
+            "description": "Connect systems and automate complex business processes."
+          },
+          "data": {
+            "title": "Data Entry & Migration",
+            "description": "Automate data entry and migration between systems."
+          }
+        }
+      },
+      "assistants": {
+        "title": "AI Assistants",
+        "description": "Chatbots and assistants that understand, learn and solve.",
+        "features": {
+          "customer": {
+            "title": "Customer Service Bots",
+            "description": "24/7 support that resolves queries and escalates when needed."
+          },
+          "sales": {
+            "title": "Sales Assistants",
+            "description": "Assistants that qualify leads and guide towards conversion."
+          },
+          "knowledge": {
+            "title": "Knowledge Bots",
+            "description": "Instant access to all your company information."
+          },
+          "voice": {
+            "title": "Voice Assistants",
+            "description": "Voice assistants to automate calls and queries."
+          }
+        }
+      },
+      "analytics": {
+        "title": "Analysis & Insights",
+        "description": "Turn your data into decisions with predictive intelligence.",
+        "features": {
+          "bi": {
+            "title": "Business Intelligence",
+            "description": "Smart dashboards that reveal what matters."
+          },
+          "predictive": {
+            "title": "Predictive Analytics",
+            "description": "Anticipate trends, demand and behaviors."
+          },
+          "sentiment": {
+            "title": "Sentiment Analysis",
+            "description": "Understand what your customers think and why."
+          },
+          "market": {
+            "title": "Market Research",
+            "description": "Automate market and competition research."
+          }
+        }
+      },
+      "integrations": {
+        "title": "Integrations & Platforms",
+        "description": "Connect your systems and modernize your infrastructure.",
+        "features": {
+          "crm": {
+            "title": "CRM Enhancements",
+            "description": "Enhance your CRM with AI for better customer management."
+          },
+          "erp": {
+            "title": "ERP Integrations",
+            "description": "Connect and add intelligence to your ERP system."
+          },
+          "legacy": {
+            "title": "Legacy Modernization",
+            "description": "Update legacy systems without replacing them."
+          },
+          "api": {
+            "title": "API Development",
+            "description": "Robust APIs to connect any system."
+          }
+        }
+      }
+    }
+  },
   "cases": {
     "title": "Results that speak",
     "subtitle": "Real projects. Real metrics. Real transformations.",
     "viewCase": "View full case",
+    "featured": "Featured",
     "filters": {
       "all": "All",
       "industry": "Industry",
@@ -233,6 +335,14 @@
     "title": "From idea to reality. Without complications.",
     "subtitle": "A clear, transparent process with no surprises",
     "cta": "Getting started is easier than you think",
+    "phase": "Phase",
+    "whatWeDo": "What we do",
+    "deliverablesLabel": "Deliverables",
+    "yourRoleLabel": "Your role",
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about how we work"
+    },
     "steps": {
       "discovery": {
         "title": "We talk",
@@ -342,10 +452,15 @@
     },
     "form": {
       "name": "Full name",
+      "namePlaceholder": "John Smith",
       "email": "Corporate email",
+      "emailPlaceholder": "john@company.com",
       "phone": "Phone",
+      "phonePlaceholder": "+1 555 000 000",
       "company": "Company",
+      "companyPlaceholder": "Company Inc.",
       "role": "Role / Position",
+      "rolePlaceholder": "CEO, CTO, Director...",
       "industry": "Industry",
       "industryPlaceholder": "Select your industry",
       "companySize": "Company size",
@@ -382,6 +497,7 @@
     "subtitle": "Exploring the future of applied AI",
     "readMore": "Read more",
     "readTime": "min read",
+    "featured": "Featured",
     "categories": {
       "all": "All",
       "cases": "Use cases",
@@ -428,7 +544,10 @@
     "retry": "Retry",
     "close": "Close",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "madeIn": "in"
   },
   "formOptions": {
     "size_1_10": "1-10 employees",

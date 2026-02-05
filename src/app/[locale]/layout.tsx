@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, setRequestLocale } from 'next-intl/server'
-import { Space_Grotesk, Inter, JetBrains_Mono } from 'next/font/google'
+import { Sora, JetBrains_Mono } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { locales, type Locale } from '@/i18n/config'
 import { SITE_CONFIG } from '@/lib/constants'
@@ -11,16 +11,11 @@ import { OrganizationJsonLd, LocalBusinessJsonLd } from '@/components/seo'
 import '../globals.css'
 
 // Font configurations
-const spaceGrotesk = Space_Grotesk({
+const sora = Sora({
   subsets: ['latin'],
-  variable: '--font-display',
-  display: 'swap'
-})
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-body',
-  display: 'swap'
+  variable: '--font-sora',
+  display: 'swap',
+  weight: ['300', '400', '500', '600', '700']
 })
 
 const jetbrainsMono = JetBrains_Mono({
@@ -113,7 +108,7 @@ export default async function LocaleLayout({
         <LocalBusinessJsonLd locale={locale} />
       </head>
       <body
-        className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} font-body antialiased`}
+        className={`${sora.variable} ${jetbrainsMono.variable} font-body antialiased`}
       >
         <NextIntlClientProvider messages={messages}>
           <div className='flex min-h-screen flex-col'>

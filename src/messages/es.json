@@ -65,6 +65,8 @@
     "title": "Tu industria. Nuestro expertise.",
     "subtitle": "Conocemos los retos específicos de cada sector",
     "cta": "Ver cómo lo hicimos",
+    "painPoints": "Puntos de dolor",
+    "solutions": "Soluciones",
     "healthcare": {
       "name": "Salud y Médico",
       "description": "Optimiza la gestión clínica y mejora la experiencia del paciente",
@@ -210,10 +212,110 @@
       ]
     }
   },
+  "solutionsPage": {
+    "title": "Soluciones de IA que funcionan",
+    "subtitle": "Cada proyecto es único. Aquí están las piezas que usamos para construirlo.",
+    "buildingBlocks": "Building Blocks",
+    "buildingBlocksSubtitle": "Combinamos estas capacidades para crear tu solución perfecta",
+    "technologies": "Tecnologías",
+    "techStackTitle": "Tecnologías",
+    "techStackSubtitle": "Usamos lo mejor del mercado. Adaptado a tus necesidades.",
+    "categories": {
+      "automation": {
+        "title": "Automatización Inteligente",
+        "description": "Elimina tareas repetitivas y libera a tu equipo para lo que realmente importa.",
+        "features": {
+          "email": {
+            "title": "Email & Comunicación",
+            "description": "Automatiza respuestas, clasificación y seguimiento de comunicaciones."
+          },
+          "document": {
+            "title": "Procesamiento de Documentos",
+            "description": "Extrae, procesa y genera documentos automáticamente."
+          },
+          "workflow": {
+            "title": "Automatización de Flujos",
+            "description": "Conecta sistemas y automatiza procesos de negocio complejos."
+          },
+          "data": {
+            "title": "Entrada y Migración de Datos",
+            "description": "Automatiza la entrada de datos y migración entre sistemas."
+          }
+        }
+      },
+      "assistants": {
+        "title": "Asistentes de IA",
+        "description": "Chatbots y asistentes que entienden, aprenden y resuelven.",
+        "features": {
+          "customer": {
+            "title": "Bots de Atención al Cliente",
+            "description": "Atención 24/7 que resuelve dudas y escala cuando es necesario."
+          },
+          "sales": {
+            "title": "Asistentes de Ventas",
+            "description": "Asistentes que cualifican leads y guían hacia la conversión."
+          },
+          "knowledge": {
+            "title": "Bots de Conocimiento",
+            "description": "Acceso instantáneo a toda la información de tu empresa."
+          },
+          "voice": {
+            "title": "Asistentes de Voz",
+            "description": "Asistentes de voz para automatizar llamadas y consultas."
+          }
+        }
+      },
+      "analytics": {
+        "title": "Análisis & Insights",
+        "description": "Convierte tus datos en decisiones con inteligencia predictiva.",
+        "features": {
+          "bi": {
+            "title": "Business Intelligence",
+            "description": "Dashboards inteligentes que revelan lo que importa."
+          },
+          "predictive": {
+            "title": "Analítica Predictiva",
+            "description": "Anticipa tendencias, demanda y comportamientos."
+          },
+          "sentiment": {
+            "title": "Análisis de Sentimiento",
+            "description": "Entiende qué piensan tus clientes y por qué."
+          },
+          "market": {
+            "title": "Investigación de Mercado",
+            "description": "Automatiza la investigación de mercado y competencia."
+          }
+        }
+      },
+      "integrations": {
+        "title": "Integraciones & Plataformas",
+        "description": "Conecta tus sistemas y moderniza tu infraestructura.",
+        "features": {
+          "crm": {
+            "title": "Mejoras de CRM",
+            "description": "Potencia tu CRM con IA para mejor gestión de clientes."
+          },
+          "erp": {
+            "title": "Integraciones ERP",
+            "description": "Conecta e inteligencia tu sistema ERP."
+          },
+          "legacy": {
+            "title": "Modernización Legacy",
+            "description": "Actualiza sistemas legacy sin reemplazarlos."
+          },
+          "api": {
+            "title": "Desarrollo de APIs",
+            "description": "APIs robustas para conectar cualquier sistema."
+          }
+        }
+      }
+    }
+  },
   "cases": {
     "title": "Resultados que hablan",
     "subtitle": "Proyectos reales. Métricas reales. Transformaciones reales.",
     "viewCase": "Ver caso completo",
+    "featured": "Destacado",
     "filters": {
       "all": "Todos",
       "industry": "Industria",
@@ -233,6 +335,14 @@
     "title": "De la idea a la realidad. Sin complicaciones.",
     "subtitle": "Un proceso claro, transparente y sin sorpresas",
     "cta": "Empezar es más fácil de lo que crees",
+    "phase": "Fase",
+    "whatWeDo": "Qué hacemos",
+    "deliverablesLabel": "Entregables",
+    "yourRoleLabel": "Tu rol",
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "subtitle": "Todo lo que necesitas saber sobre cómo trabajamos"
+    },
     "steps": {
       "discovery": {
         "title": "Hablamos",
@@ -342,10 +452,15 @@
     },
     "form": {
       "name": "Nombre completo",
+      "namePlaceholder": "Juan García",
       "email": "Email corporativo",
+      "emailPlaceholder": "juan@empresa.com",
       "phone": "Teléfono",
+      "phonePlaceholder": "+34 600 000 000",
       "company": "Empresa",
+      "companyPlaceholder": "Empresa S.L.",
       "role": "Rol / Cargo",
+      "rolePlaceholder": "CEO, CTO, Director...",
       "industry": "Industria",
       "industryPlaceholder": "Selecciona tu industria",
       "companySize": "Tamaño de empresa",
@@ -382,6 +497,7 @@
     "subtitle": "Explorando el futuro de la IA aplicada",
     "readMore": "Leer más",
     "readTime": "min de lectura",
+    "featured": "Destacado",
     "categories": {
       "all": "Todos",
       "cases": "Casos de uso",
@@ -428,7 +544,10 @@
     "retry": "Reintentar",
     "close": "Cerrar",
     "menu": "Menú",
-    "language": "Idioma"
+    "language": "Idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "madeIn": "en"
   },
   "formOptions": {
     "size_1_10": "1-10 empleados",

@@ -17,11 +17,12 @@ export function Footer() {
           <div className='lg:col-span-1'>
             <Link href='/' className='inline-block'>
               <Image
-                src='/logo.svg'
+                src='/logoAIVo.svg'
                 alt={SITE_CONFIG.name}
-                width={100}
-                height={72}
+                width={278}
+                height={162}
                 className='h-10 w-auto brightness-0 invert'
+                unoptimized
               />
             </Link>
             <p className='mt-4 text-sm text-gray-400'>{t('footer.tagline')}</p>
@@ -32,7 +33,7 @@ export function Footer() {
                   href={SITE_CONFIG.social.linkedin}
                   target='_blank'
                   rel='noopener noreferrer'
-                  className='flex h-10 w-10 items-center justify-center rounded-full bg-midnight-light/50 text-gray-400 transition-colors hover:bg-accent hover:text-midnight-deeper'
+                  className='flex h-10 w-10 items-center justify-center rounded-full bg-neutral-800 text-gray-400 transition-colors hover:bg-white hover:text-black'
                   aria-label='LinkedIn'
                 >
                   <Linkedin className='h-5 w-5' />
@@ -129,7 +130,7 @@ export function Footer() {
           </p>
           <p className='flex items-center gap-1 text-sm text-gray-400'>
             {t('footer.madeWith')}{' '}
-            <Heart className='h-4 w-4 fill-accent text-accent' /> en{' '}
+            <Heart className='h-4 w-4 fill-accent text-accent' /> {t('common.madeIn')}{' '}
             {SITE_CONFIG.location.city}
           </p>
         </div>

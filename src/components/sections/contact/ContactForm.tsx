@@ -64,7 +64,7 @@ export function ContactForm() {
     return (
       <Card className='p-8 text-center'>
         <CheckCircle className='mx-auto h-16 w-16 text-success' />
-        <h3 className='mt-4 font-display text-2xl font-bold text-midnight'>
+        <h3 className='mt-4 font-display text-2xl font-bold text-black'>
           {t('contact.form.success')}
         </h3>
       </Card>
@@ -73,7 +73,7 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className='space-y-6'>
-      <h2 className='font-display text-2xl font-bold text-midnight'>
+      <h2 className='font-display text-2xl font-bold text-black'>
         {t('contact.options.form.title')}
       </h2>
       <p className='text-gray-600'>{t('contact.options.form.description')}</p>
@@ -87,7 +87,7 @@ export function ContactForm() {
           <Input
             {...register('name')}
             error={!!errors.name}
-            placeholder='Juan García'
+            placeholder={t('contact.form.namePlaceholder')}
           />
           {errors.name && (
             <p className='mt-1 text-sm text-error'>
@@ -103,7 +103,7 @@ export function ContactForm() {
             type='email'
             {...register('email')}
             error={!!errors.email}
-            placeholder='juan@empresa.com'
+            placeholder={t('contact.form.emailPlaceholder')}
           />
           {errors.email && (
             <p className='mt-1 text-sm text-error'>
@@ -122,7 +122,7 @@ export function ContactForm() {
           <Input
             type='tel'
             {...register('phone')}
-            placeholder='+34 600 000 000'
+            placeholder={t('contact.form.phonePlaceholder')}
           />
         </div>
         <div>
@@ -132,7 +132,7 @@ export function ContactForm() {
           <Input
             {...register('company')}
             error={!!errors.company}
-            placeholder='Empresa S.L.'
+            placeholder={t('contact.form.companyPlaceholder')}
           />
           {errors.company && (
             <p className='mt-1 text-sm text-error'>
@@ -147,7 +147,7 @@ export function ContactForm() {
         <label className='mb-2 block text-sm font-medium text-gray-700'>
           {t('contact.form.role')}
         </label>
-        <Input {...register('role')} placeholder='CEO, CTO, Director...' />
+        <Input {...register('role')} placeholder={t('contact.form.rolePlaceholder')} />
       </div>
 
       {/* Industry & Company Size */}
@@ -270,11 +270,11 @@ export function ContactForm() {
           type='checkbox'
           {...register('privacyConsent')}
           id='privacy'
-          className='mt-1 h-4 w-4 rounded border-gray-300 text-accent focus:ring-accent'
+          className='mt-1 h-4 w-4 rounded border-gray-300 text-black focus:ring-black'
         />
         <label htmlFor='privacy' className='text-sm text-gray-600'>
           {t('contact.form.privacy')}{' '}
-          <Link href='/privacidad' className='text-accent hover:underline'>
+          <Link href='/privacidad' className='text-black underline hover:text-gray-600'>
             {t('contact.form.privacyLink')}
           </Link>
           *

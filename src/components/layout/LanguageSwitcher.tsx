@@ -26,9 +26,7 @@ export function LanguageSwitcher() {
               onClick={() => handleLocaleChange(loc)}
               className={cn(
                 'px-1 py-0.5 text-sm font-medium uppercase transition-colors',
-                locale === loc
-                  ? 'text-accent'
-                  : 'text-gray-500 hover:text-midnight'
+                locale === loc ? 'text-black' : 'text-gray-500 hover:text-black'
               )}
               aria-label={`${t('language')}: ${localeNames[loc]}`}
             >

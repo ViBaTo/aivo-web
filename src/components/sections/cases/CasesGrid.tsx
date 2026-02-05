@@ -139,21 +139,21 @@ export function CasesGrid() {
                     {caseItem.featured && (
                       <Badge
                         variant='outline'
-                        className='absolute right-4 top-4 border-accent/50 text-accent'
+                        className='absolute right-4 top-4 border-white/50 text-white'
                       >
-                        Destacado
+                        {t('cases.featured')}
                       </Badge>
                     )}
                   </div>
 
                   <CardContent className='p-6'>
-                    <h3 className='font-display text-xl font-semibold text-midnight transition-colors group-hover:text-accent'>
+                    <h3 className='font-display text-xl font-semibold text-black transition-colors group-hover:text-gray-600'>
                       {caseItem.title}
                     </h3>
 
                     {/* Metric highlight */}
                     <div className='mt-3 flex items-baseline gap-2'>
-                      <span className='font-display text-3xl font-bold text-accent'>
+                      <span className='font-display text-3xl font-bold text-black'>
                         {caseItem.metric}
                       </span>
                       <span className='text-sm text-gray-500'>
@@ -165,7 +165,7 @@ export function CasesGrid() {
                       {caseItem.excerpt}
                     </p>
 
-                    <div className='mt-4 flex items-center text-sm font-medium text-midnight transition-colors group-hover:text-accent'>
+                    <div className='mt-4 flex items-center text-sm font-medium text-black transition-colors group-hover:text-gray-600'>
                       {t('cases.viewCase')}
                       <ArrowRight className='ml-1 h-4 w-4 transition-transform group-hover:translate-x-1' />
                     </div>

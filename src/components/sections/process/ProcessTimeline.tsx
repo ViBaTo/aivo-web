@@ -44,7 +44,7 @@ export function ProcessTimeline() {
                     }`}
                   >
                     {/* Timeline dot */}
-                    <div className='absolute left-8 top-0 z-10 hidden h-4 w-4 -translate-x-1/2 rounded-full border-4 border-accent bg-white lg:left-1/2 lg:block' />
+                    <div className='absolute left-8 top-0 z-10 hidden h-4 w-4 -translate-x-1/2 rounded-full border-4 border-black bg-white lg:left-1/2 lg:block' />
 
                     {/* Content */}
                     <div className='flex-1 lg:w-1/2 lg:px-12'>
@@ -60,14 +60,14 @@ export function ProcessTimeline() {
                         <CardContent className='p-6'>
                           {/* Icon and title */}
                           <div className='flex items-center gap-4'>
-                            <div className='flex h-14 w-14 items-center justify-center rounded-xl bg-midnight'>
-                              <Icon className='h-7 w-7 text-accent' />
+                            <div className='flex h-14 w-14 items-center justify-center rounded-xl bg-black'>
+                              <Icon className='h-7 w-7 text-white' />
                             </div>
                             <div>
                               <span className='text-sm font-medium text-gray-500'>
-                                Fase {index + 1}
+                                {t('phase')} {index + 1}
                               </span>
-                              <h3 className='font-display text-xl font-bold text-midnight'>
+                              <h3 className='font-display text-xl font-bold text-black'>
                                 {t(`steps.${step.key}.title`)}
                               </h3>
                             </div>
@@ -81,7 +81,7 @@ export function ProcessTimeline() {
                           {/* Details list */}
                           <div className='mt-4 space-y-2'>
                             <p className='text-xs font-semibold uppercase tracking-wider text-gray-500'>
-                              Qué hacemos
+                              {t('whatWeDo')}
                             </p>
                             <ul className='space-y-2'>
                               {[0, 1, 2].map((i) => (
@@ -97,11 +97,11 @@ export function ProcessTimeline() {
                           </div>
 
                           {/* Deliverables */}
-                          <div className='mt-4 rounded-lg bg-accent/10 p-3'>
-                            <p className='text-xs font-semibold uppercase tracking-wider text-accent'>
-                              Entregables
+                          <div className='mt-4 rounded-lg bg-black/5 p-3'>
+                            <p className='text-xs font-semibold uppercase tracking-wider text-black'>
+                              {t('deliverablesLabel')}
                             </p>
-                            <p className='mt-1 text-sm text-midnight'>
+                            <p className='mt-1 text-sm text-gray-700'>
                               {t(`steps.${step.key}.deliverables`)}
                             </p>
                           </div>
@@ -109,7 +109,7 @@ export function ProcessTimeline() {
                           {/* Your role */}
                           <div className='mt-4 rounded-lg bg-gray-50 p-3'>
                             <p className='text-xs font-semibold uppercase tracking-wider text-gray-500'>
-                              Tu rol
+                              {t('yourRoleLabel')}
                             </p>
                             <p className='mt-1 text-sm text-gray-600'>
                               {t(`steps.${step.key}.yourRole`)}

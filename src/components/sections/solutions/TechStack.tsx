@@ -1,25 +1,64 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
 import { FadeIn } from '@/components/animations'
 
 // Tech stack with local SVGs (fallback) or Simple Icons CDN
 const TECH_STACK = [
-  { name: 'OpenAI', category: 'AI', icon: 'openai', color: '412991', local: true },
+  {
+    name: 'OpenAI',
+    category: 'AI',
+    icon: 'openai',
+    color: '412991',
+    local: true
+  },
   { name: 'Anthropic', category: 'AI', icon: 'anthropic', color: '191919' },
-  { name: 'Azure AI', category: 'AI', icon: 'azure', color: '0078D4', local: true },
-  { name: 'Langchain', category: 'Framework', icon: 'langchain', color: '1C3C3C' },
+  {
+    name: 'Azure AI',
+    category: 'AI',
+    icon: 'azure',
+    color: '0078D4',
+    local: true
+  },
+  {
+    name: 'Langchain',
+    category: 'Framework',
+    icon: 'langchain',
+    color: '1C3C3C'
+  },
   { name: 'n8n', category: 'Automation', icon: 'n8n', color: 'EA4B71' },
   { name: 'Make', category: 'Automation', icon: 'make', color: '6D00CC' },
   { name: 'Python', category: 'Language', icon: 'python', color: '3776AB' },
-  { name: 'TypeScript', category: 'Language', icon: 'typescript', color: '3178C6' },
-  { name: 'Next.js', category: 'Framework', icon: 'nextdotjs', color: '000000' },
-  { name: 'PostgreSQL', category: 'Database', icon: 'postgresql', color: '4169E1' },
-  { name: 'Pinecone', category: 'Vector DB', icon: 'pinecone', color: '000000', local: true },
+  {
+    name: 'TypeScript',
+    category: 'Language',
+    icon: 'typescript',
+    color: '3178C6'
+  },
+  {
+    name: 'Next.js',
+    category: 'Framework',
+    icon: 'nextdotjs',
+    color: '000000'
+  },
+  {
+    name: 'PostgreSQL',
+    category: 'Database',
+    icon: 'postgresql',
+    color: '4169E1'
+  },
+  {
+    name: 'Pinecone',
+    category: 'Vector DB',
+    icon: 'pinecone',
+    color: '000000',
+    local: true
+  },
   { name: 'Vercel', category: 'Platform', icon: 'vercel', color: '000000' }
 ]
 
 // Helper to get icon URL
-const getIconUrl = (tech: typeof TECH_STACK[number]) => {
+const getIconUrl = (tech: (typeof TECH_STACK)[number]) => {
   if (tech.local) {
     return `/tech/${tech.icon}.svg`
   }
@@ -27,15 +66,17 @@ const getIconUrl = (tech: typeof TECH_STACK[number]) => {
 }
 
 export function TechStack() {
+  const t = useTranslations('solutionsPage')
+
   return (
     <section className='section-padding bg-gray-50'>
       <div className='container-custom'>
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl'>
-            Tecnologías
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl'>
+            {t('techStackTitle')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
-            Usamos lo mejor del mercado. Adaptado a tus necesidades.
+            {t('techStackSubtitle')}
           </p>
         </FadeIn>
 

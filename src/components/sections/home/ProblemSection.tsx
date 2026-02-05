@@ -22,7 +22,7 @@ export function ProblemSection() {
       <div className='container-custom'>
         {/* Section header */}
         <FadeIn>
-          <h2 className='text-center font-display text-3xl font-bold text-midnight sm:text-4xl md:text-5xl'>
+          <h2 className='text-center font-display text-3xl font-bold text-black sm:text-4xl md:text-5xl'>
             {t('title')}
           </h2>
         </FadeIn>
@@ -53,7 +53,7 @@ export function ProblemSection() {
 
         {/* Transition text */}
         <FadeIn delay={0.4}>
-          <p className='mt-16 text-center font-display text-2xl font-semibold text-accent sm:text-3xl'>
+          <p className='mt-16 text-center font-display text-2xl font-semibold text-black sm:text-3xl'>
             {t('transition')}
           </p>
         </FadeIn>

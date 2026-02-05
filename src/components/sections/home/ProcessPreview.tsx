@@ -22,7 +22,7 @@ export function ProcessPreview() {
       <div className='container-custom'>
         {/* Section header */}
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl md:text-5xl'>
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl md:text-5xl'>
             {t('title')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
@@ -44,21 +44,21 @@ export function ProcessPreview() {
                   <div className='relative text-center'>
                     {/* Step number */}
                     <div className='relative mx-auto mb-4 flex h-20 w-20 items-center justify-center'>
-                      <div className='absolute inset-0 rounded-full bg-accent/10' />
+                      <div className='absolute inset-0 rounded-full bg-black/5' />
                       <div className='relative flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-md'>
-                        <Icon className='h-8 w-8 text-midnight' />
+                        <Icon className='h-8 w-8 text-black' />
                       </div>
                       {/* Step number badge */}
-                      <div className='absolute -top-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-midnight-deeper'>
+                      <div className='absolute -top-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-black text-xs font-bold text-white'>
                         {index + 1}
                       </div>
                     </div>
 
                     {/* Content */}
-                    <h3 className='font-display text-lg font-bold text-midnight'>
+                    <h3 className='font-display text-lg font-bold text-black'>
                       {t(`steps.${step.key}.title`)}
                     </h3>
-                    <p className='mt-1 text-sm font-medium text-accent'>
+                    <p className='mt-1 text-sm font-medium text-gray-500'>
                       {t(`steps.${step.key}.week`)}
                     </p>
                     <p className='mt-2 text-sm text-gray-600'>

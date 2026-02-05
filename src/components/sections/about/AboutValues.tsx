@@ -21,7 +21,7 @@ export function AboutValues() {
     <section className='section-padding bg-gray-50'>
       <div className='container-custom'>
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl'>
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl'>
             {t('title')}
           </h2>
         </FadeIn>
@@ -34,11 +34,11 @@ export function AboutValues() {
                 <Card hover className='h-full p-6'>
                   <CardContent className='p-0'>
                     <div className='flex items-start gap-4'>
-                      <div className='flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent/10'>
-                        <Icon className='h-6 w-6 text-accent' />
+                      <div className='flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-black/5'>
+                        <Icon className='h-6 w-6 text-black' />
                       </div>
                       <div>
-                        <h3 className='font-display text-lg font-bold text-midnight'>
+                        <h3 className='font-display text-lg font-bold text-black'>
                           {t(`${key}.title`)}
                         </h3>
                         <p className='mt-2 text-gray-600'>

@@ -45,7 +45,7 @@ export function IndustriesSelector() {
       <div className='container-custom'>
         {/* Section header */}
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl md:text-5xl'>
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl md:text-5xl'>
             {t('title')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
@@ -112,7 +112,7 @@ export function IndustriesSelector() {
                 </div>
 
                 <h4 className='mb-4 text-sm font-semibold uppercase tracking-wider text-gray-400'>
-                  Pain Points
+                  {t('painPoints')}
                 </h4>
                 <ul className='space-y-3'>
                   {[0, 1, 2, 3].map((index) => (
@@ -129,14 +129,14 @@ export function IndustriesSelector() {
               {/* Right: Use cases */}
               <div className='space-y-4'>
                 <h4 className='text-sm font-semibold uppercase tracking-wider text-gray-500'>
-                  Soluciones
+                  {t('solutions')}
                 </h4>
                 {[0, 1, 2].map((index) => (
                   <div
                     key={index}
-                    className='rounded-xl border border-gray-200 bg-white p-6 transition-all hover:border-accent hover:shadow-md'
+                    className='rounded-xl border border-gray-200 bg-white p-6 transition-all hover:border-black hover:shadow-md'
                   >
-                    <h5 className='font-display text-lg font-semibold text-midnight'>
+                    <h5 className='font-display text-lg font-semibold text-black'>
                       {t(`${activeIndustry}.useCases.${index}.title`)}
                     </h5>
                     <p className='mt-2 text-gray-600'>

@@ -81,6 +81,7 @@ const FAQ_ITEMS_EN: FAQItem[] = [
 
 export function ProcessFAQ() {
   const locale = useLocale()
+  const t = useTranslations('process.faq')
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   const faqItems = locale === 'es' ? FAQ_ITEMS_ES : FAQ_ITEMS_EN
@@ -89,11 +90,11 @@ export function ProcessFAQ() {
     <section className='section-padding bg-gray-50'>
       <div className='container-custom'>
         <FadeIn className='text-center'>
-          <h2 className='font-display text-3xl font-bold text-midnight sm:text-4xl'>
-            Preguntas Frecuentes
+          <h2 className='font-display text-3xl font-bold text-black sm:text-4xl'>
+            {t('title')}
           </h2>
           <p className='mx-auto mt-4 max-w-2xl text-lg text-gray-600'>
-            Todo lo que necesitas saber sobre cómo trabajamos
+            {t('subtitle')}
           </p>
         </FadeIn>
 
@@ -107,7 +108,7 @@ export function ProcessFAQ() {
                   }
                   className='flex w-full items-center justify-between p-6 text-left'
                 >
-                  <h3 className='pr-4 font-display text-lg font-semibold text-midnight'>
+                  <h3 className='pr-4 font-display text-lg font-semibold text-black'>
                     {item.question}
                   </h3>
                   <ChevronDown

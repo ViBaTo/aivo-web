@@ -4,19 +4,19 @@ import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/lib/utils'
 
 const buttonVariants = cva(
-  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
+  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-midnight focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50',
   {
     variants: {
       variant: {
         primary:
-          'bg-accent text-midnight-deeper hover:bg-accent-light shadow-md hover:shadow-lg',
+          'bg-black text-white hover:bg-neutral-800 shadow-md hover:shadow-lg',
         secondary:
-          'bg-midnight text-white hover:bg-midnight-light shadow-md hover:shadow-lg',
+          'bg-white text-black hover:bg-neutral-100 shadow-md hover:shadow-lg border border-neutral-200',
         outline:
-          'border-2 border-midnight text-midnight hover:bg-midnight hover:text-white',
-        ghost: 'text-midnight hover:bg-midnight/10',
-        link: 'text-accent underline-offset-4 hover:underline',
-        dark: 'bg-midnight-deeper text-white hover:bg-midnight-dark border border-midnight-light/20'
+          'border-2 border-black text-black hover:bg-black hover:text-white',
+        ghost: 'text-black hover:bg-black/5',
+        link: 'text-black underline-offset-4 hover:underline',
+        dark: 'bg-white text-black hover:bg-neutral-100 border border-neutral-200'
       },
       size: {
         sm: 'h-9 px-4 text-sm',

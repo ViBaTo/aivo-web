@@ -40,25 +40,25 @@ export function ContactInfo() {
 
       {/* Contact details */}
       <Card className='p-6'>
-        <h3 className='font-display text-lg font-bold text-midnight'>
+        <h3 className='font-display text-lg font-bold text-black'>
           {t('info.email')}
         </h3>
         <a
           href={`mailto:${SITE_CONFIG.contact.email}`}
-          className='mt-2 block text-accent hover:underline'
+          className='mt-2 block text-black underline hover:text-gray-600'
         >
           {SITE_CONFIG.contact.email}
         </a>
 
         <div className='mt-6'>
-          <h3 className='font-display text-lg font-bold text-midnight'>
+          <h3 className='font-display text-lg font-bold text-black'>
             {t('info.location')}
           </h3>
           <a
             href={SITE_CONFIG.location.mapsUrl}
             target='_blank'
             rel='noopener noreferrer'
-            className='mt-2 flex items-center gap-2 text-gray-600 hover:text-accent transition-colors'
+            className='mt-2 flex items-center gap-2 text-gray-600 hover:text-black transition-colors'
           >
             <MapPin className='h-4 w-4 text-gray-400' />
             {SITE_CONFIG.location.address}, {SITE_CONFIG.location.postalCode}{' '}
@@ -67,7 +67,7 @@ export function ContactInfo() {
         </div>
 
         <div className='mt-6'>
-          <h3 className='font-display text-lg font-bold text-midnight'>
+          <h3 className='font-display text-lg font-bold text-black'>
             {t('info.response')}
           </h3>
           <p className='mt-2 flex items-center gap-2 text-gray-600'>

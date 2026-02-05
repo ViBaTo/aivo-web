@@ -165,7 +165,7 @@ export default async function CasePage({ params }: CasePageProps) {
           <div className='mx-auto max-w-3xl'>
             {/* Challenge */}
             <FadeIn>
-              <h2 className='font-display text-2xl font-bold text-midnight'>
+              <h2 className='font-display text-2xl font-bold text-black'>
                 El Reto
               </h2>
               <p className='mt-4 text-lg leading-relaxed text-gray-600'>
@@ -175,7 +175,7 @@ export default async function CasePage({ params }: CasePageProps) {
 
             {/* Solution */}
             <FadeIn delay={0.1}>
-              <h2 className='mt-12 font-display text-2xl font-bold text-midnight'>
+              <h2 className='mt-12 font-display text-2xl font-bold text-black'>
                 La Solución
               </h2>
               <p className='mt-4 text-lg leading-relaxed text-gray-600'>
@@ -185,7 +185,7 @@ export default async function CasePage({ params }: CasePageProps) {
 
             {/* Results */}
             <FadeIn delay={0.2}>
-              <h2 className='mt-12 font-display text-2xl font-bold text-midnight'>
+              <h2 className='mt-12 font-display text-2xl font-bold text-black'>
                 Los Resultados
               </h2>
               <ul className='mt-4 space-y-3'>
@@ -194,7 +194,7 @@ export default async function CasePage({ params }: CasePageProps) {
                     key={index}
                     className='flex items-start gap-3 text-lg text-gray-600'
                   >
-                    <span className='mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent' />
+                    <span className='mt-1.5 h-2 w-2 shrink-0 rounded-full bg-black' />
                     {result}
                   </li>
                 ))}
@@ -203,7 +203,7 @@ export default async function CasePage({ params }: CasePageProps) {
 
             {/* Technologies */}
             <FadeIn delay={0.3}>
-              <h2 className='mt-12 font-display text-2xl font-bold text-midnight'>
+              <h2 className='mt-12 font-display text-2xl font-bold text-black'>
                 Tecnologías
               </h2>
               <div className='mt-4 flex flex-wrap gap-2'>
