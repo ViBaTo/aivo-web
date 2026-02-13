@@ -59,13 +59,28 @@ export function Header() {
           <nav className='flex h-20 items-center justify-between'>
             {/* Logo */}
             <Link href='/' className='relative z-50 flex items-center gap-2'>
+              {/* Reduced logo for mobile */}
               <Image
-                src='/logoAIVo.svg'
+                src='/logos/logoA.svg'
+                alt={SITE_CONFIG.name}
+                width={163}
+                height={162}
+                className={cn(
+                  'h-10 w-auto transition-all duration-300 lg:hidden',
+                  !isScrolled && !isMobileMenuOpen &&
+                    'brightness-0 invert'
+                )}
+                priority
+                unoptimized
+              />
+              {/* Full logo for desktop */}
+              <Image
+                src='/logos/logoAIVo.svg'
                 alt={SITE_CONFIG.name}
                 width={278}
                 height={162}
                 className={cn(
-                  'h-10 w-auto transition-all duration-300',
+                  'hidden h-10 w-auto transition-all duration-300 lg:block',
                   !isScrolled &&
                     'brightness-0 invert sepia saturate-[5] hue-rotate-15'
                 )}
@@ -113,7 +128,12 @@ export function Header() {
               {isMobileMenuOpen ? (
                 <X className='h-6 w-6 text-black' />
               ) : (
-                <Menu className='h-6 w-6 text-black' />
+                <Menu
+                  className={cn(
+                    'h-6 w-6 transition-colors duration-300',
+                    isScrolled ? 'text-black' : 'text-white'
+                  )}
+                />
               )}
             </button>
           </nav>

@@ -22,7 +22,7 @@ export function Footer() {
           <div className='lg:col-span-1'>
             <Link href='/' className='inline-block'>
               <Image
-                src='/logoAIVo.svg'
+                src='/logos/logoAIVo.svg'
                 alt={SITE_CONFIG.name}
                 width={278}
                 height={162}
