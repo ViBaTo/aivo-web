@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "AIVO by VIBATO | Custom Artificial Intelligence",
-    "description": "Bespoke AI projects for companies that want to lead their industry. Intelligent automation, AI assistants and predictive analytics."
+    "description": "AIVO is VIBATO's bespoke arm. Custom AI projects for companies that want to lead their industry."
   },
   "nav": {
     "solutions": "Solutions",
@@ -370,8 +370,8 @@
       }
     },
     "vibato": {
-      "title": "Part of VIBATO",
-      "description": "AIVO is the artificial intelligence division of VIBATO, a company specialized in custom technology solutions."
+      "title": "VIBATO Bespoke",
+      "description": "AIVO is VIBATO's bespoke arm: the division dedicated to designing and building custom artificial intelligence solutions for companies that want to lead their industry."
     },
     "products": {
       "title": "From bespoke project to product",
@@ -470,7 +470,7 @@
     "cta": "Explore our products at vibato.io →"
   },
   "footer": {
-    "tagline": "Artificial Intelligence. Designed for you.",
+    "tagline": "VIBATO's bespoke arm. Custom Artificial Intelligence.",
     "navigation": "Navigation",
     "products": "Products",
     "viewAll": "View all at vibato.io",

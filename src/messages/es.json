@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "AIVO by VIBATO | Inteligencia Artificial a Medida",
-    "description": "Proyectos bespoke de IA para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo."
+    "description": "AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector."
   },
   "nav": {
     "solutions": "Soluciones",
@@ -370,8 +370,8 @@
       }
     },
     "vibato": {
-      "title": "Parte de VIBATO",
-      "description": "AIVO es la división de inteligencia artificial de VIBATO, empresa especializada en soluciones tecnológicas a medida."
+      "title": "VIBATO Bespoke",
+      "description": "AIVO es la rama bespoke de VIBATO: la división dedicada a diseñar y construir soluciones de inteligencia artificial a medida para empresas que quieren liderar su sector."
     },
     "products": {
       "title": "Del proyecto bespoke al producto",
@@ -470,7 +470,7 @@
     "cta": "Conoce nuestros productos en vibato.io →"
   },
   "footer": {
-    "tagline": "Inteligencia Artificial. Diseñada para ti.",
+    "tagline": "La rama bespoke de VIBATO. Inteligencia Artificial a medida.",
     "navigation": "Navegación",
     "products": "Productos",
     "viewAll": "Ver todos en vibato.io",

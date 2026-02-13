@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   name: 'AIVO',
   tagline: 'Inteligencia Artificial. Diseñada para ti.',
   description:
-    'Proyectos bespoke de IA para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo a medida.',
+    'AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo.',
   url: 'https://vibato.ai',
   locale: 'es',
 

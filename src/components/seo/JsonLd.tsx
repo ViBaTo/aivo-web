@@ -13,8 +13,8 @@ export function OrganizationJsonLd({ locale = 'es' }: OrganizationJsonLdProps) {
     logo: `${SITE_CONFIG.url}/logo.png`,
     description:
       locale === 'es'
-        ? 'Proyectos bespoke de IA para empresas que quieren liderar su sector.'
-        : 'Bespoke AI projects for companies that want to lead their industry.',
+        ? 'AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector.'
+        : 'AIVO is VIBATO\'s bespoke arm. Custom AI projects for companies that want to lead their industry.',
     sameAs: [SITE_CONFIG.social.linkedin].filter(Boolean),
     contactPoint: {
       '@type': 'ContactPoint',
@@ -53,8 +53,8 @@ export function LocalBusinessJsonLd({
     name: SITE_CONFIG.name,
     description:
       locale === 'es'
-        ? 'Agencia de proyectos bespoke de Inteligencia Artificial'
-        : 'Bespoke Artificial Intelligence projects agency',
+        ? 'AIVO, la rama bespoke de VIBATO. Proyectos de Inteligencia Artificial a medida.'
+        : 'AIVO, VIBATO\'s bespoke arm. Custom Artificial Intelligence projects.',
     url: SITE_CONFIG.url,
     email: SITE_CONFIG.contact.email,
     address: {

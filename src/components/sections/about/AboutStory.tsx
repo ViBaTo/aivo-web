@@ -33,10 +33,13 @@ export function AboutStory() {
             </Card>
           </FadeIn>
 
-          {/* VIBATO connection */}
+          {/* VIBATO Bespoke connection */}
           <FadeIn delay={0.3}>
             <Card className='mt-6 bg-midnight-deeper p-8 text-white'>
-              <h3 className='font-display text-xl font-bold text-accent'>
+              <span className='inline-block rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent'>
+                VIBATO Bespoke
+              </span>
+              <h3 className='mt-3 font-display text-xl font-bold text-accent'>
                 {t('vibato.title')}
               </h3>
               <p className='mt-4 text-gray-300'>{t('vibato.description')}</p>

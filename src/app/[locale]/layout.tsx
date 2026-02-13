@@ -44,8 +44,8 @@ export async function generateMetadata({
 
   const description =
     locale === 'es'
-      ? 'Proyectos bespoke de IA para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo.'
-      : 'Bespoke AI projects for companies that want to lead their industry. Intelligent automation, AI assistants and predictive analytics.'
+      ? 'AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo.'
+      : 'AIVO is VIBATO\'s bespoke arm. Custom AI projects for companies that want to lead their industry. Intelligent automation, AI assistants and predictive analytics.'
 
   return {
     title: {
