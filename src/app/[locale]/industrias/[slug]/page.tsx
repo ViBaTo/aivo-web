@@ -2,12 +2,9 @@ import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
 import {
-  Stethoscope,
   Factory,
-  ShoppingBag,
-  Briefcase,
-  Building2,
-  UtensilsCrossed,
+  Ruler,
+  Truck,
   ArrowRight,
   CheckCircle
 } from 'lucide-react'
@@ -23,12 +20,15 @@ const INDUSTRY_ICONS: Record<
   IndustryId,
   React.ComponentType<{ className?: string }>
 > = {
-  healthcare: Stethoscope,
   industrial: Factory,
-  retail: ShoppingBag,
-  services: Briefcase,
-  realestate: Building2,
-  hospitality: UtensilsCrossed
+  architecture: Ruler,
+  logistics: Truck
+}
+
+const SLUG_TO_CTA_NOUN: Record<string, { es: string; en: string }> = {
+  industrial: { es: 'fábrica', en: 'factory' },
+  arquitectura: { es: 'estudio', en: 'studio' },
+  logistica: { es: 'operación', en: 'operation' }
 }
 
 interface IndustryPageProps {
@@ -69,6 +69,8 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
 
   const t = await getTranslations({ locale, namespace: 'industries' })
   const Icon = INDUSTRY_ICONS[industry.id]
+  const isEs = locale === 'es'
+  const ctaNoun = SLUG_TO_CTA_NOUN[slug] || { es: 'negocio', en: 'business' }
 
   return (
     <>
@@ -88,7 +90,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
               {t(`${industry.id}.name`)}
             </Badge>
             <h1 className='font-display text-4xl font-bold text-white sm:text-5xl md:text-6xl'>
-              IA para {t(`${industry.id}.name`)}
+              {isEs ? 'IA para' : 'AI for'} {t(`${industry.id}.name`)}
             </h1>
             <p className='mt-6 text-xl text-gray-300'>
               {t(`${industry.id}.description`)}
@@ -102,7 +104,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
         <div className='container-custom'>
           <FadeIn>
             <h2 className='text-center font-display text-3xl font-bold text-black sm:text-4xl'>
-              Entendemos tus retos
+              {isEs ? 'Entendemos tus retos' : 'We understand your challenges'}
             </h2>
           </FadeIn>
 
@@ -138,11 +140,12 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
         <div className='container-custom'>
           <FadeIn>
             <h2 className='text-center font-display text-3xl font-bold text-black sm:text-4xl'>
-              Soluciones para tu sector
+              {isEs ? 'Soluciones para tu sector' : 'Solutions for your sector'}
             </h2>
             <p className='mx-auto mt-4 max-w-2xl text-center text-lg text-gray-600'>
-              Casos de uso probados que están transformando empresas como la
-              tuya
+              {isEs
+                ? 'Capacidades que diseñamos para empresas como la tuya'
+                : 'Capabilities we design for companies like yours'}
             </p>
           </FadeIn>
 
@@ -161,10 +164,6 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
                     <p className='mt-3 text-gray-600'>
                       {t(`${industry.id}.useCases.${index}.description`)}
                     </p>
-                    <div className='mt-4 flex items-center gap-2 text-sm font-medium text-success'>
-                      <CheckCircle className='h-4 w-4' />
-                      Resultados probados
-                    </div>
                   </CardContent>
                 </Card>
               </StaggerItem>
@@ -179,26 +178,18 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
           <FadeIn>
             <Card className='bg-midnight-deeper p-8 text-center text-white md:p-12'>
               <h2 className='font-display text-3xl font-bold'>
-                Hablemos de tu{' '}
-                {slug === 'salud'
-                  ? 'clínica'
-                  : slug === 'industrial'
-                    ? 'fábrica'
-                    : slug === 'retail'
-                      ? 'tienda'
-                      : slug === 'servicios'
-                        ? 'despacho'
-                        : slug === 'inmobiliario'
-                          ? 'inmobiliaria'
-                          : 'hotel'}
+                {isEs
+                  ? `Hablemos de tu ${ctaNoun.es}`
+                  : `Let's talk about your ${ctaNoun.en}`}
               </h2>
               <p className='mx-auto mt-4 max-w-xl text-gray-300'>
-                30 minutos para entender tu caso y explorar cómo la IA puede
-                transformar tu operativa.
+                {isEs
+                  ? '30 minutos para entender tu caso y explorar cómo la IA puede transformar tu operativa.'
+                  : '30 minutes to understand your case and explore how AI can transform your operations.'}
               </p>
               <Button asChild size='lg' className='mt-8'>
                 <Link href='/contacto'>
-                  Agenda una Discovery Call
+                  {isEs ? 'Agenda una Discovery Call' : 'Schedule a Discovery Call'}
                   <ArrowRight className='ml-2 h-5 w-5' />
                 </Link>
               </Button>

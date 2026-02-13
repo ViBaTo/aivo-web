@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
-import { ArrowLeft, Clock, Tag } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { Button } from '@/components/ui/Button'
 import { Badge } from '@/components/ui/Badge'
@@ -9,78 +9,92 @@ import { Card } from '@/components/ui/Card'
 import { FadeIn } from '@/components/animations'
 import { FinalCTA } from '@/components/sections/home/FinalCTA'
 
-// Sample case data - replace with actual data fetching from markdown/CMS
-const CASES_DATA: Record<
+const CAPABILITIES_DATA: Record<
   string,
   {
-    title: string
+    titleEs: string
+    titleEn: string
     industry: string
-    industryLabel: string
-    metric: string
-    metricLabel: string
-    duration: string
-    challenge: string
-    solution: string
-    results: string[]
+    industryLabelEs: string
+    industryLabelEn: string
+    descriptionEs: string
+    descriptionEn: string
+    whatWeBuildEs: string[]
+    whatWeBuildEn: string[]
     technologies: string[]
   }
 > = {
-  'clinica-estetica-premium': {
-    title: 'Clínica Estética Premium',
-    industry: 'healthcare',
-    industryLabel: 'Salud',
-    metric: '-70%',
-    metricLabel: 'tiempo de gestión',
-    duration: '8 semanas',
-    challenge:
-      'La clínica gestionaba más de 200 citas semanales de forma manual. El equipo de recepción dedicaba el 80% de su tiempo a llamadas de confirmación, reagendamiento y responder consultas repetitivas. Los no-shows alcanzaban el 25% y se perdían oportunidades por falta de seguimiento.',
-    solution:
-      'Implementamos un sistema integral de automatización que incluye un chatbot de WhatsApp para gestión de citas, recordatorios automáticos personalizados, y un asistente de triaje que cualifica pacientes antes de su primera visita. El sistema se integró con su software de gestión clínica existente.',
-    results: [
-      'Reducción del 70% en tiempo dedicado a gestión administrativa',
-      'No-shows reducidos del 25% al 8%',
-      'Aumento del 40% en nuevas consultas cualificadas',
-      'Satisfacción del paciente aumentada en 4.8/5'
-    ],
-    technologies: ['OpenAI GPT-4', 'WhatsApp Business API', 'n8n', 'PostgreSQL']
-  },
-  'fabricante-componentes': {
-    title: 'Fabricante de Componentes',
+  'documentacion-tecnica-ia': {
+    titleEs: 'Documentación técnica con IA',
+    titleEn: 'AI-Powered Technical Documentation',
     industry: 'industrial',
-    industryLabel: 'Industrial',
-    metric: '+40%',
-    metricLabel: 'eficiencia operativa',
-    duration: '12 semanas',
-    challenge:
-      'Una fábrica con 3 líneas de producción experimentaba paradas no planificadas frecuentes, costando miles de euros por hora. El mantenimiento era reactivo y no había forma de predecir fallos antes de que ocurrieran.',
-    solution:
-      'Desarrollamos un sistema de mantenimiento predictivo que analiza datos de sensores IoT en tiempo real. El sistema utiliza modelos de machine learning para predecir fallos con hasta 72 horas de anticipación, permitiendo mantenimiento planificado.',
-    results: [
-      'Reducción del 65% en paradas no planificadas',
-      'Aumento del 40% en eficiencia operativa',
-      'ROI alcanzado en 4 meses',
-      'Ahorro estimado de 180.000€ anuales'
+    industryLabelEs: 'Industrial',
+    industryLabelEn: 'Industrial',
+    descriptionEs:
+      'Diseñamos sistemas que generan fichas técnicas, manuales y documentación de producto de forma automática a partir de planos CAD, PDFs y bases de datos existentes. Ideal para fabricantes que gestionan catálogos extensos y necesitan mantener la documentación actualizada sin invertir cientos de horas manuales.',
+    descriptionEn:
+      'We design systems that automatically generate technical sheets, manuals and product documentation from CAD drawings, PDFs and existing databases. Ideal for manufacturers managing extensive catalogs who need to keep documentation updated without investing hundreds of manual hours.',
+    whatWeBuildEs: [
+      'Extracción inteligente de datos desde planos CAD y PDFs técnicos',
+      'Generación automática de fichas de producto multiidioma',
+      'Integración con ERPs y sistemas de gestión documental existentes',
+      'Pipelines de actualización automática cuando cambian los datos de origen'
     ],
-    technologies: ['Python', 'TensorFlow', 'Azure IoT Hub', 'Power BI']
+    whatWeBuildEn: [
+      'Intelligent data extraction from CAD drawings and technical PDFs',
+      'Automatic generation of multi-language product sheets',
+      'Integration with existing ERPs and document management systems',
+      'Auto-update pipelines when source data changes'
+    ],
+    technologies: ['OpenAI GPT-4', 'Python', 'n8n', 'PostgreSQL', 'Langchain']
   },
-  'ecommerce-moda': {
-    title: 'E-commerce de Moda',
-    industry: 'retail',
-    industryLabel: 'Retail',
-    metric: '+85%',
-    metricLabel: 'conversión en chat',
-    duration: '6 semanas',
-    challenge:
-      'El e-commerce recibía miles de consultas diarias sobre tallas, disponibilidad y recomendaciones. El equipo de atención al cliente estaba saturado y muchas oportunidades de venta se perdían fuera del horario comercial.',
-    solution:
-      'Creamos un asistente de ventas inteligente que entiende preferencias de estilo, recomienda productos basándose en el historial del usuario, y guía el proceso de compra. El bot maneja el 85% de las consultas automáticamente.',
-    results: [
-      'Aumento del 85% en conversión de chats a ventas',
-      'Ticket medio aumentado un 23%',
-      'Reducción del 60% en carga del equipo de soporte',
-      'Disponibilidad 24/7 sin coste adicional'
+  'automatizacion-proyectos-arquitectura': {
+    titleEs: 'Automatización de proyectos de arquitectura',
+    titleEn: 'Architecture Project Automation',
+    industry: 'architecture',
+    industryLabelEs: 'Arquitectura y Diseño',
+    industryLabelEn: 'Architecture & Design',
+    descriptionEs:
+      'Construimos herramientas de IA para estudios de arquitectura y diseño que automatizan la gestión documental, el seguimiento de obra y la generación de memorias técnicas. Reducimos el tiempo administrativo para que los profesionales se centren en diseñar.',
+    descriptionEn:
+      'We build AI tools for architecture and design studios that automate document management, construction tracking and technical report generation. We reduce administrative time so professionals can focus on designing.',
+    whatWeBuildEs: [
+      'Generación automática de memorias técnicas y pliegos de condiciones',
+      'Seguimiento inteligente de hitos y plazos de obra',
+      'Asistentes de documentación que organizan y clasifican planos',
+      'Sistemas de alertas y notificaciones para cumplimiento normativo'
     ],
-    technologies: ['OpenAI', 'Langchain', 'Shopify API', 'Pinecone']
+    whatWeBuildEn: [
+      'Automatic generation of technical reports and specifications',
+      'Intelligent tracking of milestones and construction deadlines',
+      'Documentation assistants that organize and classify drawings',
+      'Alert and notification systems for regulatory compliance'
+    ],
+    technologies: ['OpenAI', 'Python', 'Make', 'PostgreSQL', 'Next.js']
+  },
+  'optimizacion-logistica-ia': {
+    titleEs: 'Optimización logística con IA',
+    titleEn: 'AI Logistics Optimization',
+    industry: 'logistics',
+    industryLabelEs: 'Logística',
+    industryLabelEn: 'Logistics',
+    descriptionEs:
+      'Desarrollamos soluciones de IA para empresas de logística y distribución que optimizan rutas, gestionan inventarios de forma predictiva y automatizan la planificación de almacén. El objetivo: mover más, con menos recursos y cero sorpresas.',
+    descriptionEn:
+      'We develop AI solutions for logistics and distribution companies that optimize routes, manage inventories predictively and automate warehouse planning. The goal: move more, with fewer resources and zero surprises.',
+    whatWeBuildEs: [
+      'Algoritmos de optimización de rutas en tiempo real',
+      'Predicción de demanda para planificación de inventario',
+      'Automatización de la asignación de recursos en almacén',
+      'Dashboards inteligentes con visibilidad end-to-end de la cadena'
+    ],
+    whatWeBuildEn: [
+      'Real-time route optimization algorithms',
+      'Demand forecasting for inventory planning',
+      'Automated warehouse resource allocation',
+      'Intelligent dashboards with end-to-end supply chain visibility'
+    ],
+    technologies: ['Python', 'TensorFlow', 'Azure', 'PostgreSQL', 'Power BI']
   }
 }
 
@@ -92,31 +106,40 @@ export async function generateMetadata({
   params
 }: CasePageProps): Promise<Metadata> {
   const { slug, locale } = await params
-  const caseData = CASES_DATA[slug]
+  const caseData = CAPABILITIES_DATA[slug]
 
   if (!caseData) {
-    return { title: 'Case not found' }
+    return { title: 'Not found' }
   }
 
+  const title = locale === 'es' ? caseData.titleEs : caseData.titleEn
+  const description = locale === 'es' ? caseData.descriptionEs : caseData.descriptionEn
+
   return {
-    title: `${caseData.title} | AIVO`,
-    description: caseData.challenge.slice(0, 160)
+    title: `${title} | AIVO`,
+    description: description.slice(0, 160)
   }
 }
 
 export async function generateStaticParams() {
-  return Object.keys(CASES_DATA).map((slug) => ({ slug }))
+  return Object.keys(CAPABILITIES_DATA).map((slug) => ({ slug }))
 }
 
 export default async function CasePage({ params }: CasePageProps) {
   const { locale, slug } = await params
   setRequestLocale(locale)
 
-  const caseData = CASES_DATA[slug]
+  const caseData = CAPABILITIES_DATA[slug]
 
   if (!caseData) {
     notFound()
   }
+
+  const isEs = locale === 'es'
+  const title = isEs ? caseData.titleEs : caseData.titleEn
+  const industryLabel = isEs ? caseData.industryLabelEs : caseData.industryLabelEn
+  const description = isEs ? caseData.descriptionEs : caseData.descriptionEn
+  const whatWeBuild = isEs ? caseData.whatWeBuildEs : caseData.whatWeBuildEn
 
   return (
     <>
@@ -129,32 +152,17 @@ export default async function CasePage({ params }: CasePageProps) {
               className='mb-6 inline-flex items-center gap-2 text-gray-400 transition-colors hover:text-accent'
             >
               <ArrowLeft className='h-4 w-4' />
-              Volver a casos
+              {isEs ? 'Volver' : 'Back'}
             </Link>
           </FadeIn>
 
           <FadeIn delay={0.1}>
             <Badge variant='accent' className='mb-4'>
-              {caseData.industryLabel}
+              {industryLabel}
             </Badge>
             <h1 className='font-display text-4xl font-bold text-white sm:text-5xl'>
-              {caseData.title}
+              {title}
             </h1>
-          </FadeIn>
-
-          <FadeIn delay={0.2}>
-            <div className='mt-8 flex flex-wrap items-center gap-6'>
-              <div className='flex items-baseline gap-2'>
-                <span className='font-display text-5xl font-bold text-accent'>
-                  {caseData.metric}
-                </span>
-                <span className='text-gray-300'>{caseData.metricLabel}</span>
-              </div>
-              <div className='flex items-center gap-2 text-gray-400'>
-                <Clock className='h-5 w-5' />
-                <span>{caseData.duration}</span>
-              </div>
-            </div>
           </FadeIn>
         </div>
       </section>
@@ -163,48 +171,35 @@ export default async function CasePage({ params }: CasePageProps) {
       <section className='section-padding bg-white'>
         <div className='container-custom'>
           <div className='mx-auto max-w-3xl'>
-            {/* Challenge */}
+            {/* Description */}
             <FadeIn>
-              <h2 className='font-display text-2xl font-bold text-black'>
-                El Reto
-              </h2>
-              <p className='mt-4 text-lg leading-relaxed text-gray-600'>
-                {caseData.challenge}
+              <p className='text-lg leading-relaxed text-gray-600'>
+                {description}
               </p>
             </FadeIn>
 
-            {/* Solution */}
+            {/* What we build */}
             <FadeIn delay={0.1}>
               <h2 className='mt-12 font-display text-2xl font-bold text-black'>
-                La Solución
-              </h2>
-              <p className='mt-4 text-lg leading-relaxed text-gray-600'>
-                {caseData.solution}
-              </p>
-            </FadeIn>
-
-            {/* Results */}
-            <FadeIn delay={0.2}>
-              <h2 className='mt-12 font-display text-2xl font-bold text-black'>
-                Los Resultados
+                {isEs ? 'Lo que construimos' : 'What we build'}
               </h2>
               <ul className='mt-4 space-y-3'>
-                {caseData.results.map((result, index) => (
+                {whatWeBuild.map((item, index) => (
                   <li
                     key={index}
                     className='flex items-start gap-3 text-lg text-gray-600'
                   >
                     <span className='mt-1.5 h-2 w-2 shrink-0 rounded-full bg-black' />
-                    {result}
+                    {item}
                   </li>
                 ))}
               </ul>
             </FadeIn>
 
             {/* Technologies */}
-            <FadeIn delay={0.3}>
+            <FadeIn delay={0.2}>
               <h2 className='mt-12 font-display text-2xl font-bold text-black'>
-                Tecnologías
+                {isEs ? 'Tecnologías' : 'Technologies'}
               </h2>
               <div className='mt-4 flex flex-wrap gap-2'>
                 {caseData.technologies.map((tech) => (
@@ -216,16 +211,22 @@ export default async function CasePage({ params }: CasePageProps) {
             </FadeIn>
 
             {/* CTA */}
-            <FadeIn delay={0.4}>
+            <FadeIn delay={0.3}>
               <Card className='mt-12 bg-midnight-deeper p-8 text-center text-white'>
                 <h3 className='font-display text-xl font-bold'>
-                  ¿Tienes un reto similar?
+                  {isEs
+                    ? '¿Tienes un proyecto similar?'
+                    : 'Have a similar project?'}
                 </h3>
                 <p className='mt-2 text-gray-300'>
-                  Cuéntanos tu caso y exploramos cómo podemos ayudarte.
+                  {isEs
+                    ? 'Cuéntanos tu caso y exploramos cómo podemos ayudarte.'
+                    : 'Tell us about your case and let\'s explore how we can help.'}
                 </p>
                 <Button asChild className='mt-6'>
-                  <Link href='/contacto'>Hablemos de tu proyecto</Link>
+                  <Link href='/contacto'>
+                    {isEs ? 'Hablemos de tu proyecto' : 'Let\'s talk about your project'}
+                  </Link>
                 </Button>
               </Card>
             </FadeIn>

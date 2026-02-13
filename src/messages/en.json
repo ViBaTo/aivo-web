@@ -18,9 +18,6 @@
     "cta": "Discover what we can do for you",
     "scroll": "Scroll to explore"
   },
-  "trustBar": {
-    "title": "Companies that have already transformed their business"
-  },
   "problem": {
     "title": "Sound familiar?",
     "items": {
@@ -33,8 +30,8 @@
         "description": "Valuable information no one has time to analyze"
       },
       "competition": {
-        "title": "Competition already uses AI. You're still thinking about it.",
-        "description": "Every day that passes, the technology gap grows"
+        "title": "The window of opportunity is closing",
+        "description": "Companies in your sector are already implementing AI. Every month that passes, catching up costs more."
       },
       "gap": {
         "title": "You know you need to change, but don't know how",
@@ -64,150 +61,78 @@
   "industries": {
     "title": "Your industry. Our expertise.",
     "subtitle": "We know the specific challenges of each sector",
-    "cta": "See how we did it",
+    "cta": "Let's talk about your sector",
     "painPoints": "Pain Points",
     "solutions": "Solutions",
-    "healthcare": {
-      "name": "Healthcare",
-      "description": "Optimize clinical management and improve patient experience",
-      "painPoints": [
-        "Chaotic appointment management and lost patients",
-        "Endless administration stealing clinical time",
-        "Difficulty tracking patient follow-ups",
-        "Unprocessed patient feedback"
-      ],
-      "useCases": [
-        {
-          "title": "Intelligent triage chatbot",
-          "description": "Qualify patients 24/7 and automatically assign urgencies"
-        },
-        {
-          "title": "Reminder automation",
-          "description": "Reduce no-shows by up to 60% with personalized communication"
-        },
-        {
-          "title": "Feedback analysis",
-          "description": "Turn opinions into concrete improvement actions"
-        }
-      ]
-    },
     "industrial": {
       "name": "Industrial & Manufacturing",
       "description": "Increase efficiency and reduce costly errors",
       "painPoints": [
         "Slow manual processes prone to errors",
         "Reactive maintenance causing unexpected stops",
-        "Lack of real-time production visibility",
+        "Outdated and scattered technical documentation",
         "Inconsistent quality control"
       ],
       "useCases": [
         {
-          "title": "Predictive maintenance",
-          "description": "Anticipate failures before they happen and reduce downtime by 40%"
+          "title": "AI-Powered Technical Documentation",
+          "description": "Auto-generate technical sheets from CAD drawings and PDFs"
         },
         {
-          "title": "AI vision quality control",
+          "title": "AI Vision Quality Control",
           "description": "Detect defects invisible to the human eye in real-time"
         },
         {
-          "title": "Document automation",
-          "description": "Digitize and process technical documentation automatically"
+          "title": "Predictive Maintenance",
+          "description": "Anticipate failures before they happen and plan downtime"
         }
       ]
     },
-    "retail": {
-      "name": "Retail & E-commerce",
-      "description": "Personalize shopping experience and optimize operations",
+    "architecture": {
+      "name": "Architecture & Design",
+      "description": "Automate document management and enhance design workflows",
       "painPoints": [
-        "Overwhelmed customer service and high wait times",
-        "Non-existent or very basic personalization",
+        "Technical reports and specs consuming weeks",
+        "Manual tracking of construction milestones",
+        "Documentation scattered across teams and tools",
+        "Regulatory compliance hard to verify"
+      ],
+      "useCases": [
+        {
+          "title": "Technical Report Generation",
+          "description": "Automatically create reports and specifications"
+        },
+        {
+          "title": "Intelligent Construction Tracking",
+          "description": "Automatic alerts for milestones, deadlines and deviations"
+        },
+        {
+          "title": "AI Document Management",
+          "description": "Organize, classify and search drawings and documents instantly"
+        }
+      ]
+    },
+    "logistics": {
+      "name": "Logistics & Distribution",
+      "description": "Optimize routes, warehouse and supply chain",
+      "painPoints": [
+        "Inefficient routes wasting time and fuel",
         "Misaligned inventory: excess or stockouts",
-        "Low conversions in digital channels"
+        "Manual and reactive warehouse planning",
+        "Lack of end-to-end supply chain visibility"
       ],
       "useCases": [
         {
-          "title": "Intelligent sales chatbots",
-          "description": "Assistants that recommend products and close sales 24/7"
+          "title": "Real-time Route Optimization",
+          "description": "Algorithms that calculate optimal routes based on traffic, load and priorities"
         },
         {
-          "title": "Personalized recommendations",
-          "description": "Increase average ticket with behavior-based suggestions"
+          "title": "Demand Forecasting",
+          "description": "Anticipate what you'll need and when to prevent stockouts"
         },
         {
-          "title": "Demand forecasting",
-          "description": "Optimize inventory by predicting what will sell and when"
-        }
-      ]
-    },
-    "services": {
-      "name": "Professional Services",
-      "description": "Automate the repetitive and enhance the strategic",
-      "painPoints": [
-        "Endless documentation consuming hours",
-        "Slow and expensive manual research",
-        "Long client onboarding processes",
-        "Admin tasks taking billable time"
-      ],
-      "useCases": [
-        {
-          "title": "Document automation",
-          "description": "Generate contracts, reports and proposals in minutes"
-        },
-        {
-          "title": "Research assistants",
-          "description": "AI that searches, summarizes and analyzes information for you"
-        },
-        {
-          "title": "Intake automation",
-          "description": "Qualify and onboard clients automatically"
-        }
-      ]
-    },
-    "realestate": {
-      "name": "Real Estate",
-      "description": "Qualify leads and accelerate the sales cycle",
-      "painPoints": [
-        "Unqualified leads wasting time",
-        "Manual follow-up of hundreds of contacts",
-        "Slow and imprecise valuations",
-        "Lost opportunities due to slow response"
-      ],
-      "useCases": [
-        {
-          "title": "Automatic lead qualification",
-          "description": "Bot that filters and scores prospects before they reach you"
-        },
-        {
-          "title": "Automated follow-up",
-          "description": "Personalized nurturing that maintains interest until appointment"
-        },
-        {
-          "title": "AI market analysis",
-          "description": "Precise valuations based on real-time data"
-        }
-      ]
-    },
-    "hospitality": {
-      "name": "Hospitality & Tourism",
-      "description": "Improve guest experience and optimize operations",
-      "painPoints": [
-        "Lost bookings due to lack of immediate response",
-        "Multilingual support difficult to manage",
-        "Negative reviews damaging reputation",
-        "Manual management of multiple channels"
-      ],
-      "useCases": [
-        {
-          "title": "24/7 booking assistant",
-          "description": "Multilingual chatbot that converts inquiries into bookings"
-        },
-        {
-          "title": "Multilingual support",
-          "description": "Support in any language without increasing staff"
-        },
-        {
-          "title": "Reputation management",
-          "description": "Monitor and respond to reviews automatically"
+          "title": "Warehouse Automation",
+          "description": "Intelligent resource allocation and picking optimization"
         }
       ]
     }
@@ -312,23 +237,35 @@
     }
   },
   "cases": {
-    "title": "Results that speak",
-    "subtitle": "Real projects. Real metrics. Real transformations.",
-    "viewCase": "View full case",
-    "featured": "Featured",
-    "filters": {
-      "all": "All",
-      "industry": "Industry",
-      "solution": "Solution"
-    },
-    "detail": {
-      "challenge": "The Challenge",
-      "solution": "The Solution",
-      "results": "The Results",
-      "technologies": "Technologies",
-      "duration": "Duration",
-      "similarChallenge": "Have a similar challenge?",
-      "talkToUs": "Tell us your case"
+    "title": "What we build",
+    "subtitle": "Every project is unique. Here are examples of the kind of solutions we design.",
+    "talkToUs": "Let's talk about your project",
+    "talkAboutYourProject": "Let's talk about your project",
+    "capabilities": {
+      "industrial": {
+        "industry": "Industrial",
+        "title": "AI-Powered Technical Documentation",
+        "description": "Automatic generation of technical sheets from CAD drawings and PDFs for manufacturers.",
+        "point1": "Intelligent data extraction from drawings and PDFs",
+        "point2": "Multi-language product sheets generated automatically",
+        "point3": "Integration with existing ERPs and document systems"
+      },
+      "architecture": {
+        "industry": "Architecture & Design",
+        "title": "Project Automation",
+        "description": "Intelligent systems for document management and construction tracking in architecture studios.",
+        "point1": "Technical reports and specifications generated automatically",
+        "point2": "Intelligent tracking of milestones and deadlines",
+        "point3": "Automatic classification and organization of drawings"
+      },
+      "logistics": {
+        "industry": "Logistics",
+        "title": "Route & Warehouse Optimization",
+        "description": "AI for route planning, inventory management and demand forecasting.",
+        "point1": "Real-time route optimization",
+        "point2": "Demand forecasting for inventory planning",
+        "point3": "Dashboards with end-to-end supply chain visibility"
+      }
     }
   },
   "process": {
@@ -382,7 +319,7 @@
       },
       "launch": {
         "title": "We launch",
-        "week": "Week 9",
+        "week": "When it's ready",
         "description": "Deployment and adoption",
         "details": [
           "Production deployment",
@@ -435,6 +372,10 @@
     "vibato": {
       "title": "Part of VIBATO",
       "description": "AIVO is the artificial intelligence division of VIBATO, a company specialized in custom technology solutions."
+    },
+    "products": {
+      "title": "From bespoke project to product",
+      "description": "Products are born from our projects. Dossier — our SaaS for automatic technical sheets — was born from an automation project for a luxury hospitality manufacturer."
     }
   },
   "contact": {
@@ -524,9 +465,15 @@
       "fastResponse": "Response in 24h"
     }
   },
+  "crossSell": {
+    "title": "Looking for a ready-to-use solution?",
+    "cta": "Explore our products at vibato.io →"
+  },
   "footer": {
     "tagline": "Artificial Intelligence. Designed for you.",
     "navigation": "Navigation",
+    "products": "Products",
+    "viewAll": "View all at vibato.io",
     "contact": "Contact",
     "legal": "Legal",
     "privacy": "Privacy",

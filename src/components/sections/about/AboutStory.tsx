@@ -23,9 +23,19 @@ export function AboutStory() {
             </div>
           </FadeIn>
 
-          {/* VIBATO connection */}
+          {/* Products born from AIVO */}
           <FadeIn delay={0.2}>
-            <Card className='mt-12 bg-midnight-deeper p-8 text-white'>
+            <Card className='mt-12 border border-gray-200 bg-gray-50 p-8'>
+              <h3 className='font-display text-xl font-bold text-black'>
+                {t('products.title')}
+              </h3>
+              <p className='mt-4 text-gray-600'>{t('products.description')}</p>
+            </Card>
+          </FadeIn>
+
+          {/* VIBATO connection */}
+          <FadeIn delay={0.3}>
+            <Card className='mt-6 bg-midnight-deeper p-8 text-white'>
               <h3 className='font-display text-xl font-bold text-accent'>
                 {t('vibato.title')}
               </h3>

@@ -7,11 +7,11 @@ export const SITE_CONFIG = {
   tagline: 'Inteligencia Artificial. Diseñada para ti.',
   description:
     'Proyectos bespoke de IA para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo a medida.',
-  url: 'https://aivo.vibato.es',
+  url: 'https://vibato.ai',
   locale: 'es',
 
   contact: {
-    email: 'hola@aivo.es',
+    email: 'hola@vibato.ai',
     phone: '+34 XXX XXX XXX',
     whatsapp: '+34XXXXXXXXX',
     calendly: 'https://calendly.com/vibato/discovery',
@@ -40,7 +40,7 @@ export const SITE_CONFIG = {
 
   analytics: {
     googleAnalyticsId: '',
-    plausibleDomain: 'aivo.vibato.es'
+    plausibleDomain: 'vibato.ai'
   }
 } as const
 
@@ -61,12 +61,9 @@ export const NAV_ITEMS = [
 // ============================================
 
 export type IndustryId =
-  | 'healthcare'
   | 'industrial'
-  | 'retail'
-  | 'services'
-  | 'realestate'
-  | 'hospitality'
+  | 'architecture'
+  | 'logistics'
 
 export interface Industry {
   id: IndustryId
@@ -77,39 +74,21 @@ export interface Industry {
 
 export const INDUSTRIES: Industry[] = [
   {
-    id: 'healthcare',
-    slug: 'salud',
-    icon: 'Stethoscope',
-    color: '#10b981'
-  },
-  {
     id: 'industrial',
     slug: 'industrial',
     icon: 'Factory',
     color: '#6366f1'
   },
   {
-    id: 'retail',
-    slug: 'retail',
-    icon: 'ShoppingBag',
+    id: 'architecture',
+    slug: 'arquitectura',
+    icon: 'Ruler',
     color: '#f59e0b'
   },
   {
-    id: 'services',
-    slug: 'servicios',
-    icon: 'Briefcase',
-    color: '#8b5cf6'
-  },
-  {
-    id: 'realestate',
-    slug: 'inmobiliario',
-    icon: 'Building2',
-    color: '#ec4899'
-  },
-  {
-    id: 'hospitality',
-    slug: 'hosteleria',
-    icon: 'UtensilsCrossed',
+    id: 'logistics',
+    slug: 'logistica',
+    icon: 'Truck',
     color: '#14b8a6'
   }
 ]

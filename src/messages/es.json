@@ -18,9 +18,6 @@
     "cta": "Descubre qué podemos hacer por ti",
     "scroll": "Scroll para explorar"
   },
-  "trustBar": {
-    "title": "Empresas que ya transformaron su negocio"
-  },
   "problem": {
     "title": "¿Te suena esto?",
     "items": {
@@ -33,8 +30,8 @@
         "description": "Información valiosa que nadie tiene tiempo de analizar"
       },
       "competition": {
-        "title": "La competencia ya usa IA. Tú aún lo piensas.",
-        "description": "Cada día que pasa, la brecha tecnológica crece"
+        "title": "La ventana de oportunidad se cierra",
+        "description": "Las empresas de tu sector ya están implementando IA. Cada mes que pasa, ponerse al día cuesta más."
       },
       "gap": {
         "title": "Sabes que necesitas cambiar, pero no sabes cómo",
@@ -64,150 +61,78 @@
   "industries": {
     "title": "Tu industria. Nuestro expertise.",
     "subtitle": "Conocemos los retos específicos de cada sector",
-    "cta": "Ver cómo lo hicimos",
+    "cta": "Hablemos sobre tu sector",
     "painPoints": "Puntos de dolor",
     "solutions": "Soluciones",
-    "healthcare": {
-      "name": "Salud y Médico",
-      "description": "Optimiza la gestión clínica y mejora la experiencia del paciente",
-      "painPoints": [
-        "Gestión de citas caótica y pacientes perdidos",
-        "Administración interminable que roba tiempo clínico",
-        "Dificultad para hacer seguimiento de pacientes",
-        "Feedback de pacientes sin procesar"
-      ],
-      "useCases": [
-        {
-          "title": "Chatbot de triaje inteligente",
-          "description": "Cualifica pacientes 24/7 y asigna urgencias automáticamente"
-        },
-        {
-          "title": "Automatización de recordatorios",
-          "description": "Reduce no-shows hasta un 60% con comunicación personalizada"
-        },
-        {
-          "title": "Análisis de feedback",
-          "description": "Convierte opiniones en acciones de mejora concretas"
-        }
-      ]
-    },
     "industrial": {
       "name": "Industrial y Manufactura",
       "description": "Aumenta la eficiencia y reduce errores costosos",
       "painPoints": [
         "Procesos manuales lentos y propensos a errores",
         "Mantenimiento reactivo que causa paradas inesperadas",
-        "Falta de visibilidad en tiempo real de la producción",
+        "Documentación técnica desactualizada y dispersa",
         "Control de calidad inconsistente"
       ],
       "useCases": [
         {
-          "title": "Mantenimiento predictivo",
-          "description": "Anticipa fallos antes de que ocurran y reduce paradas un 40%"
+          "title": "Documentación técnica con IA",
+          "description": "Genera fichas técnicas automáticamente desde planos CAD y PDFs"
         },
         {
           "title": "Control de calidad con visión AI",
           "description": "Detecta defectos invisibles al ojo humano en tiempo real"
         },
         {
-          "title": "Automatización documental",
-          "description": "Digitaliza y procesa documentación técnica automáticamente"
+          "title": "Mantenimiento predictivo",
+          "description": "Anticipa fallos antes de que ocurran y planifica paradas"
         }
       ]
     },
-    "retail": {
-      "name": "Retail y E-commerce",
-      "description": "Personaliza la experiencia de compra y optimiza operaciones",
+    "architecture": {
+      "name": "Arquitectura y Diseño",
+      "description": "Automatiza la gestión documental y potencia el diseño",
       "painPoints": [
-        "Atención al cliente saturada y tiempos de espera altos",
-        "Personalización inexistente o muy básica",
-        "Inventario desajustado: sobras o roturas de stock",
-        "Conversiones bajas en canales digitales"
+        "Memorias técnicas y pliegos que consumen semanas",
+        "Seguimiento manual de plazos y hitos de obra",
+        "Documentación dispersa entre equipos y herramientas",
+        "Cumplimiento normativo difícil de verificar"
       ],
       "useCases": [
         {
-          "title": "Chatbots de venta inteligentes",
-          "description": "Asistentes que recomiendan productos y cierran ventas 24/7"
+          "title": "Generación de memorias técnicas",
+          "description": "Crea memorias y pliegos de condiciones automáticamente"
         },
         {
-          "title": "Recomendaciones personalizadas",
-          "description": "Aumenta el ticket medio con sugerencias basadas en comportamiento"
+          "title": "Seguimiento inteligente de obra",
+          "description": "Alertas automáticas de hitos, plazos y desviaciones"
         },
         {
-          "title": "Previsión de demanda",
-          "description": "Optimiza inventario prediciendo qué se venderá y cuándo"
+          "title": "Gestión documental con IA",
+          "description": "Organiza, clasifica y busca planos y documentos al instante"
         }
       ]
     },
-    "services": {
-      "name": "Servicios Profesionales",
-      "description": "Automatiza lo repetitivo y potencia lo estratégico",
+    "logistics": {
+      "name": "Logística y Distribución",
+      "description": "Optimiza rutas, almacén y cadena de suministro",
       "painPoints": [
-        "Documentación interminable que consume horas",
-        "Research manual lento y costoso",
-        "Procesos de onboarding de clientes largos",
-        "Tareas administrativas que restan tiempo facturable"
+        "Rutas ineficientes que desperdician tiempo y combustible",
+        "Inventario desajustado: excesos o roturas de stock",
+        "Planificación de almacén manual y reactiva",
+        "Falta de visibilidad end-to-end de la cadena"
       ],
       "useCases": [
         {
-          "title": "Automatización documental",
-          "description": "Genera contratos, informes y propuestas en minutos"
+          "title": "Optimización de rutas en tiempo real",
+          "description": "Algoritmos que calculan la ruta óptima según tráfico, carga y prioridades"
         },
         {
-          "title": "Asistentes de investigación",
-          "description": "IA que busca, resume y analiza información por ti"
+          "title": "Predicción de demanda",
+          "description": "Anticipa qué necesitarás y cuándo para evitar roturas de stock"
         },
         {
-          "title": "Intake automation",
-          "description": "Cualifica y onboardea clientes automáticamente"
-        }
-      ]
-    },
-    "realestate": {
-      "name": "Inmobiliario",
-      "description": "Cualifica leads y acelera el ciclo de venta",
-      "painPoints": [
-        "Leads no cualificados que desperdician tiempo",
-        "Seguimiento manual de cientos de contactos",
-        "Valoraciones lentas y poco precisas",
-        "Pérdida de oportunidades por falta de respuesta rápida"
-      ],
-      "useCases": [
-        {
-          "title": "Cualificación automática de leads",
-          "description": "Bot que filtra y puntúa prospectos antes de que lleguen a ti"
-        },
-        {
-          "title": "Seguimiento automatizado",
-          "description": "Nurturing personalizado que mantiene el interés hasta la cita"
-        },
-        {
-          "title": "Análisis de mercado con IA",
-          "description": "Valoraciones precisas basadas en datos en tiempo real"
-        }
-      ]
-    },
-    "hospitality": {
-      "name": "Hostelería y Turismo",
-      "description": "Mejora la experiencia del huésped y optimiza operaciones",
-      "painPoints": [
-        "Reservas perdidas por falta de respuesta inmediata",
-        "Atención multiidioma complicada de gestionar",
-        "Reviews negativas que dañan la reputación",
-        "Gestión manual de múltiples canales"
-      ],
-      "useCases": [
-        {
-          "title": "Asistente de reservas 24/7",
-          "description": "Chatbot multiidioma que convierte consultas en reservas"
-        },
-        {
-          "title": "Soporte multilingüe",
-          "description": "Atención en cualquier idioma sin aumentar plantilla"
-        },
-        {
-          "title": "Gestión de reputación",
-          "description": "Monitoriza y responde a reviews automáticamente"
+          "title": "Automatización de almacén",
+          "description": "Asignación inteligente de recursos y optimización de picking"
         }
       ]
     }
@@ -312,23 +237,35 @@
     }
   },
   "cases": {
-    "title": "Resultados que hablan",
-    "subtitle": "Proyectos reales. Métricas reales. Transformaciones reales.",
-    "viewCase": "Ver caso completo",
-    "featured": "Destacado",
-    "filters": {
-      "all": "Todos",
-      "industry": "Industria",
-      "solution": "Solución"
-    },
-    "detail": {
-      "challenge": "El Reto",
-      "solution": "La Solución",
-      "results": "Los Resultados",
-      "technologies": "Tecnologías",
-      "duration": "Duración",
-      "similarChallenge": "¿Tienes un reto similar?",
-      "talkToUs": "Cuéntanos tu caso"
+    "title": "Lo que construimos",
+    "subtitle": "Cada proyecto es único. Aquí tienes ejemplos del tipo de soluciones que diseñamos.",
+    "talkToUs": "Hablemos de tu proyecto",
+    "talkAboutYourProject": "Hablemos de tu proyecto",
+    "capabilities": {
+      "industrial": {
+        "industry": "Industrial",
+        "title": "Documentación técnica con IA",
+        "description": "Generación automática de fichas técnicas desde planos CAD y PDFs para fabricantes.",
+        "point1": "Extracción inteligente de datos desde planos y PDFs",
+        "point2": "Fichas de producto multiidioma generadas automáticamente",
+        "point3": "Integración con ERPs y sistemas documentales existentes"
+      },
+      "architecture": {
+        "industry": "Arquitectura y Diseño",
+        "title": "Automatización de proyectos",
+        "description": "Sistemas inteligentes para gestión documental y seguimiento de obra en estudios de arquitectura.",
+        "point1": "Memorias técnicas y pliegos generados automáticamente",
+        "point2": "Seguimiento inteligente de hitos y plazos de obra",
+        "point3": "Clasificación y organización automática de planos"
+      },
+      "logistics": {
+        "industry": "Logística",
+        "title": "Optimización de rutas y almacén",
+        "description": "IA para planificación de rutas, gestión de inventario y predicción de demanda.",
+        "point1": "Optimización de rutas en tiempo real",
+        "point2": "Predicción de demanda para planificación de inventario",
+        "point3": "Dashboards con visibilidad end-to-end de la cadena"
+      }
     }
   },
   "process": {
@@ -382,7 +319,7 @@
       },
       "launch": {
         "title": "Lanzamos",
-        "week": "Semana 9",
+        "week": "Cuando está listo",
         "description": "Deploy y adopción",
         "details": [
           "Deployment en producción",
@@ -435,6 +372,10 @@
     "vibato": {
       "title": "Parte de VIBATO",
       "description": "AIVO es la división de inteligencia artificial de VIBATO, empresa especializada en soluciones tecnológicas a medida."
+    },
+    "products": {
+      "title": "Del proyecto bespoke al producto",
+      "description": "De nuestros proyectos nacen productos. Dossier — nuestro SaaS de fichas técnicas automáticas — nació de un proyecto de automatización para un fabricante de hospitality de lujo."
     }
   },
   "contact": {
@@ -524,9 +465,15 @@
       "fastResponse": "Respuesta en 24h"
     }
   },
+  "crossSell": {
+    "title": "¿Buscas una solución lista para usar?",
+    "cta": "Conoce nuestros productos en vibato.io →"
+  },
   "footer": {
     "tagline": "Inteligencia Artificial. Diseñada para ti.",
     "navigation": "Navegación",
+    "products": "Productos",
+    "viewAll": "Ver todos en vibato.io",
     "contact": "Contacto",
     "legal": "Legal",
     "privacy": "Privacidad",

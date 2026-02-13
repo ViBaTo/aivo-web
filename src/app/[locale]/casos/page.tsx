@@ -14,11 +14,11 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
-    title: locale === 'es' ? 'Casos de Éxito | AIVO' : 'Success Cases | AIVO',
+    title: locale === 'es' ? 'Lo que construimos | AIVO' : 'What we build | AIVO',
     description:
       locale === 'es'
-        ? 'Descubre cómo hemos ayudado a empresas a transformar su negocio con IA. Resultados reales, métricas reales.'
-        : 'Discover how we have helped companies transform their business with AI. Real results, real metrics.'
+        ? 'Cada proyecto es único. Descubre el tipo de soluciones de IA que diseñamos para empresas.'
+        : 'Every project is unique. Discover the kind of AI solutions we design for businesses.'
   }
 }
 

@@ -1,9 +1,14 @@
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/routing'
-import { Heart, Linkedin } from 'lucide-react'
+import { Heart, Linkedin, ExternalLink } from 'lucide-react'
 import Image from 'next/image'
 import { NAV_ITEMS, SITE_CONFIG } from '@/lib/constants'
 import { getCurrentYear } from '@/lib/utils'
+
+const PRODUCTS = [
+  { name: 'FlipBook', url: 'https://flip.vibato.io' },
+  { name: 'Dossier', url: 'https://dossier.vibato.io' }
+] as const
 
 export function Footer() {
   const t = useTranslations()
@@ -12,7 +17,7 @@ export function Footer() {
     <footer className='bg-midnight-deeper text-white'>
       <div className='container-custom section-padding'>
         {/* Main Footer Content */}
-        <div className='grid gap-12 md:grid-cols-2 lg:grid-cols-4'>
+        <div className='grid gap-12 md:grid-cols-2 lg:grid-cols-5'>
           {/* Brand Column */}
           <div className='lg:col-span-1'>
             <Link href='/' className='inline-block'>
@@ -58,6 +63,39 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+            </ul>
+          </div>
+
+          {/* Products Column */}
+          <div>
+            <h3 className='font-display text-sm font-semibold uppercase tracking-wider text-gray-400'>
+              {t('footer.products')}
+            </h3>
+            <ul className='mt-4 space-y-3'>
+              {PRODUCTS.map((product) => (
+                <li key={product.name}>
+                  <a
+                    href={product.url}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='inline-flex items-center gap-1 text-sm text-gray-300 transition-colors hover:text-accent'
+                  >
+                    {product.name}
+                    <ExternalLink className='h-3 w-3' />
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a
+                  href='https://vibato.io'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='inline-flex items-center gap-1 text-sm text-gray-300 transition-colors hover:text-accent'
+                >
+                  {t('footer.viewAll')}
+                  <ExternalLink className='h-3 w-3' />
+                </a>
+              </li>
             </ul>
           </div>
 

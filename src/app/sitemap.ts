@@ -2,14 +2,10 @@ import { MetadataRoute } from 'next'
 import { INDUSTRIES } from '@/lib/constants'
 import { SITE_CONFIG } from '@/lib/constants'
 
-// Sample case slugs - replace with actual data from CMS
 const CASE_SLUGS = [
-  'clinica-estetica-premium',
-  'fabricante-componentes',
-  'ecommerce-moda',
-  'despacho-abogados',
-  'inmobiliaria-costa',
-  'hotel-boutique'
+  'documentacion-tecnica-ia',
+  'automatizacion-proyectos-arquitectura',
+  'optimizacion-logistica-ia'
 ]
 
 // Sample blog slugs - replace with actual data from CMS

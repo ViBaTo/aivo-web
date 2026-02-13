@@ -1,13 +1,13 @@
 import { setRequestLocale } from 'next-intl/server'
 import {
   Hero,
-  TrustBar,
   ProblemSection,
   SolutionSection,
   IndustriesSelector,
   CasesPreview,
   ProcessPreview,
-  FinalCTA
+  FinalCTA,
+  CrossSellBanner
 } from '@/components/sections/home'
 
 interface HomePageProps {
@@ -21,13 +21,13 @@ export default async function HomePage({ params }: HomePageProps) {
   return (
     <>
       <Hero />
-      <TrustBar />
       <ProblemSection />
       <SolutionSection />
       <IndustriesSelector />
       <CasesPreview />
       <ProcessPreview />
       <FinalCTA />
+      <CrossSellBanner />
     </>
   )
 }

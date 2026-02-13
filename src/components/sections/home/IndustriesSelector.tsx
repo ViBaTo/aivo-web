@@ -4,36 +4,29 @@ import { useState } from 'react'
 import { useTranslations } from 'next-intl'
 import { motion, AnimatePresence } from 'motion/react'
 import {
-  Stethoscope,
   Factory,
-  ShoppingBag,
-  Briefcase,
-  Building2,
-  UtensilsCrossed,
+  Ruler,
+  Truck,
   ArrowRight
 } from 'lucide-react'
 import { Link } from '@/i18n/routing'
 import { INDUSTRIES, type IndustryId } from '@/lib/constants'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/Button'
-import { Badge } from '@/components/ui/Badge'
 import { FadeIn } from '@/components/animations'
 
 const INDUSTRY_ICONS: Record<
   IndustryId,
   React.ComponentType<{ className?: string }>
 > = {
-  healthcare: Stethoscope,
   industrial: Factory,
-  retail: ShoppingBag,
-  services: Briefcase,
-  realestate: Building2,
-  hospitality: UtensilsCrossed
+  architecture: Ruler,
+  logistics: Truck
 }
 
 export function IndustriesSelector() {
   const t = useTranslations('industries')
-  const [activeIndustry, setActiveIndustry] = useState<IndustryId>('healthcare')
+  const [activeIndustry, setActiveIndustry] = useState<IndustryId>('industrial')
 
   const activeIndustryData = INDUSTRIES.find(
     (ind) => ind.id === activeIndustry
@@ -146,7 +139,7 @@ export function IndustriesSelector() {
                 ))}
 
                 <Button variant='outline' asChild className='mt-6 w-full'>
-                  <Link href={`/industrias/${activeIndustryData.slug}`}>
+                  <Link href='/contacto'>
                     {t('cta')}
                     <ArrowRight className='ml-2 h-4 w-4' />
                   </Link>
