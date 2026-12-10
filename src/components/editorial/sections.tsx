@@ -225,6 +225,7 @@ export function Testimonials({ c }: { c: C['testimonials'] }) {
         </figcaption>
       </figure>
 
+      {c.items.length > 0 && (
       <div className='mt-24 lg:mt-36'>
         {c.items.map((t, i) => (
           <FadeUp key={i}>
@@ -243,7 +244,8 @@ export function Testimonials({ c }: { c: C['testimonials'] }) {
         ))}
         <DrawRule />
       </div>
-      <div className='mt-10 flex justify-end'>
+      )}
+      <div className='mt-16 flex justify-end'>
         <CtaText id='testimonials'>{c.cta}</CtaText>
       </div>
     </section>

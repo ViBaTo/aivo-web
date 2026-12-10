@@ -125,15 +125,12 @@ const es = {
   testimonials: {
     label: '(05) — Lo que dicen',
     featured: {
-      quote: '[Testimonio pendiente] Cita real de un cliente, una o dos frases, con un resultado concreto.',
-      author: '[Nombre Apellido]',
-      role: '[Cargo, Empresa — Sector]'
+      quote:
+        'Nos ha facilitado muchísimo el trabajo. Estamos alucinados con cómo lo que pensamos se convierte en algo real.',
+      author: 'Carlos Escribano',
+      role: 'OMIO'
     },
-    items: [
-      { company: '[Empresa]', sector: '[Sector]', quote: '[Testimonio pendiente] Lo que cambió en su día a día después del proyecto.', author: '[Nombre, cargo]' },
-      { company: '[Empresa]', sector: '[Sector]', quote: '[Testimonio pendiente] Por qué eligieron trabajar con AIVO.', author: '[Nombre, cargo]' },
-      { company: '[Empresa]', sector: '[Sector]', quote: '[Testimonio pendiente] Un dato: horas ahorradas, errores evitados, plazo.', author: '[Nombre, cargo]' }
-    ],
+    items: [] as { company: string; sector: string; quote: string; author: string }[],
     cta: 'Sé el próximo caso'
   },
   figures: {
@@ -244,12 +241,13 @@ const en: typeof es = {
   },
   testimonials: {
     label: '(05) — What they say',
-    featured: { quote: '[Pending testimonial] A real client quote, one or two sentences, with a concrete result.', author: '[First Last]', role: '[Role, Company — Sector]' },
-    items: [
-      { company: '[Company]', sector: '[Sector]', quote: '[Pending testimonial] What changed day to day after the project.', author: '[Name, role]' },
-      { company: '[Company]', sector: '[Sector]', quote: '[Pending testimonial] Why they chose AIVO.', author: '[Name, role]' },
-      { company: '[Company]', sector: '[Sector]', quote: '[Pending testimonial] One number: hours saved, errors avoided, lead time.', author: '[Name, role]' }
-    ],
+    featured: {
+      quote:
+        "It has made our work so much easier. We're amazed at how what we imagine turns into something real.",
+      author: 'Carlos Escribano',
+      role: 'OMIO'
+    },
+    items: [],
     cta: 'Be the next case'
   },
   figures: {
