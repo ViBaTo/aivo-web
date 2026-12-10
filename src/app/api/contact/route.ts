@@ -83,7 +83,7 @@ export async function POST(request: Request) {
 
     const resend = new Resend(apiKey)
     const { error } = await resend.emails.send({
-      from: process.env.RESEND_FROM ?? 'AIVO Web <web@vibato.ai>',
+      from: process.env.RESEND_FROM ?? 'AIVO Web <web@vibato.io>',
       to: [process.env.LEADS_TO ?? SITE_CONFIG.contact.email],
       replyTo: isEmail ? data.contact : undefined,
       subject: `Nuevo lead web: ${data.company} (${data.name})`,
