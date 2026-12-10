@@ -1,5 +1,4 @@
 import { MetadataRoute } from 'next'
-import { INDUSTRIES } from '@/lib/constants'
 import { SITE_CONFIG } from '@/lib/constants'
 
 // No individual case pages until there are more real cases
@@ -37,18 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: now,
         changeFrequency: page.changeFrequency,
         priority: page.priority
-      })
-    }
-  }
-
-  // Add industry pages
-  for (const industry of INDUSTRIES) {
-    for (const locale of locales) {
-      routes.push({
-        url: `${baseUrl}/${locale}/industrias/${industry.slug}`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.8
       })
     }
   }
