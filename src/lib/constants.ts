@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
     email: 'hola@vibato.ai',
     phone: '+34 XXX XXX XXX',
     whatsapp: '+34XXXXXXXXX',
-    calendly: 'https://calendly.com/vibato/discovery',
+    booking: 'https://cal.com/vibato/discovery-call',
     linkedin: 'https://linkedin.com/company/vibato'
   },
 
