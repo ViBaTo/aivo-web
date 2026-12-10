@@ -128,7 +128,7 @@ const es = {
       quote:
         'Nos ha facilitado muchísimo el trabajo. Estamos alucinados con cómo lo que pensamos se convierte en algo real.',
       author: 'Carlos Escribano',
-      role: 'OMIO'
+      role: 'OMIO Atelier'
     },
     items: [] as { company: string; sector: string; quote: string; author: string }[],
     cta: 'Sé el próximo caso'
@@ -245,7 +245,7 @@ const en: typeof es = {
       quote:
         "It has made our work so much easier. We're amazed at how what we imagine turns into something real.",
       author: 'Carlos Escribano',
-      role: 'OMIO'
+      role: 'OMIO Atelier'
     },
     items: [],
     cta: 'Be the next case'
