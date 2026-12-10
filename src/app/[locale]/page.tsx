@@ -8,7 +8,7 @@ import {
   Band,
   Why,
   Cases,
-  Testimonials,
+  CaseOmio,
   CalculatorSection,
   Process,
   FaqSection,
@@ -30,10 +30,10 @@ export default async function HomePage({ params }: HomePageProps) {
       <Ticker items={c.ticker} />
       <Problem c={c.problem} />
       <CalculatorSection c={c.calculator} />
+      <CaseOmio c={c.omio} quote={c.testimonials.featured} />
       <Sectors c={c.sectors} />
       <Band c={c.band1} id='band-1' tone='ink' />
       <Cases c={c.cases} />
-      <Testimonials c={c.testimonials} />
       <Process c={c.process} />
       <Why c={c.why} />
       <Band c={c.band2} id='band-2' tone='signal' />

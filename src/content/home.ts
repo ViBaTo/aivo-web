@@ -61,8 +61,21 @@ const es = {
     note: 'Estimación orientativa calculada con tus datos y 46 semanas laborables al año. El ahorro real de tu caso se concreta en el diagnóstico.',
     cta: 'Quiero recuperar estas horas'
   },
+  omio: {
+    label: '(03) — Caso real · OMIO Atelier',
+    title: 'Lo que ya ha conseguido',
+    accent: 'OMIO Atelier.',
+    intro: 'Estudios, presupuestos, proveedores y contactos de ferias, gestionados desde un solo sitio.',
+    figures: [
+      { value: 45, prefix: '', unit: '%', text: 'de ahorro en el departamento de estudios y presupuestos y en la generación de ofertas.' },
+      { value: 30, prefix: '', unit: '%', text: 'menos tiempo de comunicación con proveedores.' },
+      { value: 60, prefix: '', unit: '%', text: 'menos tiempo en la gestión de los contactos de ferias.' },
+      { value: 700, prefix: '+', unit: '', text: 'correos personalizados enviados automáticamente.' }
+    ],
+    cta: 'Quiero estos resultados en mi fábrica'
+  },
   sectors: {
-    label: '(03) — Dónde se gana',
+    label: '(04) — Dónde se gana',
     title: 'Más tiempo. Más ventas.',
     titleAccent: 'Más producción.',
     items: [
@@ -109,7 +122,7 @@ const es = {
     cta: 'Agenda tu Discovery Call'
   },
   cases: {
-    label: '(04) — Lo que construimos',
+    label: '(05) — Qué más construimos',
     note: 'Proyecto tipo',
     items: [
       {
@@ -260,8 +273,21 @@ const en: typeof es = {
     note: 'Indicative estimate from your own numbers and 46 working weeks per year. The real saving for your case is defined in the diagnosis.',
     cta: 'I want these hours back'
   },
+  omio: {
+    label: '(03) — Real case · OMIO Atelier',
+    title: 'What it has already done for',
+    accent: 'OMIO Atelier.',
+    intro: 'Studies, quotes, suppliers and trade-fair leads, managed from one place.',
+    figures: [
+      { value: 45, prefix: '', unit: '%', text: 'saved in the studies and quotes department and in generating offers.' },
+      { value: 30, prefix: '', unit: '%', text: 'less time communicating with suppliers.' },
+      { value: 60, prefix: '', unit: '%', text: 'less time managing trade-fair leads.' },
+      { value: 700, prefix: '+', unit: '', text: 'personalised emails sent automatically.' }
+    ],
+    cta: 'I want these results in my factory'
+  },
   sectors: {
-    label: '(03) — Where you gain',
+    label: '(04) — Where you gain',
     title: 'More time. More sales.',
     titleAccent: 'More output.',
     items: [
@@ -273,7 +299,7 @@ const en: typeof es = {
   },
   band1: { title: 'Every week without automation is', accent: 'a week of lost hours.', cta: 'Book your Discovery Call' },
   cases: {
-    label: '(04) — What we build',
+    label: '(05) — What else we build',
     note: 'Typical project',
     items: [
       { sector: 'Engineering office', title: 'Spec sheets that write themselves', problem: 'Every product sheet is rebuilt by hand from drawings and PDFs.', points: ['Data extracted from drawings and PDFs', 'Sheets in several languages generated automatically', 'Connected to ERP and DMS'] },

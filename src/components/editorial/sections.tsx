@@ -1,7 +1,7 @@
 import { SITE_CONFIG } from '@/lib/constants'
 import type { HomeContent } from '@/content/home'
 import { CtaPrimary, CtaText, CtaTicker, SectionMeta } from './cta'
-import { RevealLines, FadeUp, DrawRule } from './motion'
+import { RevealLines, FadeUp, DrawRule, CountUp } from './motion'
 import { Faq } from './Faq'
 import { Calculator } from './Calculator'
 import { LeadForm } from './LeadForm'
@@ -111,7 +111,51 @@ export function CalculatorSection({ c }: { c: C['calculator'] }) {
   )
 }
 
-/* (03) SECTORS --------------------------------------------------------- */
+/* (03) REAL CASE ------------------------------------------------------- */
+export function CaseOmio({ c, quote }: { c: C['omio']; quote: C['testimonials']['featured'] }) {
+  return (
+    <section id='caso-omio' className='wrap pt-32 lg:pt-48'>
+      <SectionMeta label={c.label} className='text-steel' />
+      <div className='grid-12 mt-12 gap-y-8'>
+        <h2 className='display text-mega col-span-12 lg:col-span-8'>
+          <RevealLines lines={[c.title, <span key='a' className='serif text-signal'>{c.accent}</span>]} />
+        </h2>
+        <p className='col-span-12 max-w-sm self-end text-steel lg:col-span-3 lg:col-start-10'>{c.intro}</p>
+      </div>
+
+      <div className='grid-12 mt-16 gap-y-12 lg:mt-24'>
+        {c.figures.map((f) => (
+          <div key={f.text} className='col-span-12 border-l border-ink/20 pl-5 sm:col-span-6 lg:col-span-3'>
+            <p className='display leading-[0.8]' style={{ fontSize: 'clamp(4.5rem, 9.5vw, 11rem)' }}>
+              {f.prefix}
+              <CountUp to={f.value} />
+              {f.unit && <span className='serif ml-1 text-[0.45em] text-signal'>{f.unit}</span>}
+            </p>
+            <p className='mt-6 max-w-[24ch]'>{f.text}</p>
+          </div>
+        ))}
+      </div>
+
+      <figure className='grid-12 mt-24 gap-y-6 border-t border-ink/15 pt-10 lg:mt-32'>
+        <span aria-hidden className='serif col-span-12 text-[8rem] leading-[0.5] text-signal lg:col-span-2 lg:text-[12rem]'>
+          &ldquo;
+        </span>
+        <div className='col-span-12 lg:col-span-9'>
+          <blockquote className='serif text-big leading-[1.02]'>{quote.quote}</blockquote>
+          <figcaption className='label mt-8 flex gap-6 text-steel'>
+            <span className='text-ink'>{quote.author}</span>
+            <span>{quote.role}</span>
+          </figcaption>
+        </div>
+      </figure>
+      <div className='mt-12 flex justify-end'>
+        <CtaText id='case-omio'>{c.cta}</CtaText>
+      </div>
+    </section>
+  )
+}
+
+/* (04) SECTORS --------------------------------------------------------- */
 export function Sectors({ c }: { c: C['sectors'] }) {
   return (
     <section id='soluciones' className='wrap pt-32 lg:pt-48'>
