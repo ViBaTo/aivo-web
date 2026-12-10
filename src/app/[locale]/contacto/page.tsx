@@ -13,7 +13,7 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
-    title: locale === 'es' ? 'Contacto | AIVO' : 'Contact | AIVO',
+    title: locale === 'es' ? 'Contacto' : 'Contact',
     description:
       locale === 'es'
         ? 'Hablemos de tu proyecto. Agenda una Discovery Call o envíanos un mensaje.'

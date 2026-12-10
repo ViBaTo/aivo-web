@@ -16,7 +16,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'metadata' })
 
   return {
-    title: locale === 'es' ? 'Soluciones de IA | AIVO' : 'AI Solutions | AIVO',
+    title: locale === 'es' ? 'Soluciones de IA' : 'AI Solutions',
     description:
       locale === 'es'
         ? 'Soluciones de inteligencia artificial a medida: automatización, asistentes IA, análisis predictivo e integraciones.'

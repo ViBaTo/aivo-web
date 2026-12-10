@@ -14,7 +14,7 @@ export async function generateMetadata({
 
   return {
     title:
-      locale === 'es' ? 'Política de Cookies | AIVO' : 'Cookie Policy | AIVO'
+      locale === 'es' ? 'Política de Cookies' : 'Cookie Policy'
   }
 }
 

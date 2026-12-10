@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
-    title: locale === 'es' ? 'Nosotros | AIVO' : 'About Us | AIVO',
+    title: locale === 'es' ? 'Nosotros' : 'About Us',
     description:
       locale === 'es'
         ? 'Conoce al equipo detrás de AIVO. Obsesionados con hacer IA que funciona.'
