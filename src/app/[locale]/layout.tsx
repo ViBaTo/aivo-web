@@ -1,26 +1,35 @@
 import type { Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, setRequestLocale } from 'next-intl/server'
-import { Sora, JetBrains_Mono } from 'next/font/google'
+import { Inter_Tight, Instrument_Serif, Geist_Mono } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { locales, type Locale } from '@/i18n/config'
 import { SITE_CONFIG } from '@/lib/constants'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
+import { MobileCtaBar } from '@/components/layout/MobileCtaBar'
 import { OrganizationJsonLd, LocalBusinessJsonLd } from '@/components/seo'
 import '../globals.css'
 
 // Font configurations
-const sora = Sora({
+const interTight = Inter_Tight({
   subsets: ['latin'],
-  variable: '--font-sora',
+  variable: '--font-inter-tight',
   display: 'swap',
-  weight: ['300', '400', '500', '600', '700']
+  weight: ['300', '400', '500', '600']
 })
 
-const jetbrainsMono = JetBrains_Mono({
+const instrumentSerif = Instrument_Serif({
   subsets: ['latin'],
-  variable: '--font-mono',
+  variable: '--font-instrument-serif',
+  display: 'swap',
+  weight: '400',
+  style: ['normal', 'italic']
+})
+
+const geistMono = Geist_Mono({
+  subsets: ['latin'],
+  variable: '--font-geist-mono',
   display: 'swap'
 })
 
@@ -102,13 +111,16 @@ export default async function LocaleLayout({
   const messages = await getMessages()
 
   return (
-    <html lang={locale} className='scroll-smooth'>
+    <html
+      lang={locale}
+      className={`${interTight.variable} ${instrumentSerif.variable} ${geistMono.variable} scroll-smooth`}
+    >
       <head>
         <OrganizationJsonLd locale={locale} />
         <LocalBusinessJsonLd locale={locale} />
       </head>
       <body
-        className={`${sora.variable} ${jetbrainsMono.variable} font-body antialiased`}
+        className='font-body antialiased bg-paper text-ink'
       >
         <NextIntlClientProvider messages={messages}>
           <div className='flex min-h-screen flex-col'>
@@ -116,6 +128,7 @@ export default async function LocaleLayout({
             <main className='flex-1'>{children}</main>
             <Footer />
           </div>
+          <MobileCtaBar />
         </NextIntlClientProvider>
       </body>
     </html>

@@ -1,8 +1,7 @@
-import { useTranslations } from 'next-intl'
+import { useTranslations, useLocale } from 'next-intl'
 import { Link } from '@/i18n/routing'
-import { Heart, Linkedin, ExternalLink } from 'lucide-react'
-import Image from 'next/image'
 import { NAV_ITEMS, SITE_CONFIG } from '@/lib/constants'
+import { CTA_HREF } from '@/lib/cta'
 import { getCurrentYear } from '@/lib/utils'
 
 const PRODUCTS = [
@@ -12,166 +11,100 @@ const PRODUCTS = [
 
 export function Footer() {
   const t = useTranslations()
+  const locale = useLocale()
+  const es = locale === 'es'
 
   return (
-    <footer className='bg-midnight-deeper text-white'>
-      <div className='container-custom section-padding'>
-        {/* Main Footer Content */}
-        <div className='grid gap-12 md:grid-cols-2 lg:grid-cols-5'>
-          {/* Brand Column */}
-          <div className='lg:col-span-1'>
-            <Link href='/' className='inline-block'>
-              <Image
-                src='/logos/logoAIVo.svg'
-                alt={SITE_CONFIG.name}
-                width={278}
-                height={162}
-                className='h-10 w-auto brightness-0 invert'
-                unoptimized
-              />
+    <footer className='overflow-hidden bg-ink pb-14 text-paper lg:pb-0'>
+      <div className='wrap pt-20 lg:pt-28'>
+        <div className='grid-12 gap-y-12'>
+          <div className='col-span-12 lg:col-span-6'>
+            <p className='label text-steel'>(∞) — {es ? 'Siguiente paso' : 'Next step'}</p>
+            <Link
+              href={CTA_HREF}
+              data-cta='footer'
+              className='group mt-6 block display text-big'
+            >
+              {es ? '¿Empezamos' : 'Shall we'}{' '}
+              <span className='serif'>{es ? 'esta semana?' : 'start this week?'}</span>
+              <span className='ml-4 inline-block text-signal transition-transform duration-500 group-hover:translate-x-3'>
+                →
+              </span>
             </Link>
-            <p className='mt-4 text-sm text-gray-400'>{t('footer.tagline')}</p>
-            {/* Social Links */}
-            <div className='mt-6 flex gap-4'>
-              {SITE_CONFIG.social.linkedin && (
-                <a
-                  href={SITE_CONFIG.social.linkedin}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='flex h-10 w-10 items-center justify-center rounded-full bg-neutral-800 text-gray-400 transition-colors hover:bg-white hover:text-black'
-                  aria-label='LinkedIn'
-                >
-                  <Linkedin className='h-5 w-5' />
-                </a>
-              )}
-            </div>
           </div>
 
-          {/* Navigation Column */}
-          <div>
-            <h3 className='font-display text-sm font-semibold uppercase tracking-wider text-gray-400'>
-              {t('footer.navigation')}
-            </h3>
-            <ul className='mt-4 space-y-3'>
+          <div className='col-span-6 lg:col-span-2 lg:col-start-8'>
+            <p className='label text-steel'>{t('footer.navigation')}</p>
+            <ul className='mt-5 space-y-2'>
               {NAV_ITEMS.map((item) => (
                 <li key={item.key}>
-                  <Link
-                    href={item.href}
-                    className='text-sm text-gray-300 transition-colors hover:text-accent'
-                  >
+                  <Link href={item.href} className='link-underline'>
                     {t(`nav.${item.key}`)}
                   </Link>
                 </li>
               ))}
-            </ul>
-          </div>
-
-          {/* Products Column */}
-          <div>
-            <h3 className='font-display text-sm font-semibold uppercase tracking-wider text-gray-400'>
-              {t('footer.products')}
-            </h3>
-            <ul className='mt-4 space-y-3'>
-              {PRODUCTS.map((product) => (
-                <li key={product.name}>
-                  <a
-                    href={product.url}
-                    target='_blank'
-                    rel='noopener noreferrer'
-                    className='inline-flex items-center gap-1 text-sm text-gray-300 transition-colors hover:text-accent'
-                  >
-                    {product.name}
-                    <ExternalLink className='h-3 w-3' />
-                  </a>
-                </li>
-              ))}
               <li>
-                <a
-                  href='https://vibato.io'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='inline-flex items-center gap-1 text-sm text-gray-300 transition-colors hover:text-accent'
-                >
-                  {t('footer.viewAll')}
-                  <ExternalLink className='h-3 w-3' />
-                </a>
+                <Link href='/contacto' className='link-underline'>
+                  {t('nav.contact')}
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Contact Column */}
-          <div>
-            <h3 className='font-display text-sm font-semibold uppercase tracking-wider text-gray-400'>
-              {t('footer.contact')}
-            </h3>
-            <ul className='mt-4 space-y-3'>
+          <div className='col-span-6 lg:col-span-3'>
+            <p className='label text-steel'>{t('footer.contact')}</p>
+            <ul className='mt-5 space-y-2'>
               <li>
-                <a
-                  href={`mailto:${SITE_CONFIG.contact.email}`}
-                  className='text-sm text-gray-300 transition-colors hover:text-accent'
-                >
+                <a href={`mailto:${SITE_CONFIG.contact.email}`} className='link-underline'>
                   {SITE_CONFIG.contact.email}
                 </a>
               </li>
               <li>
-                <a
-                  href={SITE_CONFIG.location.mapsUrl}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='text-sm text-gray-300 transition-colors hover:text-accent'
-                >
-                  {SITE_CONFIG.location.address},{' '}
-                  {SITE_CONFIG.location.postalCode} {SITE_CONFIG.location.city}
+                <a href={SITE_CONFIG.location.mapsUrl} target='_blank' rel='noopener noreferrer' className='link-underline'>
+                  {SITE_CONFIG.location.address}, {SITE_CONFIG.location.city}
+                </a>
+              </li>
+              <li>
+                <a href={SITE_CONFIG.social.linkedin} target='_blank' rel='noopener noreferrer' className='link-underline'>
+                  LinkedIn ↗
+                </a>
+              </li>
+            </ul>
+            <p className='label mt-10 text-steel'>{es ? 'Parte de VIBATO' : 'Part of VIBATO'}</p>
+            <ul className='mt-5 space-y-2'>
+              {PRODUCTS.map((p) => (
+                <li key={p.name}>
+                  <a href={p.url} target='_blank' rel='noopener noreferrer' className='link-underline'>
+                    {p.name} ↗
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a href='https://vibato.io' target='_blank' rel='noopener noreferrer' className='link-underline'>
+                  vibato.io ↗
                 </a>
               </li>
             </ul>
           </div>
-
-          {/* Legal Column */}
-          <div>
-            <h3 className='font-display text-sm font-semibold uppercase tracking-wider text-gray-400'>
-              {t('footer.legal')}
-            </h3>
-            <ul className='mt-4 space-y-3'>
-              <li>
-                <Link
-                  href='/privacidad'
-                  className='text-sm text-gray-300 transition-colors hover:text-accent'
-                >
-                  {t('footer.privacy')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href='/legal'
-                  className='text-sm text-gray-300 transition-colors hover:text-accent'
-                >
-                  {t('footer.legalNotice')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href='/cookies'
-                  className='text-sm text-gray-300 transition-colors hover:text-accent'
-                >
-                  {t('footer.cookies')}
-                </Link>
-              </li>
-            </ul>
-          </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className='mt-12 flex flex-col items-center justify-between gap-4 border-t border-midnight-light/30 pt-8 md:flex-row'>
-          <p className='text-sm text-gray-400'>
-            {t('footer.copyright', { year: getCurrentYear() })}
-          </p>
-          <p className='flex items-center gap-1 text-sm text-gray-400'>
-            {t('footer.madeWith')}{' '}
-            <Heart className='h-4 w-4 fill-accent text-accent' /> {t('common.madeIn')}{' '}
-            {SITE_CONFIG.location.city}
-          </p>
+        <div className='label mt-20 flex flex-col gap-3 border-t border-paper/15 pt-6 text-steel md:flex-row md:items-center md:justify-between'>
+          <span>{t('footer.copyright', { year: getCurrentYear() })}</span>
+          <span className='flex gap-6'>
+            <Link href='/privacidad' className='link-underline'>{t('footer.privacy')}</Link>
+            <Link href='/legal' className='link-underline'>{t('footer.legalNotice')}</Link>
+            <Link href='/cookies' className='link-underline'>{t('footer.cookies')}</Link>
+          </span>
+          <span>39.47°N — 0.37°W</span>
         </div>
+      </div>
+
+      <div
+        aria-hidden
+        className='display select-none whitespace-nowrap px-2 pt-6 text-center leading-[0.75] text-paper'
+        style={{ fontSize: 'clamp(8rem, 34vw, 38rem)' }}
+      >
+        AIVO<span className='text-signal'>.</span>
       </div>
     </footer>
   )
