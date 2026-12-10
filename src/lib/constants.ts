@@ -52,8 +52,7 @@ export const NAV_ITEMS = [
   { key: 'solutions', href: '/soluciones' },
   { key: 'cases', href: '/casos' },
   { key: 'process', href: '/proceso' },
-  { key: 'about', href: '/nosotros' },
-  { key: 'blog', href: '/blog' }
+  { key: 'about', href: '/nosotros' }
 ] as const
 
 // ============================================

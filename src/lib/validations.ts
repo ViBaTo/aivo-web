@@ -92,6 +92,32 @@ export const contactFormSchema = z.object({
 export type ContactFormData = z.infer<typeof contactFormSchema>
 
 // ============================================
+// Lead Schema (short form used across the site)
+// ============================================
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const PHONE_RE = /^\+?[\d\s().-]{9,20}$/
+
+export const leadSchema = z.object({
+  name: z.string().trim().min(2).max(100),
+  company: z.string().trim().min(2).max(100),
+  // One field: an email address or a phone number
+  contact: z
+    .string()
+    .trim()
+    .max(120)
+    .refine((v) => EMAIL_RE.test(v) || PHONE_RE.test(v)),
+  challenge: z.string().trim().max(2000).optional().or(z.literal('')),
+  estimate: z.string().max(80).optional().or(z.literal('')),
+  locale: z.string().max(5).optional(),
+  // Honeypot field (should be empty)
+  website: z.string().max(0).optional(),
+  privacyConsent: z.boolean().refine((val) => val === true)
+})
+
+export type LeadData = z.infer<typeof leadSchema>
+
+// ============================================
 // Newsletter Schema
 // ============================================
 

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
-import { contactFormSchema } from '@/lib/validations'
+import { Resend } from 'resend'
+import { leadSchema } from '@/lib/validations'
 import { SITE_CONFIG } from '@/lib/constants'
 
 // Simple rate limiting
@@ -41,56 +42,63 @@ export async function POST(request: Request) {
     const body = await request.json()
 
     // Validate the form data
-    const validationResult = contactFormSchema.safeParse(body)
+    const validationResult = leadSchema.safeParse(body)
 
     if (!validationResult.success) {
       return NextResponse.json(
-        {
-          success: false,
-          error: 'Invalid form data',
-          details: validationResult.error.issues
-        },
+        { success: false, error: 'Invalid form data' },
         { status: 400 }
       )
     }
 
     const data = validationResult.data
 
-    // Check honeypot field (should be empty)
+    // Honeypot: silently accept so bots are not tipped off
     if (data.website && data.website.length > 0) {
-      // Silently reject spam but return success to not tip off bots
       return NextResponse.json({ success: true })
     }
 
-    // Here you would typically:
-    // 1. Send email notification using Resend
-    // 2. Save to database/CRM
-    // 3. Send to Slack/Discord notification
+    // Never report success unless the lead was actually delivered.
+    const apiKey = process.env.RESEND_API_KEY
+    if (!apiKey) {
+      console.error('Lead NOT delivered: RESEND_API_KEY is not set', {
+        company: data.company,
+        timestamp: new Date().toISOString()
+      })
+      return NextResponse.json(
+        { success: false, error: 'Lead delivery is not configured' },
+        { status: 503 }
+      )
+    }
 
-    // For now, we'll just log the submission
-    console.log('Contact form submission:', {
-      name: data.name,
-      email: data.email,
-      company: data.company,
-      industry: data.industry,
-      challenge: data.challenge.slice(0, 100) + '...',
-      timestamp: new Date().toISOString()
+    const isEmail = data.contact.includes('@')
+    const lines = [
+      `Nombre: ${data.name}`,
+      `Empresa: ${data.company}`,
+      `Contacto: ${data.contact}`,
+      data.estimate ? `Cálculo en la web: ${data.estimate} al año` : '',
+      data.challenge ? `\nProceso que más horas le quita:\n${data.challenge}` : '',
+      `\nIdioma: ${data.locale ?? 'es'}`
+    ].filter(Boolean)
+
+    const resend = new Resend(apiKey)
+    const { error } = await resend.emails.send({
+      from: process.env.RESEND_FROM ?? 'AIVO Web <web@vibato.io>',
+      to: [process.env.LEADS_TO ?? SITE_CONFIG.contact.email],
+      replyTo: isEmail ? data.contact : undefined,
+      subject: `Nuevo lead web: ${data.company} (${data.name})`,
+      text: lines.join('\n')
     })
 
-    // TODO: Implement actual email sending with Resend
-    // const { Resend } = await import('resend');
-    // const resend = new Resend(process.env.RESEND_API_KEY);
-    // await resend.emails.send({
-    //   from: 'AIVO <noreply@aivo.es>',
-    //   to: [SITE_CONFIG.contact.email],
-    //   subject: `Nueva consulta de ${data.name} - ${data.company}`,
-    //   html: `...email template...`,
-    // });
+    if (error) {
+      console.error('Lead NOT delivered: Resend error', error)
+      return NextResponse.json(
+        { success: false, error: 'Lead delivery failed' },
+        { status: 502 }
+      )
+    }
 
-    return NextResponse.json({
-      success: true,
-      message: 'Form submitted successfully'
-    })
+    return NextResponse.json({ success: true })
   } catch (error) {
     console.error('Contact form error:', error)
     return NextResponse.json(

@@ -1,192 +1,163 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { useTranslations } from 'next-intl'
+import { useTranslations, useLocale } from 'next-intl'
 import { motion, AnimatePresence } from 'motion/react'
-import { Menu, X } from 'lucide-react'
 import Image from 'next/image'
 import { Link, usePathname } from '@/i18n/routing'
 import { NAV_ITEMS, SITE_CONFIG } from '@/lib/constants'
+import { CTA_HREF } from '@/lib/cta'
 import { cn } from '@/lib/utils'
-import { Button } from '@/components/ui/Button'
 import { LanguageSwitcher } from './LanguageSwitcher'
+
+function useValenciaTime() {
+  const [time, setTime] = useState('')
+  useEffect(() => {
+    const fmt = () =>
+      new Intl.DateTimeFormat('es-ES', {
+        hour: '2-digit',
+        minute: '2-digit',
+        timeZone: 'Europe/Madrid'
+      }).format(new Date())
+    const first = setTimeout(() => setTime(fmt()), 0)
+    const id = setInterval(() => setTime(fmt()), 30_000)
+    return () => {
+      clearTimeout(first)
+      clearInterval(id)
+    }
+  }, [])
+  return time
+}
 
 export function Header() {
   const t = useTranslations('nav')
   const tCommon = useTranslations('common')
+  const locale = useLocale()
   const pathname = usePathname()
+  const time = useValenciaTime()
   const [isScrolled, setIsScrolled] = useState(false)
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [open, setOpen] = useState(false)
 
-  // Handle scroll effect
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20)
+    const onScroll = () => setIsScrolled(window.scrollY > 40)
+    const raf = requestAnimationFrame(onScroll)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      cancelAnimationFrame(raf)
+      window.removeEventListener('scroll', onScroll)
     }
-
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  // Close mobile menu on route change
   useEffect(() => {
-    setIsMobileMenuOpen(false)
-  }, [pathname])
-
-  // Prevent body scroll when mobile menu is open
-  useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden'
-    } else {
-      document.body.style.overflow = 'unset'
-    }
+    document.body.style.overflow = open ? 'hidden' : ''
     return () => {
-      document.body.style.overflow = 'unset'
+      document.body.style.overflow = ''
     }
-  }, [isMobileMenuOpen])
+  }, [open])
+
+  const dark = isScrolled || open
 
   return (
     <>
       <header
         className={cn(
-          'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-          isScrolled
-            ? 'bg-white/90 backdrop-blur-md shadow-subtle'
-            : 'bg-transparent'
+          'fixed inset-x-0 top-0 z-50 transition-colors duration-500',
+          dark ? 'bg-ink text-paper' : 'bg-paper text-ink'
         )}
       >
-        <div className='container-custom'>
-          <nav className='flex h-20 items-center justify-between'>
-            {/* Logo */}
-            <Link href='/' className='relative z-50 flex items-center gap-2'>
-              {/* Reduced logo for mobile */}
-              <Image
-                src='/logos/logoA.svg'
-                alt={SITE_CONFIG.name}
-                width={163}
-                height={162}
-                className={cn(
-                  'h-10 w-auto transition-all duration-300 lg:hidden',
-                  !isScrolled && !isMobileMenuOpen &&
-                    'brightness-0 invert'
-                )}
-                priority
-                unoptimized
-              />
-              {/* Full logo for desktop */}
-              <Image
-                src='/logos/logoAIVo.svg'
-                alt={SITE_CONFIG.name}
-                width={278}
-                height={162}
-                className={cn(
-                  'hidden h-10 w-auto transition-all duration-300 lg:block',
-                  !isScrolled &&
-                    'brightness-0 invert sepia saturate-[5] hue-rotate-15'
-                )}
-                priority
-                unoptimized
-              />
-            </Link>
+        <nav className='wrap flex h-16 items-center justify-between gap-8 lg:h-[4.5rem]'>
+          <Link
+            href='/'
+            className='relative z-50 col-span-6 flex items-center lg:col-span-3 xl:col-span-3'
+            aria-label={SITE_CONFIG.name}
+          >
+            <Image
+              src='/logos/logoAIVo.svg'
+              alt={SITE_CONFIG.name}
+              width={278}
+              height={162}
+              className={cn(
+                'h-7 w-auto brightness-0 transition-[filter] duration-500',
+                dark && 'invert'
+              )}
+              priority
+              unoptimized
+            />
+          </Link>
 
-            {/* Desktop Navigation */}
-            <div className='hidden items-center gap-8 lg:flex'>
-              {NAV_ITEMS.map((item) => (
+          <div className='label col-span-2 hidden text-steel xl:block'>
+            Valencia, ES {time && `— ${time}`}
+          </div>
+
+          <ul className='col-span-5 hidden items-center gap-6 lg:flex xl:col-span-4'>
+            {NAV_ITEMS.map((item, i) => (
+              <li key={item.key}>
                 <Link
-                  key={item.key}
                   href={item.href}
                   className={cn(
-                    'relative text-sm font-medium transition-colors hover:text-gray-900',
-                    pathname === item.href ? 'text-black' : 'text-gray-600'
+                    'label link-underline whitespace-nowrap transition-opacity',
+                    pathname === item.href ? 'opacity-100' : 'opacity-70 hover:opacity-100'
                   )}
                 >
+                  <span className='mr-1 text-steel'>0{i + 1}</span>
                   {t(item.key)}
-                  {pathname === item.href && (
-                    <motion.div
-                      layoutId='activeNav'
-                      className='absolute -bottom-1 left-0 right-0 h-0.5 bg-black'
-                    />
-                  )}
                 </Link>
-              ))}
-            </div>
+              </li>
+            ))}
+          </ul>
 
-            {/* Desktop Right Section */}
-            <div className='hidden items-center gap-4 lg:flex'>
+          <div className='col-span-6 flex items-center justify-end gap-6 lg:col-span-4 xl:col-span-3'>
+            <div className='hidden lg:block'>
               <LanguageSwitcher />
-              <Button asChild>
-                <Link href='/contacto'>{t('contact')}</Link>
-              </Button>
             </div>
-
-            {/* Mobile Menu Button */}
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className='relative z-50 flex h-10 w-10 items-center justify-center lg:hidden'
-              aria-label={isMobileMenuOpen ? tCommon('closeMenu') : tCommon('openMenu')}
+            <Link
+              href={CTA_HREF}
+              data-cta='header'
+              className='group hidden h-11 shrink-0 whitespace-nowrap items-center gap-3 bg-signal px-5 text-[0.95rem] font-medium text-ink transition-colors hover:bg-paper lg:flex'
             >
-              {isMobileMenuOpen ? (
-                <X className='h-6 w-6 text-black' />
-              ) : (
-                <Menu
-                  className={cn(
-                    'h-6 w-6 transition-colors duration-300',
-                    isScrolled ? 'text-black' : 'text-white'
-                  )}
-                />
-              )}
+              {locale === 'es' ? 'Discovery Call' : 'Discovery Call'}
+              <span className='label opacity-70'>30 min</span>
+              <span className='transition-transform duration-300 group-hover:translate-x-1'>→</span>
+            </Link>
+            <button
+              onClick={() => setOpen(!open)}
+              className='label relative z-50 lg:hidden'
+              aria-label={open ? tCommon('closeMenu') : tCommon('openMenu')}
+            >
+              {open ? (locale === 'es' ? 'Cerrar' : 'Close') : (locale === 'es' ? 'Menú' : 'Menu')}
             </button>
-          </nav>
-        </div>
+          </div>
+        </nav>
       </header>
 
-      {/* Mobile Menu */}
       <AnimatePresence>
-        {isMobileMenuOpen && (
+        {open && (
           <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className='fixed inset-0 z-40 bg-white lg:hidden'
+            initial={{ clipPath: 'inset(0 0 100% 0)' }}
+            animate={{ clipPath: 'inset(0 0 0% 0)' }}
+            exit={{ clipPath: 'inset(0 0 100% 0)' }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className='fixed inset-0 z-40 flex flex-col bg-ink px-6 pt-24 pb-20 text-paper lg:hidden'
           >
-            <div className='flex h-full flex-col pt-24 px-6'>
-              <nav className='flex flex-col gap-2'>
-                {NAV_ITEMS.map((item, index) => (
-                  <motion.div
-                    key={item.key}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: index * 0.1 }}
+            <ul className='flex flex-col'>
+              {NAV_ITEMS.map((item, i) => (
+                <li key={item.key} className='border-t border-paper/15'>
+                  <Link
+                    href={item.href}
+                    onClick={() => setOpen(false)}
+                    className='flex items-baseline gap-4 py-4'
                   >
-                    <Link
-                      href={item.href}
-                      className={cn(
-                        'block py-3 text-2xl font-display font-semibold transition-colors',
-                        pathname === item.href
-                          ? 'text-black'
-                          : 'text-gray-600 hover:text-black'
-                      )}
-                    >
-                      {t(item.key)}
-                    </Link>
-                  </motion.div>
-                ))}
-              </nav>
-
-              <div className='mt-8 flex flex-col gap-4'>
-                <LanguageSwitcher />
-                <Button asChild size='lg' className='w-full'>
-                  <Link href='/contacto'>{t('contact')}</Link>
-                </Button>
-              </div>
-
-              {/* Contact Info */}
-              <div className='mt-auto pb-8'>
-                <p className='text-sm text-gray-500'>
-                  {SITE_CONFIG.contact.email}
-                </p>
-              </div>
+                    <span className='label text-steel'>0{i + 1}</span>
+                    <span className='display text-5xl'>{t(item.key)}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className='mt-auto flex items-end justify-between'>
+              <LanguageSwitcher />
+              <a href={`mailto:${SITE_CONFIG.contact.email}`} className='label'>
+                {SITE_CONFIG.contact.email}
+              </a>
             </div>
           </motion.div>
         )}
