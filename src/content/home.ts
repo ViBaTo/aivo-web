@@ -15,7 +15,7 @@ const es = {
       'Automatizamos con IA a medida el trabajo repetitivo de tu oficina técnica, tu equipo comercial y tu planta. Tu gente vuelve a lo que da dinero: fabricar y vender.',
     cta: 'Agenda tu Discovery Call',
     ctaSecondary: 'Calcula tu ahorro',
-    proof: { quote: 'Nos ha facilitado muchísimo el trabajo.', by: 'Carlos Escribano — OMIO Atelier' },
+    proof: { quote: 'Nos ha facilitado muchísimo el trabajo.', by: 'Carlos Escribano — Jefe de Producción, OMIO Atelier' },
     meta: ['Valencia, ES', 'Para empresas que fabrican', 'Llamada de 30 min sin compromiso', 'Respuesta en 24h']
   },
   ticker: ['Hablemos de tu fábrica', 'Discovery Call de 30 min', 'Sin compromiso', 'Respuesta en 24h'],
@@ -152,7 +152,7 @@ const es = {
       quote:
         'Nos ha facilitado muchísimo el trabajo. Estamos alucinados con cómo lo que pensamos se convierte en algo real.',
       author: 'Carlos Escribano',
-      role: 'OMIO Atelier'
+      role: 'Jefe de Producción · OMIO Atelier'
     },
     items: [] as { company: string; sector: string; quote: string; author: string }[],
     cta: 'Sé el próximo caso'
@@ -239,7 +239,7 @@ const en: typeof es = {
       'We automate the repetitive work of your engineering office, sales team and plant with made-to-measure AI. Your people go back to what makes money: making and selling.',
     cta: 'Book your Discovery Call',
     ctaSecondary: 'Calculate your savings',
-    proof: { quote: 'It has made our work so much easier.', by: 'Carlos Escribano — OMIO Atelier' },
+    proof: { quote: 'It has made our work so much easier.', by: 'Carlos Escribano — Head of Production, OMIO Atelier' },
     meta: ['Valencia, ES', 'For companies that manufacture', '30-min call, no commitment', 'Reply within 24h']
   },
   ticker: ["Let's talk about your factory", '30-min Discovery Call', 'No commitment', 'Reply within 24h'],
@@ -314,7 +314,7 @@ const en: typeof es = {
       quote:
         "It has made our work so much easier. We're amazed at how what we imagine turns into something real.",
       author: 'Carlos Escribano',
-      role: 'OMIO Atelier'
+      role: 'Head of Production · OMIO Atelier'
     },
     items: [],
     cta: 'Be the next case'
