@@ -14,7 +14,7 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
-    title: locale === 'es' ? 'Blog | AIVO' : 'Blog | AIVO',
+    title: locale === 'es' ? 'Blog' : 'Blog',
     description:
       locale === 'es'
         ? 'Ideas e insights sobre inteligencia artificial aplicada a negocios. Casos de uso, tendencias y guías prácticas.'

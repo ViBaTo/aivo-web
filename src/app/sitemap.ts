@@ -2,11 +2,8 @@ import { MetadataRoute } from 'next'
 import { INDUSTRIES } from '@/lib/constants'
 import { SITE_CONFIG } from '@/lib/constants'
 
-const CASE_SLUGS = [
-  'documentacion-tecnica-ia',
-  'automatizacion-proyectos-arquitectura',
-  'optimizacion-logistica-ia'
-]
+// No individual case pages until there are more real cases
+const CASE_SLUGS: string[] = []
 
 // Blog is hidden until there are real posts
 const BLOG_SLUGS: string[] = []

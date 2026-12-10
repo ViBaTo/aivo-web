@@ -18,6 +18,17 @@ const nextConfig: NextConfig = {
     ]
   },
 
+  // Old sample case pages now live in /casos
+  async redirects() {
+    return [
+      {
+        source: '/:locale(es|en)/casos/:slug',
+        destination: '/:locale/casos',
+        permanent: true
+      }
+    ]
+  },
+
   // Experimental features
   experimental: {
     // Enable optimized package imports

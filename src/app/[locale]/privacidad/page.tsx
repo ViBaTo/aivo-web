@@ -15,8 +15,8 @@ export async function generateMetadata({
   return {
     title:
       locale === 'es'
-        ? 'Política de Privacidad | AIVO'
-        : 'Privacy Policy | AIVO'
+        ? 'Política de Privacidad'
+        : 'Privacy Policy'
   }
 }
 

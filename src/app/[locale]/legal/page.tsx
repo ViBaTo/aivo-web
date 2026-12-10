@@ -13,7 +13,7 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
-    title: locale === 'es' ? 'Aviso Legal | AIVO' : 'Legal Notice | AIVO'
+    title: locale === 'es' ? 'Aviso Legal' : 'Legal Notice'
   }
 }
 
