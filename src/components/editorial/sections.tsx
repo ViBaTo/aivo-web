@@ -448,3 +448,39 @@ export function ContactSection({ c }: { c: C['contact'] }) {
     </section>
   )
 }
+
+/* SECONDARY PAGE HERO -------------------------------------------------- */
+export function PageHero({
+  c,
+  id,
+  secondaryHref = '/#calculadora'
+}: {
+  c: { label: string; right: string; line1: string; accent: string; intro: string; cta: string; secondary: string }
+  id: string
+  secondaryHref?: string
+}) {
+  return (
+    <section className='wrap pt-28 lg:pt-36'>
+      <SectionMeta label={c.label} right={c.right} className='text-steel' />
+      <h1 className='display text-hero mt-10 lg:mt-14'>
+        <span className='block overflow-hidden pb-[0.08em]'>
+          <span className='rise block'>{c.line1}</span>
+        </span>
+        <span className='block overflow-hidden pb-[0.08em] lg:pl-[12vw]'>
+          <span className='rise serif block text-signal' style={{ animationDelay: '0.08s' }}>
+            {c.accent}
+          </span>
+        </span>
+      </h1>
+      <div className='grid-12 mt-14 gap-y-8 border-t border-ink/15 pt-6'>
+        <p className='col-span-12 max-w-md text-lg leading-snug md:col-span-6 lg:col-span-4 lg:text-xl'>{c.intro}</p>
+        <div className='col-span-12 flex flex-col items-start gap-6 md:col-span-6 md:items-end lg:col-span-6 lg:col-start-7 lg:flex-row lg:items-center lg:justify-end'>
+          <CtaText id={`${id}-hero-secondary`} href={secondaryHref}>
+            {c.secondary}
+          </CtaText>
+          <CtaPrimary id={`${id}-hero`}>{c.cta}</CtaPrimary>
+        </div>
+      </div>
+    </section>
+  )
+}

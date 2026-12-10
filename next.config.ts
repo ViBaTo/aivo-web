@@ -25,6 +25,11 @@ const nextConfig: NextConfig = {
         source: '/:locale(es|en)/casos/:slug',
         destination: '/:locale/casos',
         permanent: true
+      },
+      {
+        source: '/:locale(es|en)/industrias/:slug',
+        destination: '/:locale/soluciones',
+        permanent: true
       }
     ]
   },

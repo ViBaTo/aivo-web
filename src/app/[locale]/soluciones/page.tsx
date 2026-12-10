@@ -1,39 +1,68 @@
 import { Metadata } from 'next'
-import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { SolutionsHero } from '@/components/sections/solutions/SolutionsHero'
-import { SolutionCategories } from '@/components/sections/solutions/SolutionCategories'
-import { TechStack } from '@/components/sections/solutions/TechStack'
-import { FinalCTA } from '@/components/sections/home/FinalCTA'
+import { setRequestLocale } from 'next-intl/server'
+import { HOME, type Lang } from '@/content/home'
+import { PAGES } from '@/content/pages'
+import { PageHero, Sectors, Cases, FinalCta } from '@/components/editorial/sections'
+import { CtaText, SectionMeta } from '@/components/editorial/cta'
+import { RevealLines, FadeUp } from '@/components/editorial/motion'
 
-interface SolutionsPageProps {
+interface Props {
   params: Promise<{ locale: string }>
 }
 
-export async function generateMetadata({
-  params
-}: SolutionsPageProps): Promise<Metadata> {
-  const { locale } = await params
-  const t = await getTranslations({ locale, namespace: 'metadata' })
+const lang = (locale: string) => (locale in HOME ? locale : 'es') as Lang
 
-  return {
-    title: locale === 'es' ? 'Soluciones de IA' : 'AI Solutions',
-    description:
-      locale === 'es'
-        ? 'Soluciones de inteligencia artificial a medida: automatización, asistentes IA, análisis predictivo e integraciones.'
-        : 'Custom AI solutions: automation, AI assistants, predictive analytics and integrations.'
-  }
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  return PAGES[lang(locale)].solutions.meta
 }
 
-export default async function SolutionsPage({ params }: SolutionsPageProps) {
+export default async function SolutionsPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
+  const h = HOME[lang(locale)]
+  const c = PAGES[lang(locale)].solutions
 
   return (
     <>
-      <SolutionsHero />
-      <SolutionCategories />
-      <TechStack />
-      <FinalCTA />
+      <PageHero c={c.hero} id='solutions' />
+      <div className='-mt-8 lg:-mt-16'>
+        <Sectors c={{ ...h.sectors, label: c.sectorsLabel }} />
+      </div>
+
+      <section className='wrap pt-32 lg:pt-48'>
+        <SectionMeta label={c.stack.label} className='text-steel' />
+        <div className='grid-12 mt-12 gap-y-8'>
+          <h2 className='display text-mega col-span-12 lg:col-span-8'>
+            <RevealLines
+              lines={[
+                c.stack.title,
+                <span key='a' className='serif text-signal'>
+                  {c.stack.accent}
+                </span>
+              ]}
+            />
+          </h2>
+          <p className='col-span-12 max-w-sm self-end text-steel lg:col-span-3 lg:col-start-10'>{c.stack.text}</p>
+        </div>
+        <FadeUp>
+          <ul className='mt-16 flex flex-wrap items-baseline gap-x-10 gap-y-4 border-y border-ink/15 py-10 lg:mt-24 lg:gap-x-16'>
+            {c.stack.items.map((it, i) => (
+              <li key={it} className={`display text-5xl lg:text-7xl ${i % 2 ? 'serif text-steel' : ''}`}>
+                {it}
+              </li>
+            ))}
+          </ul>
+        </FadeUp>
+        <div className='mt-10 flex justify-end'>
+          <CtaText id='solutions-stack'>{c.stack.cta}</CtaText>
+        </div>
+      </section>
+
+      <Cases c={{ ...h.cases, label: c.casesLabel }} />
+      <div className='-mt-32 lg:-mt-48'>
+        <FinalCta c={h.final} />
+      </div>
     </>
   )
 }
