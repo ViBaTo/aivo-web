@@ -15,7 +15,7 @@ const es = {
       'Automatizamos con IA a medida el trabajo repetitivo de tu oficina técnica, tu equipo comercial y tu planta. Tu gente vuelve a lo que da dinero: fabricar y vender.',
     cta: 'Agenda tu Discovery Call',
     ctaSecondary: 'Calcula tu ahorro',
-    proof: { quote: 'Nos ha facilitado muchísimo el trabajo.', by: 'Carlos Escribano — OMIO Atelier' },
+    proof: { quote: 'Nos ha facilitado muchísimo el trabajo.', by: 'Carlos Escribano — Jefe de Producción, OMIO Atelier' },
     meta: ['Valencia, ES', 'Para empresas que fabrican', 'Llamada de 30 min sin compromiso', 'Respuesta en 24h']
   },
   ticker: ['Hablemos de tu fábrica', 'Discovery Call de 30 min', 'Sin compromiso', 'Respuesta en 24h'],
@@ -65,11 +65,11 @@ const es = {
     label: '(03) — Caso real · OMIO Atelier',
     title: 'Lo que ya ha conseguido',
     accent: 'OMIO Atelier.',
-    intro: 'Estudios, presupuestos, proveedores y contactos de ferias, gestionados desde un solo sitio.',
+    intro: 'Estudios, presupuestos, proveedores y gestión comercial, desde un solo sitio.',
     figures: [
       { value: 45, prefix: '', unit: '%', text: 'de ahorro en el departamento de estudios y presupuestos y en la generación de ofertas.' },
       { value: 30, prefix: '', unit: '%', text: 'menos tiempo de comunicación con proveedores.' },
-      { value: 60, prefix: '', unit: '%', text: 'menos tiempo en la gestión de los contactos de ferias.' },
+      { value: 60, prefix: '', unit: '%', text: 'menos tiempo en la gestión comercial.' },
       { value: 700, prefix: '+', unit: '', text: 'correos personalizados enviados automáticamente.' }
     ],
     cta: 'Quiero estos resultados en mi fábrica'
@@ -152,7 +152,7 @@ const es = {
       quote:
         'Nos ha facilitado muchísimo el trabajo. Estamos alucinados con cómo lo que pensamos se convierte en algo real.',
       author: 'Carlos Escribano',
-      role: 'OMIO Atelier'
+      role: 'Jefe de Producción · OMIO Atelier'
     },
     items: [] as { company: string; sector: string; quote: string; author: string }[],
     cta: 'Sé el próximo caso'
@@ -239,7 +239,7 @@ const en: typeof es = {
       'We automate the repetitive work of your engineering office, sales team and plant with made-to-measure AI. Your people go back to what makes money: making and selling.',
     cta: 'Book your Discovery Call',
     ctaSecondary: 'Calculate your savings',
-    proof: { quote: 'It has made our work so much easier.', by: 'Carlos Escribano — OMIO Atelier' },
+    proof: { quote: 'It has made our work so much easier.', by: 'Carlos Escribano — Head of Production, OMIO Atelier' },
     meta: ['Valencia, ES', 'For companies that manufacture', '30-min call, no commitment', 'Reply within 24h']
   },
   ticker: ["Let's talk about your factory", '30-min Discovery Call', 'No commitment', 'Reply within 24h'],
@@ -277,11 +277,11 @@ const en: typeof es = {
     label: '(03) — Real case · OMIO Atelier',
     title: 'What it has already done for',
     accent: 'OMIO Atelier.',
-    intro: 'Studies, quotes, suppliers and trade-fair leads, managed from one place.',
+    intro: 'Studies, quotes, suppliers and sales management, from one place.',
     figures: [
       { value: 45, prefix: '', unit: '%', text: 'saved in the studies and quotes department and in generating offers.' },
       { value: 30, prefix: '', unit: '%', text: 'less time communicating with suppliers.' },
-      { value: 60, prefix: '', unit: '%', text: 'less time managing trade-fair leads.' },
+      { value: 60, prefix: '', unit: '%', text: 'less time on sales management.' },
       { value: 700, prefix: '+', unit: '', text: 'personalised emails sent automatically.' }
     ],
     cta: 'I want these results in my factory'
@@ -314,7 +314,7 @@ const en: typeof es = {
       quote:
         "It has made our work so much easier. We're amazed at how what we imagine turns into something real.",
       author: 'Carlos Escribano',
-      role: 'OMIO Atelier'
+      role: 'Head of Production · OMIO Atelier'
     },
     items: [],
     cta: 'Be the next case'
