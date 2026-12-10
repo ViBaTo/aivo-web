@@ -1,8 +1,11 @@
 import { SITE_CONFIG } from '@/lib/constants'
 import type { HomeContent } from '@/content/home'
 import { CtaPrimary, CtaText, CtaTicker, SectionMeta } from './cta'
-import { RevealLines, FadeUp, DrawRule, CountUp } from './motion'
+import { RevealLines, FadeUp, DrawRule } from './motion'
 import { Faq } from './Faq'
+import { Calculator } from './Calculator'
+import { LeadForm } from './LeadForm'
+import { Suspense } from 'react'
 
 type C = HomeContent
 
@@ -12,38 +15,44 @@ export function Hero({ c }: { c: C['hero'] }) {
     <section className='wrap flex min-h-[100svh] flex-col pt-24 pb-8 lg:pt-28'>
       <SectionMeta label={c.label} right='AIVO by VIBATO' className='text-steel' />
 
+      {/* CSS-only reveal: the main headline never waits for JavaScript */}
       <h1 className='display text-hero mt-10 lg:mt-14'>
-        <RevealLines
-          lines={[
-            <>{c.line1}</>,
-            <>
-              {c.line2} <span className='serif text-signal'>{c.accent}</span>
-            </>,
-            <span key='3' className='lg:pl-[16vw]'>{c.line3}</span>,
-            <>{c.line4}</>
-          ]}
-        />
+        {[c.line1, c.line2].map((l, i) => (
+          <span key={l} className='block overflow-hidden pb-[0.08em]'>
+            <span className='rise block' style={{ animationDelay: `${i * 0.08}s` }}>
+              {l}
+            </span>
+          </span>
+        ))}
+        <span className='block overflow-hidden pb-[0.08em] lg:pl-[16vw]'>
+          <span className='rise serif block text-signal' style={{ animationDelay: '0.16s' }}>
+            {c.accent}
+          </span>
+        </span>
       </h1>
 
       <div className='grid-12 mt-auto gap-y-8 pt-14'>
-        <FadeUp delay={0.5} className='col-span-12 md:col-span-6 lg:col-span-4'>
+        <div className='col-span-12 md:col-span-6 lg:col-span-4'>
           <p className='max-w-md text-lg leading-snug lg:text-xl'>{c.intro}</p>
-        </FadeUp>
-        <FadeUp
-          delay={0.65}
-          className='col-span-12 flex flex-col items-start gap-6 md:col-span-6 md:items-end lg:col-span-5 lg:col-start-8 lg:flex-row lg:items-center lg:justify-end'
-        >
-          <CtaText id='hero-secondary' href='/casos'>
+        </div>
+        <div className='col-span-12 flex flex-col items-start gap-6 md:col-span-6 md:items-end lg:col-span-6 lg:col-start-7 lg:flex-row lg:items-center lg:justify-end'>
+          <CtaText id='hero-calculator' href='/#calculadora'>
             {c.ctaSecondary}
           </CtaText>
           <CtaPrimary id='hero'>{c.cta}</CtaPrimary>
-        </FadeUp>
+        </div>
       </div>
 
-      <div className='label mt-10 flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-ink/15 pt-4 text-steel'>
-        {c.meta.map((m) => (
-          <span key={m}>{m}</span>
-        ))}
+      <div className='mt-10 flex flex-col gap-4 border-t border-ink/15 pt-4 lg:flex-row lg:items-baseline lg:justify-between'>
+        <p className='text-lg'>
+          <span className='serif text-xl'>&ldquo;{c.proof.quote}&rdquo;</span>
+          <span className='label ml-3 text-steel'>{c.proof.by}</span>
+        </p>
+        <div className='label flex flex-wrap gap-x-8 gap-y-2 text-steel'>
+          {c.meta.map((m) => (
+            <span key={m}>{m}</span>
+          ))}
+        </div>
       </div>
     </section>
   )
@@ -84,7 +93,25 @@ export function Problem({ c }: { c: C['problem'] }) {
   )
 }
 
-/* (02) SECTORS --------------------------------------------------------- */
+/* (02) CALCULATOR ------------------------------------------------------ */
+export function CalculatorSection({ c }: { c: C['calculator'] }) {
+  return (
+    <section id='calculadora' className='mt-32 scroll-mt-16 bg-ink text-paper lg:mt-48'>
+      <div className='wrap py-24 lg:py-32'>
+        <SectionMeta label={c.label} className='text-steel' />
+        <div className='grid-12 mt-12 gap-y-8'>
+          <h2 className='display text-mega col-span-12 lg:col-span-8'>
+            <RevealLines lines={[c.title, <span key='a' className='serif'>{c.accent}</span>]} />
+          </h2>
+          <p className='col-span-12 max-w-sm self-end text-steel lg:col-span-3 lg:col-start-10'>{c.intro}</p>
+        </div>
+        <Calculator c={c} />
+      </div>
+    </section>
+  )
+}
+
+/* (03) SECTORS --------------------------------------------------------- */
 export function Sectors({ c }: { c: C['sectors'] }) {
   return (
     <section id='soluciones' className='wrap pt-32 lg:pt-48'>
@@ -187,7 +214,7 @@ export function Cases({ c }: { c: C['cases'] }) {
               <h3 className='display mt-6 text-big'>{k.title}</h3>
             </div>
             <div className='col-span-12 lg:col-span-5 lg:col-start-8'>
-              <p className='serif text-3xl leading-tight lg:text-4xl'>&ldquo;{k.problem}&rdquo;</p>
+              <p className='serif text-3xl leading-tight lg:text-4xl'>{k.problem}</p>
               <ul className='mt-10'>
                 {k.points.map((p, j) => (
                   <li key={p} className='flex gap-6 border-t border-paper/15 py-3'>
@@ -247,26 +274,6 @@ export function Testimonials({ c }: { c: C['testimonials'] }) {
       )}
       <div className='mt-16 flex justify-end'>
         <CtaText id='testimonials'>{c.cta}</CtaText>
-      </div>
-    </section>
-  )
-}
-
-/* (06) FIGURES --------------------------------------------------------- */
-export function Figures({ c }: { c: C['figures'] }) {
-  return (
-    <section className='wrap pt-32 lg:pt-48'>
-      <SectionMeta label={c.label} className='text-steel' />
-      <div className='grid-12 mt-12 gap-y-12'>
-        {c.items.map((f) => (
-          <div key={f.text} className='col-span-12 border-l border-ink/20 pl-5 sm:col-span-6 lg:col-span-3'>
-            <p className='display text-figure leading-[0.8]'>
-              <CountUp to={Number(f.value)} />
-              <span className='serif ml-2 align-top text-3xl text-signal lg:text-5xl'>{f.unit}</span>
-            </p>
-            <p className='mt-6 max-w-[22ch] text-steel'>{f.text}</p>
-          </div>
-        ))}
       </div>
     </section>
   )
@@ -349,6 +356,49 @@ export function FinalCta({ c }: { c: C['final'] }) {
           {c.trust.map((t) => (
             <span key={t}>{t}</span>
           ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/* CONTACT PAGE --------------------------------------------------------- */
+export function ContactSection({ c }: { c: C['contact'] }) {
+  return (
+    <section className='wrap pt-24 pb-24 lg:pt-28 lg:pb-32'>
+      <SectionMeta label={c.label} className='text-steel' />
+      <div className='grid-12 mt-10 gap-y-16 lg:mt-14'>
+        <div className='col-span-12 lg:col-span-5'>
+          <h1 className='display text-mega'>
+            {c.title} <span className='serif block text-signal'>{c.accent}</span>
+          </h1>
+          <p className='mt-8 max-w-sm text-lg leading-snug'>{c.text}</p>
+          <div className='mt-12 border-t border-ink/15 pt-6'>
+            <p className='label text-steel'>{c.direct}</p>
+            <ul className='mt-4 space-y-2 text-xl'>
+              <li>
+                <a href={`mailto:${SITE_CONFIG.contact.email}`} className='link-underline' data-cta='contact-email'>
+                  {SITE_CONFIG.contact.email}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={SITE_CONFIG.contact.calendly}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='link-underline'
+                  data-cta='contact-calendar'
+                >
+                  {c.calendar} ↗
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div className='col-span-12 lg:col-span-6 lg:col-start-7'>
+          <Suspense fallback={null}>
+            <LeadForm c={c} />
+          </Suspense>
         </div>
       </div>
     </section>

@@ -48,13 +48,13 @@ export async function generateMetadata({
 
   const title =
     locale === 'es'
-      ? 'AIVO by VIBATO | Inteligencia Artificial a Medida'
-      : 'AIVO by VIBATO | Custom Artificial Intelligence'
+      ? 'AIVO | IA y automatización a medida para la industria · Valencia'
+      : 'AIVO | Made-to-measure AI and automation for manufacturers · Valencia'
 
   const description =
     locale === 'es'
-      ? 'AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo.'
-      : 'AIVO is VIBATO\'s bespoke arm. Custom AI projects for companies that want to lead their industry. Intelligent automation, AI assistants and predictive analytics.'
+      ? 'Automatizamos con IA a medida el trabajo repetitivo de oficina técnica, comercial y planta en empresas que fabrican. Calcula tu ahorro y agenda una llamada de 30 minutos.'
+      : 'We automate the repetitive work of engineering, sales and plant teams in manufacturing companies with made-to-measure AI. Calculate your savings and book a 30-minute call.'
 
   return {
     title: {

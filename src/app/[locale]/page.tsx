@@ -9,7 +9,7 @@ import {
   Why,
   Cases,
   Testimonials,
-  Figures,
+  CalculatorSection,
   Process,
   FaqSection,
   FinalCta
@@ -29,13 +29,13 @@ export default async function HomePage({ params }: HomePageProps) {
       <Hero c={c.hero} />
       <Ticker items={c.ticker} />
       <Problem c={c.problem} />
+      <CalculatorSection c={c.calculator} />
       <Sectors c={c.sectors} />
       <Band c={c.band1} id='band-1' tone='ink' />
-      <Why c={c.why} />
       <Cases c={c.cases} />
       <Testimonials c={c.testimonials} />
-      <Figures c={c.figures} />
       <Process c={c.process} />
+      <Why c={c.why} />
       <Band c={c.band2} id='band-2' tone='signal' />
       <FaqSection c={c.faq} />
       <FinalCta c={c.final} />

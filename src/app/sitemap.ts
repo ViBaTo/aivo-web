@@ -8,13 +8,8 @@ const CASE_SLUGS = [
   'optimizacion-logistica-ia'
 ]
 
-// Sample blog slugs - replace with actual data from CMS
-const BLOG_SLUGS = [
-  'chatbots-vs-asistentes-ia-diferencias',
-  'automatizacion-procesos-pymes',
-  'tendencias-ia-2024',
-  'caso-uso-ia-clinicas'
-]
+// Blog is hidden until there are real posts
+const BLOG_SLUGS: string[] = []
 
 const locales = ['es', 'en']
 
@@ -32,7 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/proceso', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/nosotros', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/contacto', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
     { path: '/privacidad', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/legal', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/cookies', priority: 0.3, changeFrequency: 'yearly' as const }

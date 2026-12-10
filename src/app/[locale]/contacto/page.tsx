@@ -1,8 +1,7 @@
 import { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { ContactHero } from '@/components/sections/contact/ContactHero'
-import { ContactForm } from '@/components/sections/contact/ContactForm'
-import { ContactInfo } from '@/components/sections/contact/ContactInfo'
+import { HOME, type Lang } from '@/content/home'
+import { ContactSection } from '@/components/editorial/sections'
 
 interface ContactPageProps {
   params: Promise<{ locale: string }>
@@ -26,21 +25,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
   const { locale } = await params
   setRequestLocale(locale)
 
-  return (
-    <>
-      <ContactHero />
-      <section className='section-padding bg-white'>
-        <div className='container-custom'>
-          <div className='grid gap-12 lg:grid-cols-5'>
-            <div className='lg:col-span-3'>
-              <ContactForm />
-            </div>
-            <div className='lg:col-span-2'>
-              <ContactInfo />
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
-  )
+  const c = HOME[(locale as Lang) in HOME ? (locale as Lang) : 'es']
+
+  return <ContactSection c={c.contact} />
 }
