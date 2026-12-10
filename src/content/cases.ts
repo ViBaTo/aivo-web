@@ -19,8 +19,8 @@ const es = {
     items: [
       { area: 'Estudios y presupuestos', text: 'Preparación de estudios, presupuestos y generación de ofertas.' },
       { area: 'Proveedores', text: 'Comunicación con proveedores, con menos idas y venidas.' },
-      { area: 'Ferias', text: 'Gestión de los contactos de ferias y envío automático de correos personalizados.' },
-      { area: 'Gestión', text: 'Todo centralizado en un solo sitio.' }
+      { area: 'Gestión comercial', text: 'Seguimiento de contactos y envío automático de correos personalizados.' },
+      { area: 'Centralización', text: 'Todo centralizado en un solo sitio.' }
     ]
   },
   casesLabel: '(03) — Qué más construimos'
@@ -44,8 +44,8 @@ const en: typeof es = {
     items: [
       { area: 'Studies and quotes', text: 'Preparing studies, quotes and offers.' },
       { area: 'Suppliers', text: 'Supplier communication, with less back and forth.' },
-      { area: 'Trade fairs', text: 'Managing trade fair contacts and sending personalised emails automatically.' },
-      { area: 'Management', text: 'Everything centralised in one place.' }
+      { area: 'Sales management', text: 'Following up contacts and sending personalised emails automatically.' },
+      { area: 'Centralisation', text: 'Everything centralised in one place.' }
     ]
   },
   casesLabel: '(03) — What else we build'

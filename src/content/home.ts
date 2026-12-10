@@ -65,11 +65,11 @@ const es = {
     label: '(03) — Caso real · OMIO Atelier',
     title: 'Lo que ya ha conseguido',
     accent: 'OMIO Atelier.',
-    intro: 'Estudios, presupuestos, proveedores y contactos de ferias, gestionados desde un solo sitio.',
+    intro: 'Estudios, presupuestos, proveedores y gestión comercial, desde un solo sitio.',
     figures: [
       { value: 45, prefix: '', unit: '%', text: 'de ahorro en el departamento de estudios y presupuestos y en la generación de ofertas.' },
       { value: 30, prefix: '', unit: '%', text: 'menos tiempo de comunicación con proveedores.' },
-      { value: 60, prefix: '', unit: '%', text: 'menos tiempo en la gestión de los contactos de ferias.' },
+      { value: 60, prefix: '', unit: '%', text: 'menos tiempo en la gestión comercial.' },
       { value: 700, prefix: '+', unit: '', text: 'correos personalizados enviados automáticamente.' }
     ],
     cta: 'Quiero estos resultados en mi fábrica'
@@ -277,11 +277,11 @@ const en: typeof es = {
     label: '(03) — Real case · OMIO Atelier',
     title: 'What it has already done for',
     accent: 'OMIO Atelier.',
-    intro: 'Studies, quotes, suppliers and trade-fair leads, managed from one place.',
+    intro: 'Studies, quotes, suppliers and sales management, from one place.',
     figures: [
       { value: 45, prefix: '', unit: '%', text: 'saved in the studies and quotes department and in generating offers.' },
       { value: 30, prefix: '', unit: '%', text: 'less time communicating with suppliers.' },
-      { value: 60, prefix: '', unit: '%', text: 'less time managing trade-fair leads.' },
+      { value: 60, prefix: '', unit: '%', text: 'less time on sales management.' },
       { value: 700, prefix: '+', unit: '', text: 'personalised emails sent automatically.' }
     ],
     cta: 'I want these results in my factory'
