@@ -427,7 +427,7 @@ export function ContactSection({ c }: { c: C['contact'] }) {
               </li>
               <li>
                 <a
-                  href={SITE_CONFIG.contact.calendly}
+                  href={SITE_CONFIG.contact.booking}
                   target='_blank'
                   rel='noopener noreferrer'
                   className='link-underline'
