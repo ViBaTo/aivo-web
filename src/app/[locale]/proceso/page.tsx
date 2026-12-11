@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { pageMeta } from '@/lib/seo'
 import { setRequestLocale } from 'next-intl/server'
 import { HOME, type Lang } from '@/content/home'
 import { PAGES } from '@/content/pages'
@@ -14,7 +15,7 @@ const lang = (locale: string) => (locale in HOME ? locale : 'es') as Lang
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
-  return PAGES[lang(locale)].process.meta
+  return pageMeta(locale, '/proceso', PAGES[lang(locale)].process.meta)
 }
 
 export default async function ProcessPage({ params }: Props) {

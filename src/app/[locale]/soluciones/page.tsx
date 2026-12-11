@@ -1,4 +1,6 @@
+import { ServiceJsonLd } from '@/components/seo'
 import { Metadata } from 'next'
+import { pageMeta } from '@/lib/seo'
 import { setRequestLocale } from 'next-intl/server'
 import { HOME, type Lang } from '@/content/home'
 import { PAGES } from '@/content/pages'
@@ -14,7 +16,7 @@ const lang = (locale: string) => (locale in HOME ? locale : 'es') as Lang
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
-  return PAGES[lang(locale)].solutions.meta
+  return pageMeta(locale, '/soluciones', PAGES[lang(locale)].solutions.meta)
 }
 
 export default async function SolutionsPage({ params }: Props) {
@@ -25,6 +27,7 @@ export default async function SolutionsPage({ params }: Props) {
 
   return (
     <>
+      <ServiceJsonLd name={c.meta.title} description={c.meta.description} locale={locale} />
       <PageHero c={c.hero} id='solutions' />
       <div className='-mt-8 lg:-mt-16'>
         <Sectors c={{ ...h.sectors, label: c.sectorsLabel }} />

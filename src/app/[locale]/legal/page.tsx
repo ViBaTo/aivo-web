@@ -1,3 +1,4 @@
+import { pageAlternates } from '@/lib/seo'
 import { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { FadeIn } from '@/components/animations'
@@ -13,6 +14,7 @@ export async function generateMetadata({
   const { locale } = await params
 
   return {
+    alternates: pageAlternates(locale, '/legal'),
     title: locale === 'es' ? 'Aviso Legal' : 'Legal Notice'
   }
 }

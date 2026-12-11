@@ -1,7 +1,1 @@
-export {
-  OrganizationJsonLd,
-  LocalBusinessJsonLd,
-  ServiceJsonLd,
-  ArticleJsonLd,
-  FAQJsonLd
-} from './JsonLd'
+export { SiteJsonLd, ServiceJsonLd, ArticleJsonLd, FAQJsonLd } from './JsonLd'

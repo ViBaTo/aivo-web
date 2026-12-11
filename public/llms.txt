@@ -1,0 +1,33 @@
+# AIVO by VIBATO
+
+> AIVO by VIBATO (vibato.ai) es una empresa de Valencia (España) que diseña y construye inteligencia artificial y automatización a medida para empresas fabricantes, sobre todo de la Comunidad Valenciana. Trabaja encima de los sistemas que ya usa cada empresa (ERP, CAD, Excel, correo, PDF, bases de datos) y empieza siempre por un piloto acotado, con precio y plazos cerrados, que suele estar en producción en unas ocho semanas.
+
+AIVO es la rama de proyectos a medida de VIBATO (VIBATO SL, Poeta Querol 7, 46002 Valencia). Contacto: hola@vibato.ai. Primera conversación: Discovery Call de 30 minutos, sin compromiso (https://cal.com/vibato/discovery-call).
+
+## Qué automatizamos en una empresa fabricante
+
+- Oficina técnica: estudios, presupuestos y generación de ofertas.
+- Compras: comunicación con proveedores, pedidos y seguimiento.
+- Comercial: gestión y seguimiento de leads (también los de ferias), correos personalizados automáticos.
+- Planta y datos: información del ERP aprovechada para decidir, fichas técnicas automáticas.
+
+## Caso real: OMIO Atelier
+
+Cifras publicadas con autorización del cliente:
+
+- 45 % de ahorro de tiempo en el departamento de estudios y presupuestos y en la generación de ofertas.
+- 30 % menos tiempo de comunicación con proveedores.
+- 60 % menos tiempo en la gestión comercial.
+- Más de 700 correos personalizados enviados automáticamente.
+
+"Nos ha facilitado muchísimo el trabajo." Carlos Escribano, Jefe de Producción de OMIO Atelier.
+
+## Páginas
+
+- [Inicio](https://vibato.ai/es): qué hacemos, calculadora de ahorro y caso OMIO.
+- [Soluciones](https://vibato.ai/es/soluciones): soluciones de IA para fabricantes por departamento.
+- [Casos](https://vibato.ai/es/casos): caso OMIO Atelier y proyectos tipo.
+- [Proceso](https://vibato.ai/es/proceso): diagnóstico, diseño, construcción en sprints semanales y lanzamiento.
+- [Nosotros](https://vibato.ai/es/nosotros): quién hay detrás de AIVO y VIBATO.
+- [Contacto](https://vibato.ai/es/contacto): reservar una llamada o escribirnos.
+- [English version](https://vibato.ai/en)
