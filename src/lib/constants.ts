@@ -4,6 +4,8 @@
 
 export const SITE_CONFIG = {
   name: 'AIVO',
+  // Name used for search engines and AI assistants: the domain is vibato.ai
+  brand: 'AIVO by VIBATO',
   tagline: 'Inteligencia Artificial. Diseñada para ti.',
   description:
     'AIVO es la rama bespoke de VIBATO. Proyectos de IA a medida para empresas que quieren liderar su sector. Automatización inteligente, asistentes de IA y análisis predictivo.',

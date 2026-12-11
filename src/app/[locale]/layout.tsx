@@ -8,7 +8,7 @@ import { SITE_CONFIG } from '@/lib/constants'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import { MobileCtaBar } from '@/components/layout/MobileCtaBar'
-import { OrganizationJsonLd, LocalBusinessJsonLd } from '@/components/seo'
+import { SiteJsonLd } from '@/components/seo'
 import '../globals.css'
 
 // Font configurations
@@ -48,8 +48,8 @@ export async function generateMetadata({
 
   const title =
     locale === 'es'
-      ? 'AIVO | IA y automatización a medida para la industria · Valencia'
-      : 'AIVO | Made-to-measure AI and automation for manufacturers · Valencia'
+      ? 'IA y automatización a medida para fabricantes · Valencia | AIVO by VIBATO'
+      : 'Made-to-measure AI and automation for manufacturers · Valencia | AIVO by VIBATO'
 
   const description =
     locale === 'es'
@@ -59,22 +59,16 @@ export async function generateMetadata({
   return {
     title: {
       default: title,
-      template: `%s | ${SITE_CONFIG.name}`
+      template: `%s | ${SITE_CONFIG.brand}`
     },
     description,
     metadataBase: new URL(SITE_CONFIG.url),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        es: '/es',
-        en: '/en'
-      }
-    },
+    // Each page sets its own canonical and hreflang (see src/lib/seo.ts)
     openGraph: {
       title,
       description,
-      url: SITE_CONFIG.url,
-      siteName: SITE_CONFIG.name,
+      url: `${SITE_CONFIG.url}/${locale}`,
+      siteName: SITE_CONFIG.brand,
       locale: locale === 'es' ? 'es_ES' : 'en_US',
       type: 'website'
     },
@@ -116,8 +110,7 @@ export default async function LocaleLayout({
       className={`${interTight.variable} ${instrumentSerif.variable} ${geistMono.variable} scroll-smooth`}
     >
       <head>
-        <OrganizationJsonLd locale={locale} />
-        <LocalBusinessJsonLd locale={locale} />
+        <SiteJsonLd locale={locale} />
       </head>
       <body
         className='font-body antialiased bg-paper text-ink'

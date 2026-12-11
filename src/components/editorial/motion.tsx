@@ -94,9 +94,12 @@ export function CountUp({ to, className }: { to: number; className?: string }) {
     raf = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(raf)
   }, [inView, reduce, to])
+  // The real figure is always in the HTML: crawlers and AI assistants that
+  // don't run JavaScript would otherwise read "0".
   return (
     <span ref={ref} className={className}>
-      {n}
+      <span className='sr-only'>{to}</span>
+      <span aria-hidden>{n}</span>
     </span>
   )
 }

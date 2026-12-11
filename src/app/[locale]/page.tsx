@@ -1,4 +1,7 @@
+import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
+import { pageAlternates } from '@/lib/seo'
+import { FAQJsonLd } from '@/components/seo'
 import { HOME, type Lang } from '@/content/home'
 import {
   Hero,
@@ -19,6 +22,11 @@ interface HomePageProps {
   params: Promise<{ locale: string }>
 }
 
+export async function generateMetadata({ params }: HomePageProps): Promise<Metadata> {
+  const { locale } = await params
+  return { alternates: pageAlternates(locale) }
+}
+
 export default async function HomePage({ params }: HomePageProps) {
   const { locale } = await params
   setRequestLocale(locale)
@@ -26,6 +34,7 @@ export default async function HomePage({ params }: HomePageProps) {
 
   return (
     <>
+      <FAQJsonLd questions={c.faq.items.map((i) => ({ question: i.q, answer: i.a }))} />
       <Hero c={c.hero} />
       <Ticker items={c.ticker} />
       <Problem c={c.problem} />

@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { pageMeta } from '@/lib/seo'
 import { setRequestLocale } from 'next-intl/server'
 import { HOME, type Lang } from '@/content/home'
 import { CASES } from '@/content/cases'
@@ -12,13 +13,13 @@ interface CasesPageProps {
 
 export async function generateMetadata({ params }: CasesPageProps): Promise<Metadata> {
   const { locale } = await params
-  return {
+  return pageMeta(locale, '/casos', {
     title: locale === 'es' ? 'Casos: resultados reales en industria' : 'Cases: real results in manufacturing',
     description:
       locale === 'es'
-        ? 'El caso real de OMIO Atelier con sus cifras y los proyectos de IA y automatización que construimos para fabricantes.'
-        : 'The real OMIO Atelier case with its figures, and the AI and automation projects we build for manufacturers.'
-  }
+        ? 'Caso real de OMIO Atelier: 45 % menos tiempo en presupuestos y ofertas, 30 % menos con proveedores y 60 % menos en gestión comercial gracias a IA a medida.'
+        : 'Real case, OMIO Atelier: 45% less time on quotes and offers, 30% less with suppliers and 60% less on sales follow-up thanks to made-to-measure AI.'
+  })
 }
 
 export default async function CasesPage({ params }: CasesPageProps) {
