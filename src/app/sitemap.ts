@@ -10,6 +10,8 @@ const PAGES = [
   { path: '', priority: 1.0, changeFrequency: 'weekly' as const },
   { path: '/soluciones', priority: 0.9, changeFrequency: 'monthly' as const },
   { path: '/casos', priority: 0.9, changeFrequency: 'monthly' as const },
+  { path: '/casos/omio-atelier', priority: 0.9, changeFrequency: 'monthly' as const },
+  { path: '/automatizar-presupuestos-con-ia', priority: 0.9, changeFrequency: 'monthly' as const },
   { path: '/proceso', priority: 0.7, changeFrequency: 'monthly' as const },
   { path: '/nosotros', priority: 0.7, changeFrequency: 'monthly' as const },
   { path: '/contacto', priority: 0.8, changeFrequency: 'yearly' as const },
