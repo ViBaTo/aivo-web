@@ -18,11 +18,12 @@ const nextConfig: NextConfig = {
     ]
   },
 
-  // Old sample case pages now live in /casos
+  // Old sample case pages now live in /casos (except real cases)
   async redirects() {
     return [
       {
-        source: '/:locale(es|en)/casos/:slug',
+        // Real case pages are kept; old sample slugs go to /casos
+        source: '/:locale(es|en)/casos/:slug((?!omio-atelier$)[^/]+)',
         destination: '/:locale/casos',
         permanent: true
       },

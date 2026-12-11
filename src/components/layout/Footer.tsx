@@ -44,6 +44,16 @@ export function Footer() {
                 </li>
               ))}
               <li>
+                <Link href='/automatizar-presupuestos-con-ia' className='link-underline'>
+                  {es ? 'Presupuestos con IA' : 'Quotes with AI'}
+                </Link>
+              </li>
+              <li>
+                <Link href='/casos/omio-atelier' className='link-underline'>
+                  {es ? 'Caso OMIO Atelier' : 'OMIO Atelier case'}
+                </Link>
+              </li>
+              <li>
                 <Link href='/contacto' className='link-underline'>
                   {t('nav.contact')}
                 </Link>

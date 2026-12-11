@@ -59,6 +59,11 @@ export default async function CasesPage({ params }: CasesPageProps) {
       <div className='-mt-8 lg:-mt-16'>
         <CaseOmio c={{ ...h.omio, label: c.omioLabel }} quote={h.testimonials.featured} />
       </div>
+      <div className='wrap mt-10 flex justify-end'>
+        <CtaText id='cases-omio-page' href='/casos/omio-atelier'>
+          {lang === 'es' ? 'Leer el caso completo de OMIO' : 'Read the full OMIO case'}
+        </CtaText>
+      </div>
 
       <section className='wrap pt-32 lg:pt-48'>
         <SectionMeta label={c.scope.label} className='text-steel' />

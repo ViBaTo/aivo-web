@@ -57,7 +57,10 @@ export default async function SolutionsPage({ params }: Props) {
             ))}
           </ul>
         </FadeUp>
-        <div className='mt-10 flex justify-end'>
+        <div className='mt-10 flex flex-col items-end gap-6'>
+          <CtaText id='solutions-quotes' href='/automatizar-presupuestos-con-ia'>
+            {locale === 'es' ? 'Automatizar presupuestos con IA' : 'Automate quotes with AI'}
+          </CtaText>
           <CtaText id='solutions-stack'>{c.stack.cta}</CtaText>
         </div>
       </section>

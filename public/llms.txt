@@ -27,6 +27,8 @@ Cifras publicadas con autorización del cliente:
 - [Inicio](https://vibato.ai/es): qué hacemos, calculadora de ahorro y caso OMIO.
 - [Soluciones](https://vibato.ai/es/soluciones): soluciones de IA para fabricantes por departamento.
 - [Casos](https://vibato.ai/es/casos): caso OMIO Atelier y proyectos tipo.
+- [Caso OMIO Atelier](https://vibato.ai/es/casos/omio-atelier): qué se automatizó y resultados con cifras.
+- [Automatizar presupuestos con IA](https://vibato.ai/es/automatizar-presupuestos-con-ia): cómo automatizamos presupuestos y ofertas en fabricantes.
 - [Proceso](https://vibato.ai/es/proceso): diagnóstico, diseño, construcción en sprints semanales y lanzamiento.
 - [Nosotros](https://vibato.ai/es/nosotros): quién hay detrás de AIVO y VIBATO.
 - [Contacto](https://vibato.ai/es/contacto): reservar una llamada o escribirnos.
