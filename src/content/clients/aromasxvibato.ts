@@ -47,6 +47,7 @@ section{padding:clamp(72px,11vw,150px) 0}
 .count span{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--gold)}
 .btn{display:inline-block;margin-top:40px;background:var(--accent);color:#fff;text-decoration:none;font-weight:500;font-size:14px;letter-spacing:.2em;text-transform:uppercase;padding:22px 34px;transition:transform .25s ease,background .25s ease}
 .btn:hover{transform:translateY(-2px);background:#e63f10}
+.btn.ghost2{background:transparent;box-shadow:inset 0 0 0 1px var(--cream);margin-left:12px}.btn.ghost2:hover{background:rgba(238,235,222,.1)}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .heard{margin-top:56px}
 .heard div{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:34px 0;border-top:1px solid rgba(37,37,37,.25)}
@@ -131,7 +132,7 @@ section{padding:clamp(72px,11vw,150px) 0}
 .terms li{list-style:none;font-size:15px;padding:9px 0;border-bottom:1px solid rgba(37,37,37,.18)}
 .later{margin-top:48px;font-size:16px;max-width:760px;opacity:.8}
 .end{text-align:left}
-.end h2{font-size:clamp(64px,12vw,190px)}
+.end h2{font-size:clamp(54px,9vw,140px)}
 .end p{font-size:clamp(18px,2vw,22px);max-width:560px;margin-top:22px;opacity:.9}
 .end .alt{font-size:15px;margin-top:22px;opacity:.75}
 footer{background:var(--night);color:var(--gold);padding:26px 0 40px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
@@ -152,7 +153,7 @@ const body = `
     <h1 class="r" style="margin-top:20px">El primer stand<br>que <em>se sigue solo.</em></h1>
     <p class="lead r">José, aquí tienes lo que escuchamos el lunes, la propuesta para Maison, el cronograma y la oferta. Todo en una página.</p>
     <div class="count r"><div class="n" id="days">31</div><span>días para Maison</span></div>
-    <a class="btn r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
+    <a class="btn r" href="#oferta">Ver la oferta</a>
   </div>
 </section>
 
@@ -236,8 +237,9 @@ const body = `
     <div class="kicker r">05 · Cronograma</div>
     <h2 class="r">Del jueves <em>a París.</em></h2>
     <div class="tl lt">
-      <div class="r hot"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Cerramos el detalle contigo y con quien tú decidas.</small></p></div>
-      <div class="r"><span>Vie 18 dic</span><p>Arranque<small>Acuerdo firmado. Nos pasáis piezas, agentes y buzón.</small></p></div>
+      <div class="r hot"><span>Antes del jueves</span><p>Propuesta aceptada<small>Presupuesto cerrado y primer pago, el 50 %.</small></p></div>
+      <div class="r"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Arrancamos. Bajamos al detalle contigo y con quien tú decidas.</small></p></div>
+      <div class="r"><span>Vie 18 dic</span><p>Material<small>Nos pasáis piezas, agentes y buzón.</small></p></div>
       <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para que la toquéis.</small></p></div>
       <div class="r"><span>28–30 dic</span><p>Correos y avisos<small>Plantillas en vuestros idiomas y reparto por agente.</small></p></div>
       <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo. Ajustamos lo que no sea de dos clics.</small></p></div>
@@ -300,8 +302,8 @@ const body = `
     <div class="terms">
       <div class="r"><h3>Alcance</h3><ul><li>Maison&amp;Objet, enero 2027</li><li>Los cuatro pasos</li><li>Panel en vuestro dominio</li></ul></div>
       <div class="r"><h3>Entregables</h3><ul><li>Los seis de arriba</li><li>Soporte durante la feria</li><li>Informe de resultados</li></ul></div>
-      <div class="r"><h3>Fechas</h3><ul><li>Arranque: 18 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
-      <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar</li><li>50 % a la entrega</li></ul></div>
+      <div class="r"><h3>Fechas</h3><ul><li>Arranque: jueves 17 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
+      <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar, antes de la sesión</li><li>50 % a la entrega, el 12 de enero</li><li>Por transferencia, contra factura</li></ul></div>
     </div>
     <p class="later r">Fuera de esta oferta: las ferias siguientes y la consultoría de la parte comercial. Las vemos en febrero, con los datos de Maison en la mano.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
@@ -311,9 +313,9 @@ const body = `
 <section class="dark end">
   <div class="wrap">
     <div class="kicker r">10 · Siguiente paso</div>
-    <h2 class="r">Jueves. <em>Dos horas.</em></h2>
-    <p class="r">Reserva la hora que mejor te venga.</p>
-    <a class="btn r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
+    <h2 class="r">Aceptar. <em>Y el jueves, a trabajar.</em></h2>
+    <p class="r">Primero cerramos la propuesta. Después reservas la hora del jueves que mejor te venga.</p>
+    <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a> <a class="btn ghost2 r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
     <p class="alt r">O escríbeme: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
   </div>
 </section>
