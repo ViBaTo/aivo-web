@@ -162,7 +162,6 @@ const body = `
     <h1 class="r" style="margin-top:20px">El primer stand<br>que <em>se sigue solo.</em></h1>
     <p class="lead r">José, aquí tienes lo que escuchamos el lunes, la propuesta para Maison, el cronograma y la oferta. Todo en una página.</p>
     <div class="count r"><div class="n" id="days">31</div><span>días para Maison</span></div>
-    <a class="btn r" href="#oferta">Ver la oferta</a>
   </div>
 </section>
 
