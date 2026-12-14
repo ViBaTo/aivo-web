@@ -8,5 +8,6 @@ export const config = {
   // - API routes
   // - Static files
   // - Internal Next.js paths
-  matcher: ['/', '/(es|en)/:path*', '/((?!api|_next|_vercel|.*\\..*).*)'],
+  // - Private client pages served without a locale (aromasxvibato)
+  matcher: ['/', '/(es|en)/:path*', '/((?!api|_next|_vercel|aromasxvibato|.*\\..*).*)'],
 };
