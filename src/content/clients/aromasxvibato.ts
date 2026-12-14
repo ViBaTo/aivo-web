@@ -126,7 +126,12 @@ section{padding:clamp(72px,11vw,150px) 0}
 .terms div{border-top:2px solid var(--ink);padding-top:18px}
 .terms h3{font-size:30px}
 .terms li{list-style:none;font-size:15px;padding:9px 0;border-bottom:1px solid rgba(37,37,37,.18)}
-.later{margin-top:48px;font-size:16px;max-width:760px;opacity:.8}
+.phase2{margin-top:64px;border-top:2px solid var(--ink);padding-top:18px;max-width:880px}
+.phase2 span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
+.phase2 div{display:flex;align-items:baseline;gap:32px;flex-wrap:wrap;margin-top:12px}
+.phase2 b{font-weight:500;font-size:clamp(44px,6vw,80px);letter-spacing:-.05em;line-height:1}
+.phase2 p{flex:1;min-width:260px;font-size:16px;opacity:.85}
+.later{margin-top:28px;font-size:16px;max-width:760px;opacity:.8}
 .heard p,.ben p,.tl p,.deliv b,.pk b,.price b,.met b,.count .n,.steps h3,.need b,.two h3,.terms h3,.phead h3{font-weight:500;letter-spacing:-.035em}
 .heard p,.ben p{font-size:clamp(26px,3.6vw,48px);line-height:1.08}
 .tl p{font-size:clamp(22px,2.8vw,36px)}
@@ -250,7 +255,8 @@ const body = `
       <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Todo listo antes de viajar.</small></p></div>
       <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Estreno en el stand. Estamos pendientes cada día.</small></p></div>
       <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel va enseñando quién responde y quién lo lleva.</small></p></div>
-      <div class="r"><span>Primera semana de feb</span><p>Resultados<small>Informe de la feria y siguiente paso.</small></p></div>
+      <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y lectura conjunta.</small></p></div>
+      <div class="r"><span>Después del análisis</span><p>Fase 2: consultoría comercial<small>Cuatro semanas, con los datos de la feria como punto de partida.</small></p></div>
     </div>
   </div>
 </section>
@@ -309,7 +315,8 @@ const body = `
       <div class="r"><h3>Fechas</h3><ul><li>Arranque: jueves 17 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
       <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar, antes de la sesión</li><li>50 % a la entrega, el 12 de enero</li><li>Por transferencia, contra factura</li></ul></div>
     </div>
-    <p class="later r">Fuera de esta oferta: las ferias siguientes y la consultoría de la parte comercial. Las vemos en febrero, con los datos de Maison en la mano.</p>
+    <div class="phase2 r"><span>Fase 2 · Después del análisis de la feria</span><div><b>4.000 €</b><p>Consultoría de la parte comercial, cuatro semanas. Empieza cuando hayamos analizado juntos los resultados de Maison. Ahora no se paga nada. IVA no incluido.</p></div></div>
+    <p class="later r">Las ferias siguientes las vemos también entonces.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
   </div>
 </section>
