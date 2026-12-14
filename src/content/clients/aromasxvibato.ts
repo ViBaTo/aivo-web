@@ -74,6 +74,62 @@ section{padding:clamp(72px,11vw,150px) 0}
 .need p{font-size:16px}
 .budget{margin-top:40px;padding:38px;background:var(--stone);font-size:17px;max-width:760px}
 .budget b{font-weight:500}
+.pwin{margin-top:64px;background:#121110;box-shadow:0 0 0 1px rgba(238,235,222,.16),0 60px 120px -40px rgba(0,0,0,.9);font-size:14px;line-height:1.4}
+.pbar{display:flex;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid rgba(238,235,222,.14)}
+.pbar u{display:flex;gap:7px;text-decoration:none}.pbar u s{width:9px;height:9px;background:rgba(238,235,222,.25);display:block}
+.purl{flex:1;font-size:12px;letter-spacing:.06em;color:rgba(238,235,222,.6);background:rgba(238,235,222,.06);padding:7px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.purl b{color:var(--cream);font-weight:400}
+.pbody{display:grid;grid-template-columns:230px 1fr}
+.pside{border-right:1px solid rgba(238,235,222,.14);padding:26px 0}
+.pside .alogo{height:13px;width:auto;margin:0 22px 26px;color:var(--cream);display:block}
+.pside p{padding:11px 22px;font-size:13px;color:rgba(238,235,222,.55);display:flex;justify-content:space-between;gap:8px}
+.pside p.on{color:var(--cream);background:rgba(238,235,222,.07);box-shadow:inset 2px 0 0 var(--accent)}
+.pside p span{font-size:11px;letter-spacing:.08em;color:var(--gold)}
+.pmain{padding:28px 30px 8px;min-width:0}
+.phead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.phead h3{font-size:34px}
+.plive{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:10px}
+.plive:before{content:'';width:7px;height:7px;background:var(--accent);animation:pb 1.4s ease-in-out infinite}
+@keyframes pb{50%{opacity:.2}}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:26px;padding-bottom:24px;border-bottom:1px solid rgba(238,235,222,.14)}
+.pk b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:54px;line-height:1;color:var(--cream);font-variant-numeric:tabular-nums}
+.pk div.hot b{color:var(--accent)}
+.pk span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.pnow{padding:14px 0;font-size:13px;color:rgba(238,235,222,.75);border-bottom:1px solid rgba(238,235,222,.14);min-height:47px;transition:opacity .35s ease}
+.pnow b{font-weight:500;color:var(--cream)}
+.prows{height:330px;overflow:hidden;position:relative}
+.prow{display:grid;grid-template-columns:1.5fr .5fr 1.1fr 1fr 1fr;gap:14px;align-items:center;height:55px;border-bottom:1px solid rgba(238,235,222,.09);color:rgba(238,235,222,.8);font-size:13px;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s ease,background 1.2s ease}
+.prow.new{transform:translateY(-55px);opacity:0}
+.prow.flash{background:rgba(255,77,26,.12)}
+.prow b{font-weight:400;color:var(--cream);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pst{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:9px}
+.pst:before{content:'';width:6px;height:6px;background:currentColor;flex:none}
+.pst.s3{color:var(--cream)}.pst.s4{color:var(--accent)}.pst.s5{color:#fff;background:var(--accent);padding:6px 10px;justify-self:start}
+.pnote{margin-top:22px;font-size:13px;opacity:.6}
+.ben{margin-top:56px}
+.ben div{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:30px 0;border-top:1px solid rgba(37,37,37,.25)}
+.ben i{font-style:normal;font-size:13px;letter-spacing:.2em;color:var(--gold);font-weight:400;padding-top:14px}
+.ben p{font-family:'Instrument Serif',serif;font-size:clamp(30px,4.4vw,60px);line-height:1.06}
+.ben small{display:block;font-family:'Poppins',sans-serif;font-size:16px;line-height:1.5;margin-top:12px;opacity:.75;max-width:640px}
+.tl.lt div{border-top-color:rgba(37,37,37,.25)}.tl.lt span{color:var(--bronze)}
+.deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px;margin-top:60px}
+.deliv div{border-top:2px solid var(--ink);padding-top:16px}
+.deliv i{font-style:normal;font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:400}
+.deliv b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;line-height:1.1;margin-top:8px}
+.deliv p{font-size:16px;margin-top:8px;opacity:.8}
+.met{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.met b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(72px,10vw,150px);line-height:.95;color:var(--accent)}
+.met span{display:block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;color:var(--gold);margin-top:10px;max-width:280px}
+.metl li{border-top-color:rgba(238,235,222,.22)!important}
+.price{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;margin-top:18px}
+.price b{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(84px,15vw,220px);line-height:.92;letter-spacing:-.02em}
+.price span{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
+.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
+.terms div{border-top:2px solid var(--ink);padding-top:18px}
+.terms h3{font-size:30px}
+.terms li{list-style:none;font-size:15px;padding:9px 0;border-bottom:1px solid rgba(37,37,37,.18)}
+.later{margin-top:48px;font-size:16px;max-width:760px;opacity:.8}
 .end{text-align:left}
 .end h2{font-size:clamp(64px,12vw,190px)}
 .end p{font-size:clamp(18px,2vw,22px);max-width:560px;margin-top:22px;opacity:.9}
@@ -82,8 +138,8 @@ footer{background:var(--night);color:var(--gold);padding:26px 0 40px;font-size:1
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(238,235,222,.18);padding-top:22px}
 .r{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .r.in{opacity:1;transform:none}
-@media (max-width:820px){.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
-@media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:820px){.pbody{grid-template-columns:1fr}.pside{display:none}.pmain{padding:22px 18px 4px}.pk{grid-template-columns:1fr 1fr}.pk b{font-size:42px}.prow{grid-template-columns:1fr 1fr;gap:8px}.pst{letter-spacing:.08em;font-size:10px}.pnow{min-height:64px}.prow span:nth-child(2),.prow span:nth-child(3),.prow span:nth-child(4){display:none}.terms,.deliv{grid-template-columns:1fr 1fr}.met{grid-template-columns:1fr}.ben div{grid-template-columns:44px 1fr}.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
+@media (prefers-reduced-motion:reduce){.plive:before{animation:none}.prow{transition:none}.r{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 `
 
 const body = `
@@ -94,7 +150,7 @@ const body = `
   <div class="wrap">
     <div class="kicker r">Maison&amp;Objet · París · 14–18 de enero de 2027</div>
     <h1 class="r" style="margin-top:20px">El primer stand<br>que <em>se sigue solo.</em></h1>
-    <p class="lead r">José, aquí tienes lo que escuchamos el lunes, lo que proponemos para Maison y el siguiente paso. Todo en una página.</p>
+    <p class="lead r">José, aquí tienes lo que escuchamos el lunes, la propuesta para Maison, el cronograma y la oferta. Todo en una página.</p>
     <div class="count r"><div class="n" id="days">31</div><span>días para Maison</span></div>
     <a class="btn r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
   </div>
@@ -129,39 +185,134 @@ const body = `
   </div>
 </section>
 
-<section class="dark">
+<section class="dark" id="panel">
   <div class="wrap">
-    <div class="kicker r">03 · Calendario</div>
-    <h2 class="r">De hoy <em>a París.</em></h2>
-    <div class="tl">
-      <div class="r hot"><span>Esta semana</span><p>Sesión de trabajo, dos horas<small>Bajamos al detalle la herramienta para Maison, contigo y con quien tú decidas.</small></p></div>
-      <div class="r"><span>Después de la sesión</span><p>Presupuesto cerrado<small>Lo verás en esta misma página.</small></p></div>
-      <div class="r"><span>Diciembre y enero</span><p>Construcción y prueba con vosotros<small>La probáis antes de viajar, con contactos de ejemplo.</small></p></div>
-      <div class="r"><span>14–18 de enero</span><p>Maison&amp;Objet<small>Estreno en el stand.</small></p></div>
-      <div class="r"><span>Febrero</span><p>Resultados y siguiente paso<small>Con los datos de la feria en la mano, vemos el resto de la parte comercial.</small></p></div>
+    <div class="kicker r">03 · Así se vería</div>
+    <h2 class="r">Vuestro panel de ferias, <em>en vuestro dominio.</em></h2>
+    <div class="pwin r">
+      <div class="pbar"><u><s></s><s></s><s></s></u><div class="purl"><b>ferias.aromasdelcampo.com</b> / maison-objet-2027</div></div>
+      <div class="pbody">
+        <div class="pside">
+          ${AROMAS_LOGO}
+          <p class="on">Maison&amp;Objet <span>ENE</span></p>
+          <p>Feria 2 <span>2027</span></p>
+          <p>Feria 3 <span>2027</span></p>
+          <p>Feria 4 <span>2027</span></p>
+          <p>Todas las ferias</p>
+        </div>
+        <div class="pmain">
+          <div class="phead"><h3>Maison&amp;Objet · París</h3><div class="plive">En directo · día 2 de 5</div></div>
+          <div class="pk">
+            <div><b id="k1">0</b><span>Contactos</span></div>
+            <div><b id="k2">0</b><span>Correos enviados</span></div>
+            <div><b id="k3">0</b><span>Han respondido</span></div>
+            <div class="hot"><b id="k4">0</b><span>Reuniones</span></div>
+          </div>
+          <div class="pnow" id="pnow">&nbsp;</div>
+          <div class="prows" id="prows"></div>
+        </div>
+      </div>
+    </div>
+    <p class="pnote r">Ejemplo con datos inventados. El vuestro se rellena solo desde el stand.</p>
+  </div>
+</section>
+
+<section id="beneficios">
+  <div class="wrap">
+    <div class="kicker r">04 · Lo que os lleváis</div>
+    <h2 class="r">Cinco cosas <em>que hoy no tenéis.</em></h2>
+    <div class="ben">
+      <div class="r"><i>01</i><p>Ningún contacto de feria se queda sin respuesta.<small>Todos reciben su correo al día siguiente, con las piezas que vieron.</small></p></div>
+      <div class="r"><i>02</i><p>Sabéis qué pasa después de pasárselo al agente.<small>Quién lo lleva, si ha respondido y si hay reunión. Sin llamar para preguntar.</small></p></div>
+      <div class="r"><i>03</i><p>Llegáis al cliente antes que el stand de al lado.<small>Mientras otros mandan el catálogo a las tres semanas, el vuestro ya ha contestado.</small></p></div>
+      <div class="r"><i>04</i><p>Cada feria deja un número.<small>Contactos, respuestas y reuniones, para decidir a cuáles merece la pena volver.</small></p></div>
+      <div class="r"><i>05</i><p>Y nadie hace trabajo extra.<small>Ni el equipo del stand, ni los agentes, ni vuestro desarrollador.</small></p></div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="stone" id="cronograma">
   <div class="wrap">
-    <div class="kicker r">04 · Lo que necesitamos de vosotros</div>
+    <div class="kicker r">05 · Cronograma</div>
+    <h2 class="r">Del jueves <em>a París.</em></h2>
+    <div class="tl lt">
+      <div class="r hot"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Cerramos el detalle contigo y con quien tú decidas.</small></p></div>
+      <div class="r"><span>Vie 18 dic</span><p>Arranque<small>Acuerdo firmado. Nos pasáis piezas, agentes y buzón.</small></p></div>
+      <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para que la toquéis.</small></p></div>
+      <div class="r"><span>28–30 dic</span><p>Correos y avisos<small>Plantillas en vuestros idiomas y reparto por agente.</small></p></div>
+      <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo. Ajustamos lo que no sea de dos clics.</small></p></div>
+      <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Todo listo antes de viajar.</small></p></div>
+      <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Estreno en el stand. Estamos pendientes cada día.</small></p></div>
+      <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel va enseñando quién responde y quién lo lleva.</small></p></div>
+      <div class="r"><span>Primera semana de feb</span><p>Resultados<small>Informe de la feria y siguiente paso.</small></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="entregables">
+  <div class="wrap">
+    <div class="kicker r">06 · Entregables</div>
+    <h2 class="r">Seis cosas <em>que os quedáis.</em></h2>
+    <div class="deliv">
+      <div class="r"><i>01</i><b>Escaneo en el móvil</b><p>Visitante y piezas vistas, sin instalar nada.</p></div>
+      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con sus piezas y fichas.</p></div>
+      <div class="r"><i>03</i><b>Avisos a agentes</b><p>Cada contacto llega a quien lleva su zona, con el contexto.</p></div>
+      <div class="r"><i>04</i><b>Panel de ferias</b><p>En vuestro dominio. Solo hace falta un registro DNS.</p></div>
+      <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, pendientes del stand.</p></div>
+      <div class="r"><i>06</i><b>Informe de Maison</b><p>Qué entró, qué se siguió y qué salió.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="metricas">
+  <div class="wrap">
+    <div class="kicker r">07 · Métricas</div>
+    <h2 class="r">Lo que vais a <em>poder medir.</em></h2>
+    <div class="met">
+      <div class="r"><b>100 %</b><span>de los contactos con correo en menos de 24 h</span></div>
+      <div class="r"><b>100 %</b><span>con agente asignado y estado a la vista</span></div>
+      <div class="r"><b>0</b><span>horas de vuestro desarrollador</span></div>
+    </div>
+    <div class="two metl">
+      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos captados y piezas más vistas</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
+      <div class="r"><h3>Con quien ya lo hacemos</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados solos</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="necesitamos">
+  <div class="wrap">
+    <div class="kicker r">08 · Lo que necesitamos de vosotros</div>
     <h2 class="r">Poco, <em>y solo una vez.</em></h2>
     <div class="need">
-      <div class="r"><b>Dos horas</b><p>Esta semana, para la sesión de trabajo.</p></div>
+      <div class="r"><b>Dos horas</b><p>El jueves, para la sesión de trabajo.</p></div>
       <div class="r"><b>Las piezas</b><p>Catálogo y fotos de lo que lleváis a Maison.</p></div>
       <div class="r"><b>Los agentes</b><p>Quién lleva cada país o zona.</p></div>
       <div class="r"><b>Un buzón</b><p>La dirección desde la que saldrán los correos.</p></div>
     </div>
-    <div class="budget r"><b>Presupuesto.</b> Aparecerá aquí después de la sesión, con alcance y fechas cerrados.</div>
+  </div>
+</section>
+
+<section class="stone" id="oferta">
+  <div class="wrap">
+    <div class="kicker r">09 · La oferta</div>
+    <div class="price r"><b>6.800 €</b><span>Precio cerrado · IVA no incluido</span></div>
+    <div class="terms">
+      <div class="r"><h3>Alcance</h3><ul><li>Maison&amp;Objet, enero 2027</li><li>Los cuatro pasos</li><li>Panel en vuestro dominio</li></ul></div>
+      <div class="r"><h3>Entregables</h3><ul><li>Los seis de arriba</li><li>Soporte durante la feria</li><li>Informe de resultados</li></ul></div>
+      <div class="r"><h3>Fechas</h3><ul><li>Arranque: 18 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
+      <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar</li><li>50 % a la entrega</li></ul></div>
+    </div>
+    <p class="later r">Fuera de esta oferta: las ferias siguientes y la consultoría de la parte comercial. Las vemos en febrero, con los datos de Maison en la mano.</p>
+    <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
   </div>
 </section>
 
 <section class="dark end">
   <div class="wrap">
-    <div class="kicker r">05 · Siguiente paso</div>
-    <h2 class="r">Dos horas.</h2>
-    <p class="r">Elige el día que mejor te venga esta semana.</p>
+    <div class="kicker r">10 · Siguiente paso</div>
+    <h2 class="r">Jueves. <em>Dos horas.</em></h2>
+    <p class="r">Reserva la hora que mejor te venga.</p>
     <a class="btn r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
     <p class="alt r">O escríbeme: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
   </div>
@@ -174,6 +325,22 @@ const script = `
 (function(){
   var d=document.getElementById('days');
   if(d){var n=Math.ceil((new Date('${FAIR_DATE}T09:00:00+01:00')-new Date())/864e5);d.textContent=n>0?n:0;}
+  var rows=document.getElementById('prows');
+  if(rows){
+    var C=[['Atelier Morel','FR','Lida, Hita','Agente Francia'],['Studio Lindqvist','SE','Syal','Exportación'],['Casa Ferreira','PT','Mart, Niz','Agente Portugal'],['Hotel Belvedere','IT','Irzo, Lopo','Agente Italia'],['Nordlys Interiors','DK','Cram','Exportación'],['Bianchi Architetti','IT','Mart','Agente Italia'],['Kessler Objekt','DE','Hita, Syal','Exportación'],['Interiorismo Roca','ES','Lida','Comercial nacional'],['Maison Dubreuil','FR','Niz, Cram','Agente Francia'],['Lumen Projects','UK','Mart, Syal','Exportación']];
+    var S=['Escaneado','Correo enviado','Abierto','Respondió','Reunión'];
+    var N=['<b>{n}</b> escaneado en el stand. Piezas: {p}.','Correo personal enviado a <b>{n}</b>.','<b>{n}</b> ha abierto el correo.','<b>{n}</b> ha respondido. Aviso a {a}.','{a} ha cerrado reunión con <b>{n}</b>.'];
+    var k=[186,171,34,9],ke=[1,2,3,4].map(function(i){return document.getElementById('k'+i)}),now=document.getElementById('pnow'),ci=0,list=[];
+    var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+    function kp(){ke.forEach(function(e,i){e.textContent=k[i]})}
+    function say(st,c){now.style.opacity=0;setTimeout(function(){now.innerHTML=N[st].replace('{n}',c[0]).replace('{p}',c[2]).replace('{a}',c[3]);now.style.opacity=1},still?0:300)}
+    function paint(o){o.el.innerHTML='<b>'+o.c[0]+'</b><span>'+o.c[1]+'</span><span>'+o.c[2]+'</span><span>'+o.c[3]+'</span><span class="pst s'+(o.st+1)+'">'+S[o.st]+'</span>';}
+    function flash(o){o.el.className='prow flash';setTimeout(function(){o.el.className='prow'},1400)}
+    function add(st,quiet){var c=C[ci++%C.length],o={c:c,st:st,el:document.createElement('div')};o.el.className='prow'+(quiet?'':' new');paint(o);rows.insertBefore(o.el,rows.firstChild);list.unshift(o);if(!quiet){o.el.offsetHeight;flash(o);k[0]++;say(0,c)}if(list.length>7){var x=list.pop();rows.removeChild(x.el)}}
+    function adv(){var cand=list.filter(function(o){return o.st<4});if(!cand.length){add(0);return}var o=cand[Math.floor(Math.random()*cand.length)];o.st++;paint(o);flash(o);if(o.st===1)k[1]++;if(o.st===3)k[2]++;if(o.st===4)k[3]++;say(o.st,o.c)}
+    [4,3,2,2,1,0].forEach(function(st){add(st,true)});kp();say(3,list[1].c);
+    if(!still){var t=0;setInterval(function(){t++;if(t%3===0)add(0);else adv();kp()},1900)}
+  }
   var els=[].slice.call(document.querySelectorAll('.r'));
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
