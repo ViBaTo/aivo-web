@@ -130,6 +130,7 @@ section{padding:clamp(72px,11vw,150px) 0}
 .phase2 span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
 .phase2 div{display:flex;align-items:baseline;gap:32px;flex-wrap:wrap;margin-top:12px}
 .phase2 b{font-weight:500;font-size:clamp(44px,6vw,80px);letter-spacing:-.05em;line-height:1}
+.phase2 b.t{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.05}
 .phase2 p{flex:1;min-width:260px;font-size:16px;opacity:.85}
 .later{margin-top:28px;font-size:16px;max-width:760px;opacity:.8}
 .heard p,.ben p,.tl p,.deliv b,.pk b,.price b,.met b,.count .n,.steps h3,.need b,.two h3,.terms h3,.phead h3{font-weight:500;letter-spacing:-.035em}
@@ -255,7 +256,7 @@ const body = `
       <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
       <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel refleja las respuestas y el seguimiento de cada agente.</small></p></div>
       <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y revisión conjunta.</small></p></div>
-      <div class="r"><span>Después del análisis</span><p>Fase 2: consultoría comercial<small>Cuatro semanas, con los datos de la feria como punto de partida.</small></p></div>
+      <div class="r"><span>Después del análisis</span><p>Fase siguiente: consultoría comercial<small>Con los datos de la feria como punto de partida.</small></p></div>
     </div>
   </div>
 </section>
@@ -314,8 +315,8 @@ const body = `
       <div class="r"><h3>Fechas</h3><ul><li>Arranque: jueves 17 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
       <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar, antes de la sesión</li><li>50 % a la entrega, el 12 de enero</li><li>Por transferencia, contra factura</li></ul></div>
     </div>
-    <div class="phase2 r"><span>Fase 2 · Después del análisis de la feria</span><div><b>4.000 €</b><p>Consultoría del área comercial, cuatro semanas. Comienza tras el análisis conjunto de los resultados de Maison&amp;Objet. No requiere ningún pago en este momento. IVA no incluido.</p></div></div>
-    <p class="later r">Las ferias posteriores se presupuestarán en ese momento.</p>
+    <div class="phase2 r"><span>Fase siguiente · Después del análisis de la feria</span><div><b class="t">Consultoría del área comercial</b><p>Comienza tras el análisis conjunto de los resultados de Maison&amp;Objet. Se presupuestará en ese momento, con los datos de la feria. No forma parte de esta oferta.</p></div></div>
+    <p class="later r">Las ferias posteriores se presupuestarán también entonces.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
   </div>
 </section>
