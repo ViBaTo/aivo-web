@@ -65,7 +65,7 @@ section{padding:clamp(72px,11vw,150px) 0}
 .tl p{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:clamp(26px,3.4vw,44px);line-height:1.1}
 .tl small{display:block;font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:16px;opacity:.75;margin-top:8px}
 .tl .hot p{color:var(--accent)}
-.need{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px}
+.need{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:56px}
 .need div{border-top:2px solid var(--ink);padding-top:18px}
 .need b{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-weight:400;font-size:30px;line-height:1.1;display:block;margin-bottom:8px}
 .need p{font-size:16px}
@@ -195,14 +195,14 @@ const body = `
     <div class="kicker r">02 · La propuesta para Maison</div>
     <h2 class="r">Cuatro pasos. <em>Dos clics.</em></h2>
     <div class="steps">
-      <div class="r"><div class="c">1</div><div class="w">En el stand</div><h3>Escaneo</h3><p>El visitante y las piezas que ha visto, desde el móvil.</p></div>
-      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personal, en su idioma, con esas piezas y sus fichas.</p></div>
+      <div class="r"><div class="c">1</div><div class="w">Cada día de feria</div><h3>Importación</h3><p>El Excel de contactos que descargáis de la aplicación de la feria se carga en el panel.</p></div>
+      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personalizado, en su idioma y según lo anotado en el stand.</p></div>
       <div class="r"><div class="c">3</div><div class="w">Si responde</div><h3>Aviso</h3><p>Al agente o comercial de su zona, con todo el contexto.</p></div>
       <div class="r"><div class="c">4</div><div class="w">Siempre</div><h3>Panel</h3><p>Cada contacto de la feria y en qué punto está.</p></div>
     </div>
     <div class="two">
-      <div class="r"><h3>Lo que incluye</h3><ul><li>Captura de contactos en el stand</li><li>Correos personalizados con vuestras piezas</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
-      <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li></ul></div>
+      <div class="r"><h3>Lo que incluye</h3><ul><li>Importación del Excel de la aplicación de la feria</li><li>Correos personalizados con vuestro catálogo</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
+      <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li><li>El escaneo en el stand: seguís con la aplicación de cada feria</li></ul></div>
     </div>
   </div>
 </section>
@@ -235,7 +235,7 @@ const body = `
         </div>
       </div>
     </div>
-    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta automáticamente desde el stand.</p>
+    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta del Excel que exporta la aplicación de cada feria.</p>
   </div>
 </section>
 
@@ -244,7 +244,7 @@ const body = `
     <div class="kicker r">04 · Beneficios</div>
     <h2 class="r">Lo que <em>obtenéis.</em></h2>
     <div class="ben">
-      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente, con las piezas que vieron.</small></p></div>
+      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente de su visita.</small></p></div>
       <div class="r"><i>02</i><p>Visibilidad del seguimiento de cada agente.<small>Quién lleva cada contacto, si ha respondido y si hay reunión.</small></p></div>
       <div class="r"><i>03</i><p>Respuesta más rápida que la competencia.<small>El contacto recibe la información mientras la visita al stand sigue reciente.</small></p></div>
       <div class="r"><i>04</i><p>Datos para comparar ferias.<small>Contactos, respuestas y reuniones de cada feria, para decidir dónde invertir.</small></p></div>
@@ -261,7 +261,7 @@ const body = `
       <div class="g-row g-head"><span></span><div class="g-t"><em style="left:0.000%">17 dic</em><em style="left:13.333%">21 dic</em><em style="left:36.667%">28 dic</em><em style="left:60.000%">4 ene</em><em style="left:83.333%">11 ene</em><em class="end">15 ene</em></div></div>
       <div class="g-row"><span><b>Discovery</b><small>17 dic · sesión de dos horas</small></span><div class="g-t"><i class="hot" style="left:0.000%;width:3.333%"></i></div></div>
       <div class="g-row"><span><b>Definición del alcance</b><small>18 dic · documento a validar</small></span><div class="g-t"><i style="left:3.333%;width:3.333%"></i></div></div>
-      <div class="g-row"><span><b>Desarrollo: escaneo y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Desarrollo: importación y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
       <div class="g-row"><span><b>Desarrollo: correos y avisos</b><small>28–30 dic</small></span><div class="g-t"><i style="left:36.667%;width:10.000%"></i></div></div>
       <div class="g-row"><span><b>Pruebas con vuestro equipo</b><small>4–8 ene</small></span><div class="g-t"><i style="left:60.000%;width:16.667%"></i></div></div>
       <div class="g-row"><span><b>Ajustes y entrega</b><small>11–12 ene</small></span><div class="g-t"><i style="left:83.333%;width:6.667%"></i></div></div>
@@ -282,8 +282,8 @@ const body = `
     <div class="kicker r">06 · Entregables</div>
     <h2 class="r">Seis <em>entregables.</em></h2>
     <div class="deliv">
-      <div class="r"><i>01</i><b>Escaneo en el móvil</b><p>Visitante y piezas vistas, sin instalar nada.</p></div>
-      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con sus piezas y fichas.</p></div>
+      <div class="r"><i>01</i><b>Importación de contactos</b><p>Carga del Excel de la aplicación de cada feria, en un paso.</p></div>
+      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con vuestro catálogo.</p></div>
       <div class="r"><i>03</i><b>Avisos a agentes</b><p>Cada contacto llega a quien lleva su zona, con el contexto.</p></div>
       <div class="r"><i>04</i><b>Panel de ferias</b><p>En vuestro dominio. Solo hace falta un registro DNS.</p></div>
       <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, con atención diaria.</p></div>
@@ -302,7 +302,7 @@ const body = `
       <div class="r"><b>0</b><span>horas de vuestro desarrollador</span></div>
     </div>
     <div class="two metl">
-      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos captados y piezas más vistas</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
+      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos importados, por feria y por país</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
       <div class="r"><h3>Referencia</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados automáticamente</li></ul></div>
     </div>
   </div>
@@ -314,7 +314,8 @@ const body = `
     <h2 class="r">Lo necesario <em>para empezar.</em></h2>
     <div class="need">
       <div class="r"><b>Dos horas</b><p>El jueves 17, para la sesión de trabajo.</p></div>
-      <div class="r"><b>Las piezas</b><p>Catálogo y fotos de lo que lleváis a Maison.</p></div>
+      <div class="r"><b>Un Excel de ejemplo</b><p>El de una feria anterior, tal como lo descargáis.</p></div>
+      <div class="r"><b>El catálogo</b><p>Fichas y fotos de lo que lleváis a Maison.</p></div>
       <div class="r"><b>Los agentes</b><p>Quién lleva cada país o zona.</p></div>
       <div class="r"><b>Un buzón</b><p>La dirección desde la que saldrán los correos.</p></div>
     </div>
@@ -357,8 +358,8 @@ const script = `
   var rows=document.getElementById('prows');
   if(rows){
     var C=[['Atelier Morel','FR','Lida, Hita','Agente Francia'],['Studio Lindqvist','SE','Syal','Exportación'],['Casa Ferreira','PT','Mart, Niz','Agente Portugal'],['Hotel Belvedere','IT','Irzo, Lopo','Agente Italia'],['Nordlys Interiors','DK','Cram','Exportación'],['Bianchi Architetti','IT','Mart','Agente Italia'],['Kessler Objekt','DE','Hita, Syal','Exportación'],['Interiorismo Roca','ES','Lida','Comercial nacional'],['Maison Dubreuil','FR','Niz, Cram','Agente Francia'],['Lumen Projects','UK','Mart, Syal','Exportación']];
-    var S=['Escaneado','Correo enviado','Abierto','Respondió','Reunión'];
-    var N=['<b>{n}</b> escaneado en el stand. Piezas: {p}.','Correo personal enviado a <b>{n}</b>.','<b>{n}</b> ha abierto el correo.','<b>{n}</b> ha respondido. Aviso a {a}.','{a} ha cerrado reunión con <b>{n}</b>.'];
+    var S=['Importado','Correo enviado','Abierto','Respondió','Reunión'];
+    var N=['<b>{n}</b> importado del Excel de la feria. Interés: {p}.','Correo personal enviado a <b>{n}</b>.','<b>{n}</b> ha abierto el correo.','<b>{n}</b> ha respondido. Aviso a {a}.','{a} ha cerrado reunión con <b>{n}</b>.'];
     var k=[186,171,34,9],ke=[1,2,3,4].map(function(i){return document.getElementById('k'+i)}),now=document.getElementById('pnow'),ci=0,list=[];
     var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
     function kp(){ke.forEach(function(e,i){e.textContent=k[i]})}
