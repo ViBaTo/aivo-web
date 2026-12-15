@@ -65,7 +65,7 @@ section{padding:clamp(72px,11vw,150px) 0}
 .tl p{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:clamp(26px,3.4vw,44px);line-height:1.1}
 .tl small{display:block;font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:16px;opacity:.75;margin-top:8px}
 .tl .hot p{color:var(--accent)}
-.need{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px}
+.need{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:56px}
 .need div{border-top:2px solid var(--ink);padding-top:18px}
 .need b{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-weight:400;font-size:30px;line-height:1.1;display:block;margin-bottom:8px}
 .need p{font-size:16px}
@@ -110,6 +110,17 @@ section{padding:clamp(72px,11vw,150px) 0}
 .ben p{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:clamp(30px,4.4vw,60px);line-height:1.06}
 .ben small{display:block;font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;margin-top:12px;opacity:.75;max-width:640px}
 .tl.lt div{border-top-color:rgba(37,37,37,.25)}.tl.lt span{color:var(--bronze)}
+.gantt{margin-top:60px}
+.g-row{display:grid;grid-template-columns:270px 1fr;gap:24px;align-items:center;border-top:1px solid rgba(37,37,37,.2);min-height:62px}
+.g-row span b{display:block;font-weight:500;font-size:18px;letter-spacing:-.02em;line-height:1.2}
+.g-row span small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-top:3px}
+.g-t{position:relative;height:62px;background:linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 13.333% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 36.667% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 60.000% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 83.333% 0/1px 100% no-repeat}
+.g-t i{position:absolute;top:20px;height:22px;background:var(--ink);min-width:10px}
+.g-t i.hot{background:var(--accent)}
+.g-head{min-height:34px;border-top:0}.g-head .g-t{height:34px;background:none}
+.g-head em{position:absolute;top:8px;font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);white-space:nowrap;padding-left:6px}
+.g-head em.end{right:0;padding:0}
+.tl.after{margin-top:72px}.tl.after p{font-size:clamp(20px,2.2vw,28px)}
 .deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px;margin-top:60px}
 .deliv div{border-top:2px solid var(--ink);padding-top:16px}
 .deliv i{font-style:normal;font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:400}
@@ -130,6 +141,8 @@ section{padding:clamp(72px,11vw,150px) 0}
 .phase2 span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
 .phase2 div{display:flex;align-items:baseline;gap:32px;flex-wrap:wrap;margin-top:12px}
 .phase2 b{font-weight:500;font-size:clamp(44px,6vw,80px);letter-spacing:-.05em;line-height:1}
+.phase2 b.t{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.05;flex-basis:100%}
+.phase2 div{gap:10px 32px}
 .phase2 p{flex:1;min-width:260px;font-size:16px;opacity:.85}
 .later{margin-top:28px;font-size:16px;max-width:760px;opacity:.8}
 .heard p,.ben p,.tl p,.deliv b,.pk b,.price b,.met b,.count .n,.steps h3,.need b,.two h3,.terms h3,.phead h3{font-weight:500;letter-spacing:-.035em}
@@ -148,7 +161,7 @@ footer{background:var(--night);color:var(--gold);padding:26px 0 40px;font-size:1
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(238,235,222,.18);padding-top:22px}
 .r{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .r.in{opacity:1;transform:none}
-@media (max-width:820px){.pbody{grid-template-columns:1fr}.pside{display:none}.pmain{padding:22px 18px 4px}.pk{grid-template-columns:1fr 1fr}.pk b{font-size:42px}.prow{grid-template-columns:1fr 1fr;gap:8px}.pst{letter-spacing:.08em;font-size:10px}.pnow{min-height:64px}.prow span:nth-child(2),.prow span:nth-child(3),.prow span:nth-child(4){display:none}.terms,.deliv{grid-template-columns:1fr 1fr}.met{grid-template-columns:1fr}.ben div{grid-template-columns:44px 1fr}.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
+@media (max-width:820px){.g-row{grid-template-columns:1fr;gap:0;padding-top:12px}.g-t{height:40px}.g-t i{top:9px}.g-head{padding-top:0}.g-head span{display:none}.g-head em{font-size:9px;letter-spacing:.06em;padding-left:3px}.pbody{grid-template-columns:1fr}.pside{display:none}.pmain{padding:22px 18px 4px}.pk{grid-template-columns:1fr 1fr}.pk b{font-size:42px}.prow{grid-template-columns:1fr 1fr;gap:8px}.pst{letter-spacing:.08em;font-size:10px}.pnow{min-height:64px}.prow span:nth-child(2),.prow span:nth-child(3),.prow span:nth-child(4){display:none}.terms,.deliv{grid-template-columns:1fr 1fr}.met{grid-template-columns:1fr}.ben div{grid-template-columns:44px 1fr}.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
 @media (prefers-reduced-motion:reduce){.plive:before{animation:none}.prow{transition:none}.r{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 `
 
@@ -182,14 +195,14 @@ const body = `
     <div class="kicker r">02 · La propuesta para Maison</div>
     <h2 class="r">Cuatro pasos. <em>Dos clics.</em></h2>
     <div class="steps">
-      <div class="r"><div class="c">1</div><div class="w">En el stand</div><h3>Escaneo</h3><p>El visitante y las piezas que ha visto, desde el móvil.</p></div>
-      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personal, en su idioma, con esas piezas y sus fichas.</p></div>
+      <div class="r"><div class="c">1</div><div class="w">Cada tarde de feria</div><h3>Importación</h3><p>El Excel de la aplicación de la feria se sube a la plataforma, con los contactos del día y sus notas.</p></div>
+      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personalizado con las notas del stand: lo que vio, lo que se habló y sus intereses.</p></div>
       <div class="r"><div class="c">3</div><div class="w">Si responde</div><h3>Aviso</h3><p>Al agente o comercial de su zona, con todo el contexto.</p></div>
       <div class="r"><div class="c">4</div><div class="w">Siempre</div><h3>Panel</h3><p>Cada contacto de la feria y en qué punto está.</p></div>
     </div>
     <div class="two">
-      <div class="r"><h3>Lo que incluye</h3><ul><li>Captura de contactos en el stand</li><li>Correos personalizados con vuestras piezas</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
-      <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li></ul></div>
+      <div class="r"><h3>Lo que incluye</h3><ul><li>Importación diaria del Excel de la aplicación de la feria</li><li>Correos personalizados a partir de las notas de cada contacto</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
+      <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li><li>El escaneo en el stand: seguís con la aplicación de cada feria</li></ul></div>
     </div>
   </div>
 </section>
@@ -222,7 +235,7 @@ const body = `
         </div>
       </div>
     </div>
-    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta automáticamente desde el stand.</p>
+    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta del Excel que exporta la aplicación de cada feria, cada tarde.</p>
   </div>
 </section>
 
@@ -231,7 +244,7 @@ const body = `
     <div class="kicker r">04 · Beneficios</div>
     <h2 class="r">Lo que <em>obtenéis.</em></h2>
     <div class="ben">
-      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente, con las piezas que vieron.</small></p></div>
+      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente, basado en lo que vio y en lo que se habló en el stand.</small></p></div>
       <div class="r"><i>02</i><p>Visibilidad del seguimiento de cada agente.<small>Quién lleva cada contacto, si ha respondido y si hay reunión.</small></p></div>
       <div class="r"><i>03</i><p>Respuesta más rápida que la competencia.<small>El contacto recibe la información mientras la visita al stand sigue reciente.</small></p></div>
       <div class="r"><i>04</i><p>Datos para comparar ferias.<small>Contactos, respuestas y reuniones de cada feria, para decidir dónde invertir.</small></p></div>
@@ -243,19 +256,23 @@ const body = `
 <section class="stone" id="cronograma">
   <div class="wrap">
     <div class="kicker r">05 · Cronograma</div>
-    <h2 class="r">Del 17 de diciembre <em>a Maison&amp;Objet.</em></h2>
-    <div class="tl lt">
-      <div class="r hot"><span>Antes del 17 dic</span><p>Aceptación de la propuesta<small>Presupuesto aceptado y primer pago del 50 %.</small></p></div>
-      <div class="r"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Inicio del proyecto. Definimos el detalle con vosotros y con quien consideréis.</small></p></div>
-      <div class="r"><span>Vie 18 dic</span><p>Material<small>Recepción de piezas, agentes y buzón de envío.</small></p></div>
-      <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para vuestra revisión.</small></p></div>
-      <div class="r"><span>28–30 dic</span><p>Correos y avisos<small>Plantillas en vuestros idiomas y reparto por agente.</small></p></div>
-      <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo y ajustes de uso.</small></p></div>
-      <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Entrega antes del viaje.</small></p></div>
-      <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
+    <h2 class="r">Desarrollo: del 17 de diciembre <em>al 15 de enero.</em></h2>
+    <div class="gantt r">
+      <div class="g-row g-head"><span></span><div class="g-t"><em style="left:0.000%">17 dic</em><em style="left:13.333%">21 dic</em><em style="left:36.667%">28 dic</em><em style="left:60.000%">4 ene</em><em style="left:83.333%">11 ene</em><em class="end">15 ene</em></div></div>
+      <div class="g-row"><span><b>Discovery</b><small>17 dic · sesión de dos horas</small></span><div class="g-t"><i class="hot" style="left:0.000%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Definición del alcance</b><small>18 dic · documento a validar</small></span><div class="g-t"><i style="left:3.333%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Desarrollo: importación y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Desarrollo: correos y avisos</b><small>28–30 dic</small></span><div class="g-t"><i style="left:36.667%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Pruebas con vuestro equipo</b><small>4–8 ene</small></span><div class="g-t"><i style="left:60.000%;width:16.667%"></i></div></div>
+      <div class="g-row"><span><b>Ajustes y entrega</b><small>11–12 ene</small></span><div class="g-t"><i style="left:83.333%;width:6.667%"></i></div></div>
+      <div class="g-row"><span><b>Maison&amp;Objet</b><small>desde el 14 ene</small></span><div class="g-t"><i class="hot" style="left:93.333%;width:6.667%"></i></div></div>
+    </div>
+    <div class="tl lt after">
+      <div class="r"><span>Antes del 17 dic</span><p>Aceptación de la propuesta<small>Presupuesto aceptado y primer pago del 50 %.</small></p></div>
+      <div class="r"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
       <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel refleja las respuestas y el seguimiento de cada agente.</small></p></div>
       <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y revisión conjunta.</small></p></div>
-      <div class="r"><span>Después del análisis</span><p>Fase 2: consultoría comercial<small>Cuatro semanas, con los datos de la feria como punto de partida.</small></p></div>
+      <div class="r"><span>Después del análisis</span><p>Fase siguiente: consultoría comercial<small>Con los datos de la feria como punto de partida.</small></p></div>
     </div>
   </div>
 </section>
@@ -265,8 +282,8 @@ const body = `
     <div class="kicker r">06 · Entregables</div>
     <h2 class="r">Seis <em>entregables.</em></h2>
     <div class="deliv">
-      <div class="r"><i>01</i><b>Escaneo en el móvil</b><p>Visitante y piezas vistas, sin instalar nada.</p></div>
-      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con sus piezas y fichas.</p></div>
+      <div class="r"><i>01</i><b>Importación de contactos</b><p>Carga diaria del Excel de la aplicación de cada feria, con sus notas.</p></div>
+      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, según sus intereses y lo hablado.</p></div>
       <div class="r"><i>03</i><b>Avisos a agentes</b><p>Cada contacto llega a quien lleva su zona, con el contexto.</p></div>
       <div class="r"><i>04</i><b>Panel de ferias</b><p>En vuestro dominio. Solo hace falta un registro DNS.</p></div>
       <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, con atención diaria.</p></div>
@@ -285,7 +302,7 @@ const body = `
       <div class="r"><b>0</b><span>horas de vuestro desarrollador</span></div>
     </div>
     <div class="two metl">
-      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos captados y piezas más vistas</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
+      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos importados, por feria, día y país</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
       <div class="r"><h3>Referencia</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados automáticamente</li></ul></div>
     </div>
   </div>
@@ -297,7 +314,8 @@ const body = `
     <h2 class="r">Lo necesario <em>para empezar.</em></h2>
     <div class="need">
       <div class="r"><b>Dos horas</b><p>El jueves 17, para la sesión de trabajo.</p></div>
-      <div class="r"><b>Las piezas</b><p>Catálogo y fotos de lo que lleváis a Maison.</p></div>
+      <div class="r"><b>Un Excel de ejemplo</b><p>El de una feria anterior, con sus notas, tal como lo descargáis.</p></div>
+      <div class="r"><b>El catálogo</b><p>Fichas y fotos de lo que lleváis a Maison.</p></div>
       <div class="r"><b>Los agentes</b><p>Quién lleva cada país o zona.</p></div>
       <div class="r"><b>Un buzón</b><p>La dirección desde la que saldrán los correos.</p></div>
     </div>
@@ -314,8 +332,8 @@ const body = `
       <div class="r"><h3>Fechas</h3><ul><li>Arranque: jueves 17 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
       <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar, antes de la sesión</li><li>50 % a la entrega, el 12 de enero</li><li>Por transferencia, contra factura</li></ul></div>
     </div>
-    <div class="phase2 r"><span>Fase 2 · Después del análisis de la feria</span><div><b>4.000 €</b><p>Consultoría del área comercial, cuatro semanas. Comienza tras el análisis conjunto de los resultados de Maison&amp;Objet. No requiere ningún pago en este momento. IVA no incluido.</p></div></div>
-    <p class="later r">Las ferias posteriores se presupuestarán en ese momento.</p>
+    <div class="phase2 r"><span>Fase siguiente · Después del análisis de la feria</span><div><b class="t">Consultoría del área comercial</b><p>Comienza tras el análisis conjunto de los resultados de Maison&amp;Objet. Se presupuestará en ese momento, con los datos de la feria. No forma parte de esta oferta.</p></div></div>
+    <p class="later r">Las ferias posteriores se presupuestarán también entonces.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
   </div>
 </section>
@@ -340,8 +358,8 @@ const script = `
   var rows=document.getElementById('prows');
   if(rows){
     var C=[['Atelier Morel','FR','Lida, Hita','Agente Francia'],['Studio Lindqvist','SE','Syal','Exportación'],['Casa Ferreira','PT','Mart, Niz','Agente Portugal'],['Hotel Belvedere','IT','Irzo, Lopo','Agente Italia'],['Nordlys Interiors','DK','Cram','Exportación'],['Bianchi Architetti','IT','Mart','Agente Italia'],['Kessler Objekt','DE','Hita, Syal','Exportación'],['Interiorismo Roca','ES','Lida','Comercial nacional'],['Maison Dubreuil','FR','Niz, Cram','Agente Francia'],['Lumen Projects','UK','Mart, Syal','Exportación']];
-    var S=['Escaneado','Correo enviado','Abierto','Respondió','Reunión'];
-    var N=['<b>{n}</b> escaneado en el stand. Piezas: {p}.','Correo personal enviado a <b>{n}</b>.','<b>{n}</b> ha abierto el correo.','<b>{n}</b> ha respondido. Aviso a {a}.','{a} ha cerrado reunión con <b>{n}</b>.'];
+    var S=['Importado','Correo enviado','Abierto','Respondió','Reunión'];
+    var N=['<b>{n}</b> importado del Excel de la feria. Interés: {p}.','Correo personal enviado a <b>{n}</b>.','<b>{n}</b> ha abierto el correo.','<b>{n}</b> ha respondido. Aviso a {a}.','{a} ha cerrado reunión con <b>{n}</b>.'];
     var k=[186,171,34,9],ke=[1,2,3,4].map(function(i){return document.getElementById('k'+i)}),now=document.getElementById('pnow'),ci=0,list=[];
     var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
     function kp(){ke.forEach(function(e,i){e.textContent=k[i]})}
