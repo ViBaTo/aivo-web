@@ -259,12 +259,12 @@ const body = `
     <h2 class="r">Desarrollo: del 17 de diciembre <em>al 15 de enero.</em></h2>
     <div class="gantt r">
       <div class="g-row g-head"><span></span><div class="g-t"><em style="left:0.000%">17 dic</em><em style="left:13.333%">21 dic</em><em style="left:36.667%">28 dic</em><em style="left:60.000%">4 ene</em><em style="left:83.333%">11 ene</em><em class="end">15 ene</em></div></div>
-      <div class="g-row"><span><b>Sesión de trabajo</b><small>17 dic</small></span><div class="g-t"><i class="hot" style="left:0.000%;width:3.333%"></i></div></div>
-      <div class="g-row"><span><b>Recepción de material</b><small>18 dic</small></span><div class="g-t"><i style="left:3.333%;width:3.333%"></i></div></div>
-      <div class="g-row"><span><b>Escaneo y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
-      <div class="g-row"><span><b>Correos y avisos</b><small>28–30 dic</small></span><div class="g-t"><i style="left:36.667%;width:10.000%"></i></div></div>
-      <div class="g-row"><span><b>Prueba con vuestro equipo</b><small>4–8 ene</small></span><div class="g-t"><i style="left:60.000%;width:16.667%"></i></div></div>
-      <div class="g-row"><span><b>Ensayo general y entrega</b><small>11–12 ene</small></span><div class="g-t"><i style="left:83.333%;width:6.667%"></i></div></div>
+      <div class="g-row"><span><b>Discovery</b><small>17 dic · sesión de dos horas</small></span><div class="g-t"><i class="hot" style="left:0.000%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Definición del alcance</b><small>18 dic · documento a validar</small></span><div class="g-t"><i style="left:3.333%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Desarrollo: escaneo y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Desarrollo: correos y avisos</b><small>28–30 dic</small></span><div class="g-t"><i style="left:36.667%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Pruebas con vuestro equipo</b><small>4–8 ene</small></span><div class="g-t"><i style="left:60.000%;width:16.667%"></i></div></div>
+      <div class="g-row"><span><b>Ajustes y entrega</b><small>11–12 ene</small></span><div class="g-t"><i style="left:83.333%;width:6.667%"></i></div></div>
       <div class="g-row"><span><b>Maison&amp;Objet</b><small>desde el 14 ene</small></span><div class="g-t"><i class="hot" style="left:93.333%;width:6.667%"></i></div></div>
     </div>
     <div class="tl lt after">
