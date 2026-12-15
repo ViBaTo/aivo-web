@@ -195,13 +195,13 @@ const body = `
     <div class="kicker r">02 · La propuesta para Maison</div>
     <h2 class="r">Cuatro pasos. <em>Dos clics.</em></h2>
     <div class="steps">
-      <div class="r"><div class="c">1</div><div class="w">Cada día de feria</div><h3>Importación</h3><p>El Excel de contactos que descargáis de la aplicación de la feria se carga en el panel.</p></div>
-      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personalizado, en su idioma y según lo anotado en el stand.</p></div>
+      <div class="r"><div class="c">1</div><div class="w">Cada tarde de feria</div><h3>Importación</h3><p>El Excel de la aplicación de la feria se sube a la plataforma, con los contactos del día y sus notas.</p></div>
+      <div class="r"><div class="c">2</div><div class="w">Al día siguiente</div><h3>Correo</h3><p>Personalizado con las notas del stand: lo que vio, lo que se habló y sus intereses.</p></div>
       <div class="r"><div class="c">3</div><div class="w">Si responde</div><h3>Aviso</h3><p>Al agente o comercial de su zona, con todo el contexto.</p></div>
       <div class="r"><div class="c">4</div><div class="w">Siempre</div><h3>Panel</h3><p>Cada contacto de la feria y en qué punto está.</p></div>
     </div>
     <div class="two">
-      <div class="r"><h3>Lo que incluye</h3><ul><li>Importación del Excel de la aplicación de la feria</li><li>Correos personalizados con vuestro catálogo</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
+      <div class="r"><h3>Lo que incluye</h3><ul><li>Importación diaria del Excel de la aplicación de la feria</li><li>Correos personalizados a partir de las notas de cada contacto</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
       <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li><li>El escaneo en el stand: seguís con la aplicación de cada feria</li></ul></div>
     </div>
   </div>
@@ -235,7 +235,7 @@ const body = `
         </div>
       </div>
     </div>
-    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta del Excel que exporta la aplicación de cada feria.</p>
+    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta del Excel que exporta la aplicación de cada feria, cada tarde.</p>
   </div>
 </section>
 
@@ -244,7 +244,7 @@ const body = `
     <div class="kicker r">04 · Beneficios</div>
     <h2 class="r">Lo que <em>obtenéis.</em></h2>
     <div class="ben">
-      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente de su visita.</small></p></div>
+      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente, basado en lo que vio y en lo que se habló en el stand.</small></p></div>
       <div class="r"><i>02</i><p>Visibilidad del seguimiento de cada agente.<small>Quién lleva cada contacto, si ha respondido y si hay reunión.</small></p></div>
       <div class="r"><i>03</i><p>Respuesta más rápida que la competencia.<small>El contacto recibe la información mientras la visita al stand sigue reciente.</small></p></div>
       <div class="r"><i>04</i><p>Datos para comparar ferias.<small>Contactos, respuestas y reuniones de cada feria, para decidir dónde invertir.</small></p></div>
@@ -282,8 +282,8 @@ const body = `
     <div class="kicker r">06 · Entregables</div>
     <h2 class="r">Seis <em>entregables.</em></h2>
     <div class="deliv">
-      <div class="r"><i>01</i><b>Importación de contactos</b><p>Carga del Excel de la aplicación de cada feria, en un paso.</p></div>
-      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con vuestro catálogo.</p></div>
+      <div class="r"><i>01</i><b>Importación de contactos</b><p>Carga diaria del Excel de la aplicación de cada feria, con sus notas.</p></div>
+      <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, según sus intereses y lo hablado.</p></div>
       <div class="r"><i>03</i><b>Avisos a agentes</b><p>Cada contacto llega a quien lleva su zona, con el contexto.</p></div>
       <div class="r"><i>04</i><b>Panel de ferias</b><p>En vuestro dominio. Solo hace falta un registro DNS.</p></div>
       <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, con atención diaria.</p></div>
@@ -302,7 +302,7 @@ const body = `
       <div class="r"><b>0</b><span>horas de vuestro desarrollador</span></div>
     </div>
     <div class="two metl">
-      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos importados, por feria y por país</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
+      <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos importados, por feria, día y país</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
       <div class="r"><h3>Referencia</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados automáticamente</li></ul></div>
     </div>
   </div>
@@ -314,7 +314,7 @@ const body = `
     <h2 class="r">Lo necesario <em>para empezar.</em></h2>
     <div class="need">
       <div class="r"><b>Dos horas</b><p>El jueves 17, para la sesión de trabajo.</p></div>
-      <div class="r"><b>Un Excel de ejemplo</b><p>El de una feria anterior, tal como lo descargáis.</p></div>
+      <div class="r"><b>Un Excel de ejemplo</b><p>El de una feria anterior, con sus notas, tal como lo descargáis.</p></div>
       <div class="r"><b>El catálogo</b><p>Fichas y fotos de lo que lleváis a Maison.</p></div>
       <div class="r"><b>Los agentes</b><p>Quién lleva cada país o zona.</p></div>
       <div class="r"><b>Un buzón</b><p>La dirección desde la que saldrán los correos.</p></div>
