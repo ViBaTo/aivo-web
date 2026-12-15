@@ -153,26 +153,26 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 `
 
 const body = `
-<header class="top"><div class="wrap"><span class="lock">${AROMAS_LOGO}<i>×</i><b>VIBATO</b></span><span>Página privada para José Fornás</span></div></header>
+<header class="top"><div class="wrap"><span class="lock">${AROMAS_LOGO}<i>×</i><b>VIBATO</b></span><span>Propuesta para Aromas del Campo · Diciembre de 2026</span></div></header>
 
 <section class="hero dark">
   <div class="glow"></div>
   <div class="wrap">
     <div class="kicker r">Maison&amp;Objet · París · 14–18 de enero de 2027</div>
     <h1 class="r" style="margin-top:20px">El primer stand<br>que <em>se sigue solo.</em></h1>
-    <p class="lead r">José, aquí tienes lo que escuchamos el lunes, la propuesta para Maison, el cronograma y la oferta. Todo en una página.</p>
+    <p class="lead r">Propuesta de seguimiento comercial de ferias para Aromas del Campo.</p>
     <div class="count r"><div class="n" id="days">31</div><span>días para Maison</span></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="kicker r">01 · Lo que escuchamos</div>
-    <h2 class="r">Tres cosas que <em>nos llevamos.</em></h2>
+    <div class="kicker r">01 · Situación actual</div>
+    <h2 class="r">Punto de <em>partida.</em></h2>
     <div class="heard">
-      <div class="r"><i>01</i><p>Los contactos de feria pasan a los agentes, y ahí se pierde el rastro.<small>Unos llaman, otros escriben. Hoy no hay forma de saber qué pasó con cada contacto.</small></p></div>
-      <div class="r"><i>02</i><p>Tiene que ser ágil y fácil. Uno o dos clics, o no se usa.<small>Si hace falta formar a alguien para usarlo, está mal hecho.</small></p></div>
-      <div class="r"><i>03</i><p>Vuestro equipo está a fondo con el B2B y Odoo. No es momento de abrirle otro frente.<small>Lo que hagamos ahora tiene que funcionar sin pedirle tiempo.</small></p></div>
+      <div class="r"><i>01</i><p>Los contactos de feria pasan a los agentes y se pierde la trazabilidad.<small>Cada agente hace el seguimiento a su manera y la empresa no tiene visibilidad de lo que ocurre con cada contacto.</small></p></div>
+      <div class="r"><i>02</i><p>La herramienta debe ser ágil: uno o dos clics.<small>Si requiere formación, no se va a utilizar.</small></p></div>
+      <div class="r"><i>03</i><p>El equipo técnico está centrado en el B2B y en Odoo.<small>La solución debe funcionar sin requerir tiempo de vuestro desarrollador.</small></p></div>
     </div>
   </div>
 </section>
@@ -189,14 +189,14 @@ const body = `
     </div>
     <div class="two">
       <div class="r"><h3>Lo que incluye</h3><ul><li>Captura de contactos en el stand</li><li>Correos personalizados con vuestras piezas</li><li>Avisos a agentes y comerciales</li><li>Panel de la feria para dirección</li></ul></div>
-      <div class="r"><h3>Lo que no toca</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li></ul></div>
+      <div class="r"><h3>Lo que no modifica</h3><ul><li>Odoo</li><li>Vuestro B2B</li><li>El tiempo de vuestro desarrollador</li><li>La forma de trabajar de cada agente</li></ul></div>
     </div>
   </div>
 </section>
 
 <section class="dark" id="panel">
   <div class="wrap">
-    <div class="kicker r">03 · Así se vería</div>
+    <div class="kicker r">03 · Panel de ferias</div>
     <h2 class="r">Vuestro panel de ferias, <em>en vuestro dominio.</em></h2>
     <div class="pwin r">
       <div class="pbar"><u><s></s><s></s><s></s></u><div class="purl"><b>ferias.aromasdelcampo.com</b> / maison-objet-2027</div></div>
@@ -222,20 +222,20 @@ const body = `
         </div>
       </div>
     </div>
-    <p class="pnote r">Ejemplo con datos inventados. El vuestro se rellena solo desde el stand.</p>
+    <p class="pnote r">Ejemplo con datos ficticios. El panel se alimenta automáticamente desde el stand.</p>
   </div>
 </section>
 
 <section id="beneficios">
   <div class="wrap">
-    <div class="kicker r">04 · Lo que os lleváis</div>
-    <h2 class="r">Cinco cosas <em>que hoy no tenéis.</em></h2>
+    <div class="kicker r">04 · Beneficios</div>
+    <h2 class="r">Lo que <em>obtenéis.</em></h2>
     <div class="ben">
-      <div class="r"><i>01</i><p>Ningún contacto de feria se queda sin respuesta.<small>Todos reciben su correo al día siguiente, con las piezas que vieron.</small></p></div>
-      <div class="r"><i>02</i><p>Sabéis qué pasa después de pasárselo al agente.<small>Quién lo lleva, si ha respondido y si hay reunión. Sin llamar para preguntar.</small></p></div>
-      <div class="r"><i>03</i><p>Llegáis al cliente antes que el stand de al lado.<small>Mientras otros mandan el catálogo a las tres semanas, el vuestro ya ha contestado.</small></p></div>
-      <div class="r"><i>04</i><p>Cada feria deja un número.<small>Contactos, respuestas y reuniones, para decidir a cuáles merece la pena volver.</small></p></div>
-      <div class="r"><i>05</i><p>Y nadie hace trabajo extra.<small>Ni el equipo del stand, ni los agentes, ni vuestro desarrollador.</small></p></div>
+      <div class="r"><i>01</i><p>Todos los contactos de feria reciben respuesta.<small>Un correo personalizado al día siguiente, con las piezas que vieron.</small></p></div>
+      <div class="r"><i>02</i><p>Visibilidad del seguimiento de cada agente.<small>Quién lleva cada contacto, si ha respondido y si hay reunión.</small></p></div>
+      <div class="r"><i>03</i><p>Respuesta más rápida que la competencia.<small>El contacto recibe la información mientras la visita al stand sigue reciente.</small></p></div>
+      <div class="r"><i>04</i><p>Datos para comparar ferias.<small>Contactos, respuestas y reuniones de cada feria, para decidir dónde invertir.</small></p></div>
+      <div class="r"><i>05</i><p>Sin carga de trabajo adicional.<small>Ni para el equipo del stand, ni para los agentes, ni para vuestro desarrollador.</small></p></div>
     </div>
   </div>
 </section>
@@ -243,18 +243,18 @@ const body = `
 <section class="stone" id="cronograma">
   <div class="wrap">
     <div class="kicker r">05 · Cronograma</div>
-    <h2 class="r">Del jueves <em>a París.</em></h2>
+    <h2 class="r">Del 17 de diciembre <em>a Maison&amp;Objet.</em></h2>
     <div class="tl lt">
-      <div class="r hot"><span>Antes del jueves</span><p>Propuesta aceptada<small>Presupuesto cerrado y primer pago, el 50 %.</small></p></div>
-      <div class="r"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Arrancamos. Bajamos al detalle contigo y con quien tú decidas.</small></p></div>
-      <div class="r"><span>Vie 18 dic</span><p>Material<small>Nos pasáis piezas, agentes y buzón.</small></p></div>
-      <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para que la toquéis.</small></p></div>
+      <div class="r hot"><span>Antes del 17 dic</span><p>Aceptación de la propuesta<small>Presupuesto aceptado y primer pago del 50 %.</small></p></div>
+      <div class="r"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Inicio del proyecto. Definimos el detalle con vosotros y con quien consideréis.</small></p></div>
+      <div class="r"><span>Vie 18 dic</span><p>Material<small>Recepción de piezas, agentes y buzón de envío.</small></p></div>
+      <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para vuestra revisión.</small></p></div>
       <div class="r"><span>28–30 dic</span><p>Correos y avisos<small>Plantillas en vuestros idiomas y reparto por agente.</small></p></div>
-      <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo. Ajustamos lo que no sea de dos clics.</small></p></div>
-      <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Todo listo antes de viajar.</small></p></div>
-      <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Estreno en el stand. Estamos pendientes cada día.</small></p></div>
-      <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel va enseñando quién responde y quién lo lleva.</small></p></div>
-      <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y lectura conjunta.</small></p></div>
+      <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo y ajustes de uso.</small></p></div>
+      <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Entrega antes del viaje.</small></p></div>
+      <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
+      <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel refleja las respuestas y el seguimiento de cada agente.</small></p></div>
+      <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y revisión conjunta.</small></p></div>
       <div class="r"><span>Después del análisis</span><p>Fase 2: consultoría comercial<small>Cuatro semanas, con los datos de la feria como punto de partida.</small></p></div>
     </div>
   </div>
@@ -263,14 +263,14 @@ const body = `
 <section id="entregables">
   <div class="wrap">
     <div class="kicker r">06 · Entregables</div>
-    <h2 class="r">Seis cosas <em>que os quedáis.</em></h2>
+    <h2 class="r">Seis <em>entregables.</em></h2>
     <div class="deliv">
       <div class="r"><i>01</i><b>Escaneo en el móvil</b><p>Visitante y piezas vistas, sin instalar nada.</p></div>
       <div class="r"><i>02</i><b>Correos personales</b><p>En el idioma de cada contacto, con sus piezas y fichas.</p></div>
       <div class="r"><i>03</i><b>Avisos a agentes</b><p>Cada contacto llega a quien lleva su zona, con el contexto.</p></div>
       <div class="r"><i>04</i><b>Panel de ferias</b><p>En vuestro dominio. Solo hace falta un registro DNS.</p></div>
-      <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, pendientes del stand.</p></div>
-      <div class="r"><i>06</i><b>Informe de Maison</b><p>Qué entró, qué se siguió y qué salió.</p></div>
+      <div class="r"><i>05</i><b>Soporte en la feria</b><p>Del 14 al 18 de enero, con atención diaria.</p></div>
+      <div class="r"><i>06</i><b>Informe de Maison</b><p>Contactos, seguimiento y resultados.</p></div>
     </div>
   </div>
 </section>
@@ -278,7 +278,7 @@ const body = `
 <section class="dark" id="metricas">
   <div class="wrap">
     <div class="kicker r">07 · Métricas</div>
-    <h2 class="r">Lo que vais a <em>poder medir.</em></h2>
+    <h2 class="r">Indicadores <em>de seguimiento.</em></h2>
     <div class="met">
       <div class="r"><b>100 %</b><span>de los contactos con correo en menos de 24 h</span></div>
       <div class="r"><b>100 %</b><span>con agente asignado y estado a la vista</span></div>
@@ -286,7 +286,7 @@ const body = `
     </div>
     <div class="two metl">
       <div class="r"><h3>En el panel, por feria</h3><ul><li>Contactos captados y piezas más vistas</li><li>Correos abiertos y respondidos</li><li>Contactos seguidos por cada agente</li><li>Reuniones y ofertas que salen de la feria</li></ul></div>
-      <div class="r"><h3>Con quien ya lo hacemos</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados solos</li></ul></div>
+      <div class="r"><h3>Referencia</h3><ul><li>OMIO, fabricante de mobiliario en Valencia</li><li>60 % menos de tiempo en gestión de contactos de feria</li><li>Más de 700 correos personalizados enviados automáticamente</li></ul></div>
     </div>
   </div>
 </section>
@@ -294,9 +294,9 @@ const body = `
 <section id="necesitamos">
   <div class="wrap">
     <div class="kicker r">08 · Lo que necesitamos de vosotros</div>
-    <h2 class="r">Poco, <em>y solo una vez.</em></h2>
+    <h2 class="r">Lo necesario <em>para empezar.</em></h2>
     <div class="need">
-      <div class="r"><b>Dos horas</b><p>El jueves, para la sesión de trabajo.</p></div>
+      <div class="r"><b>Dos horas</b><p>El jueves 17, para la sesión de trabajo.</p></div>
       <div class="r"><b>Las piezas</b><p>Catálogo y fotos de lo que lleváis a Maison.</p></div>
       <div class="r"><b>Los agentes</b><p>Quién lleva cada país o zona.</p></div>
       <div class="r"><b>Un buzón</b><p>La dirección desde la que saldrán los correos.</p></div>
@@ -306,16 +306,16 @@ const body = `
 
 <section class="stone" id="oferta">
   <div class="wrap">
-    <div class="kicker r">09 · La oferta</div>
+    <div class="kicker r">09 · Oferta económica</div>
     <div class="price r"><b>6.800 €</b><span>Precio cerrado · IVA no incluido</span></div>
     <div class="terms">
       <div class="r"><h3>Alcance</h3><ul><li>Maison&amp;Objet, enero 2027</li><li>Los cuatro pasos</li><li>Panel en vuestro dominio</li></ul></div>
-      <div class="r"><h3>Entregables</h3><ul><li>Los seis de arriba</li><li>Soporte durante la feria</li><li>Informe de resultados</li></ul></div>
+      <div class="r"><h3>Entregables</h3><ul><li>Los seis entregables descritos</li><li>Soporte durante la feria</li><li>Informe de resultados</li></ul></div>
       <div class="r"><h3>Fechas</h3><ul><li>Arranque: jueves 17 de diciembre</li><li>Entrega: 12 de enero</li><li>Informe: primera semana de febrero</li></ul></div>
       <div class="r"><h3>Pago</h3><ul><li>50 % al aceptar, antes de la sesión</li><li>50 % a la entrega, el 12 de enero</li><li>Por transferencia, contra factura</li></ul></div>
     </div>
-    <div class="phase2 r"><span>Fase 2 · Después del análisis de la feria</span><div><b>4.000 €</b><p>Consultoría de la parte comercial, cuatro semanas. Empieza cuando hayamos analizado juntos los resultados de Maison. Ahora no se paga nada. IVA no incluido.</p></div></div>
-    <p class="later r">Las ferias siguientes las vemos también entonces.</p>
+    <div class="phase2 r"><span>Fase 2 · Después del análisis de la feria</span><div><b>4.000 €</b><p>Consultoría del área comercial, cuatro semanas. Comienza tras el análisis conjunto de los resultados de Maison&amp;Objet. No requiere ningún pago en este momento. IVA no incluido.</p></div></div>
+    <p class="later r">Las ferias posteriores se presupuestarán en ese momento.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a>
   </div>
 </section>
@@ -323,14 +323,14 @@ const body = `
 <section class="dark end">
   <div class="wrap">
     <div class="kicker r">10 · Siguiente paso</div>
-    <h2 class="r">¿Seguimos <em>adelante?</em></h2>
-    <p class="r">Acepta la propuesta y reserva la hora del jueves que mejor te venga.</p>
+    <h2 class="r">Aceptación <em>de la propuesta.</em></h2>
+    <p class="r">Una vez aceptada, podéis reservar la hora del jueves 17 que mejor os convenga.</p>
     <a class="btn r" href="mailto:${CONTACT_EMAIL}?subject=Aromas%20%C3%97%20VIBATO%3A%20aceptamos%20la%20propuesta">Aceptar la propuesta</a> <a class="btn ghost2 r" href="${BOOKING_URL}" target="_blank" rel="noopener">Reservar la sesión</a>
-    <p class="alt r">O escríbeme: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
+    <p class="alt r">Contacto: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
   </div>
 </section>
 
-<footer><div class="wrap"><span class="lock sm">${AROMAS_LOGO}<i>×</i><b>VIBATO</b></span><span>Vicente · VIBATO</span><span>Página privada · no aparece en buscadores</span></div></footer>
+<footer><div class="wrap"><span class="lock sm">${AROMAS_LOGO}<i>×</i><b>VIBATO</b></span><span>Vicente · VIBATO</span><span>Documento confidencial</span></div></footer>
 `
 
 const script = `
