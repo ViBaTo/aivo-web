@@ -14,6 +14,8 @@ export const SITE_CONFIG = {
 
   contact: {
     email: 'hola@vibato.ai',
+    // Inbox that receives the contact form leads
+    leadsTo: 'vicente@vibato.ai',
     phone: '+34 XXX XXX XXX',
     whatsapp: '+34XXXXXXXXX',
     booking: 'https://cal.com/vibato/discovery-call',
