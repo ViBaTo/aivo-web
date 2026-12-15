@@ -110,6 +110,17 @@ section{padding:clamp(72px,11vw,150px) 0}
 .ben p{font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:clamp(30px,4.4vw,60px);line-height:1.06}
 .ben small{display:block;font-family:'Inter Tight',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;margin-top:12px;opacity:.75;max-width:640px}
 .tl.lt div{border-top-color:rgba(37,37,37,.25)}.tl.lt span{color:var(--bronze)}
+.gantt{margin-top:60px}
+.g-row{display:grid;grid-template-columns:270px 1fr;gap:24px;align-items:center;border-top:1px solid rgba(37,37,37,.2);min-height:62px}
+.g-row span b{display:block;font-weight:500;font-size:18px;letter-spacing:-.02em;line-height:1.2}
+.g-row span small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-top:3px}
+.g-t{position:relative;height:62px;background:linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 13.333% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 36.667% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 60.000% 0/1px 100% no-repeat,linear-gradient(rgba(37,37,37,.16),rgba(37,37,37,.16)) 83.333% 0/1px 100% no-repeat}
+.g-t i{position:absolute;top:20px;height:22px;background:var(--ink);min-width:10px}
+.g-t i.hot{background:var(--accent)}
+.g-head{min-height:34px;border-top:0}.g-head .g-t{height:34px;background:none}
+.g-head em{position:absolute;top:8px;font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);white-space:nowrap;padding-left:6px}
+.g-head em.end{right:0;padding:0}
+.tl.after{margin-top:72px}.tl.after p{font-size:clamp(20px,2.2vw,28px)}
 .deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px;margin-top:60px}
 .deliv div{border-top:2px solid var(--ink);padding-top:16px}
 .deliv i{font-style:normal;font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:400}
@@ -130,7 +141,8 @@ section{padding:clamp(72px,11vw,150px) 0}
 .phase2 span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--bronze)}
 .phase2 div{display:flex;align-items:baseline;gap:32px;flex-wrap:wrap;margin-top:12px}
 .phase2 b{font-weight:500;font-size:clamp(44px,6vw,80px);letter-spacing:-.05em;line-height:1}
-.phase2 b.t{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.05}
+.phase2 b.t{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.05;flex-basis:100%}
+.phase2 div{gap:10px 32px}
 .phase2 p{flex:1;min-width:260px;font-size:16px;opacity:.85}
 .later{margin-top:28px;font-size:16px;max-width:760px;opacity:.8}
 .heard p,.ben p,.tl p,.deliv b,.pk b,.price b,.met b,.count .n,.steps h3,.need b,.two h3,.terms h3,.phead h3{font-weight:500;letter-spacing:-.035em}
@@ -149,7 +161,7 @@ footer{background:var(--night);color:var(--gold);padding:26px 0 40px;font-size:1
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(238,235,222,.18);padding-top:22px}
 .r{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .r.in{opacity:1;transform:none}
-@media (max-width:820px){.pbody{grid-template-columns:1fr}.pside{display:none}.pmain{padding:22px 18px 4px}.pk{grid-template-columns:1fr 1fr}.pk b{font-size:42px}.prow{grid-template-columns:1fr 1fr;gap:8px}.pst{letter-spacing:.08em;font-size:10px}.pnow{min-height:64px}.prow span:nth-child(2),.prow span:nth-child(3),.prow span:nth-child(4){display:none}.terms,.deliv{grid-template-columns:1fr 1fr}.met{grid-template-columns:1fr}.ben div{grid-template-columns:44px 1fr}.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
+@media (max-width:820px){.g-row{grid-template-columns:1fr;gap:0;padding-top:12px}.g-t{height:40px}.g-t i{top:9px}.g-head{padding-top:0}.g-head span{display:none}.g-head em{font-size:9px;letter-spacing:.06em;padding-left:3px}.pbody{grid-template-columns:1fr}.pside{display:none}.pmain{padding:22px 18px 4px}.pk{grid-template-columns:1fr 1fr}.pk b{font-size:42px}.prow{grid-template-columns:1fr 1fr;gap:8px}.pst{letter-spacing:.08em;font-size:10px}.pnow{min-height:64px}.prow span:nth-child(2),.prow span:nth-child(3),.prow span:nth-child(4){display:none}.terms,.deliv{grid-template-columns:1fr 1fr}.met{grid-template-columns:1fr}.ben div{grid-template-columns:44px 1fr}.steps,.need{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.tl div{grid-template-columns:1fr;gap:6px}.heard div{grid-template-columns:44px 1fr}.top .wrap span:last-child{display:none}}
 @media (prefers-reduced-motion:reduce){.plive:before{animation:none}.prow{transition:none}.r{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 `
 
@@ -244,16 +256,20 @@ const body = `
 <section class="stone" id="cronograma">
   <div class="wrap">
     <div class="kicker r">05 · Cronograma</div>
-    <h2 class="r">Del 17 de diciembre <em>a Maison&amp;Objet.</em></h2>
-    <div class="tl lt">
-      <div class="r hot"><span>Antes del 17 dic</span><p>Aceptación de la propuesta<small>Presupuesto aceptado y primer pago del 50 %.</small></p></div>
-      <div class="r"><span>Jue 17 dic</span><p>Sesión de trabajo, dos horas<small>Inicio del proyecto. Definimos el detalle con vosotros y con quien consideréis.</small></p></div>
-      <div class="r"><span>Vie 18 dic</span><p>Material<small>Recepción de piezas, agentes y buzón de envío.</small></p></div>
-      <div class="r"><span>21–23 dic</span><p>Escaneo y panel<small>Primera versión con vuestras piezas, para vuestra revisión.</small></p></div>
-      <div class="r"><span>28–30 dic</span><p>Correos y avisos<small>Plantillas en vuestros idiomas y reparto por agente.</small></p></div>
-      <div class="r"><span>4–8 ene</span><p>Prueba con vuestro equipo<small>Con contactos de ejemplo y ajustes de uso.</small></p></div>
-      <div class="r"><span>11–12 ene</span><p>Ensayo general y entrega<small>Entrega antes del viaje.</small></p></div>
-      <div class="r hot"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
+    <h2 class="r">Desarrollo: del 17 de diciembre <em>al 15 de enero.</em></h2>
+    <div class="gantt r">
+      <div class="g-row g-head"><span></span><div class="g-t"><em style="left:0.000%">17 dic</em><em style="left:13.333%">21 dic</em><em style="left:36.667%">28 dic</em><em style="left:60.000%">4 ene</em><em style="left:83.333%">11 ene</em><em class="end">15 ene</em></div></div>
+      <div class="g-row"><span><b>Sesión de trabajo</b><small>17 dic</small></span><div class="g-t"><i class="hot" style="left:0.000%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Recepción de material</b><small>18 dic</small></span><div class="g-t"><i style="left:3.333%;width:3.333%"></i></div></div>
+      <div class="g-row"><span><b>Escaneo y panel</b><small>21–23 dic</small></span><div class="g-t"><i style="left:13.333%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Correos y avisos</b><small>28–30 dic</small></span><div class="g-t"><i style="left:36.667%;width:10.000%"></i></div></div>
+      <div class="g-row"><span><b>Prueba con vuestro equipo</b><small>4–8 ene</small></span><div class="g-t"><i style="left:60.000%;width:16.667%"></i></div></div>
+      <div class="g-row"><span><b>Ensayo general y entrega</b><small>11–12 ene</small></span><div class="g-t"><i style="left:83.333%;width:6.667%"></i></div></div>
+      <div class="g-row"><span><b>Maison&amp;Objet</b><small>desde el 14 ene</small></span><div class="g-t"><i class="hot" style="left:93.333%;width:6.667%"></i></div></div>
+    </div>
+    <div class="tl lt after">
+      <div class="r"><span>Antes del 17 dic</span><p>Aceptación de la propuesta<small>Presupuesto aceptado y primer pago del 50 %.</small></p></div>
+      <div class="r"><span>14–18 ene</span><p>Maison&amp;Objet<small>Puesta en marcha en el stand, con soporte diario.</small></p></div>
       <div class="r"><span>19–29 ene</span><p>Seguimiento<small>El panel refleja las respuestas y el seguimiento de cada agente.</small></p></div>
       <div class="r"><span>Primera semana de feb</span><p>Análisis de la feria<small>Informe de resultados y revisión conjunta.</small></p></div>
       <div class="r"><span>Después del análisis</span><p>Fase siguiente: consultoría comercial<small>Con los datos de la feria como punto de partida.</small></p></div>
